@@ -4,14 +4,15 @@ const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const dir=path.join(__dirname,'..','数学小课堂');
 const files=fs.readdirSync(dir).filter(f=>/^\d\d-.*\.html$/.test(f)).sort();
-assert.equal(files.length,14);
-const lessons=files.filter(f=>!f.startsWith('14-')).map(f=>{
+assert.equal(files.length,15);
+const lessons=files.filter(f=>!f.startsWith('14-')&&!f.startsWith('15-')).map(f=>{
  const html=fs.readFileSync(path.join(dir,f),'utf8');
  assert(!/<script[^>]+src=|<link[^>]+href=/.test(html),'Must work offline');
  const js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
  new vm.Script(js,{filename:f});
  const data=JSON.parse(js.match(/^const LESSON=(.*);\r?\n/)[1]);
- assert.equal(data.steps.length,3);assert.equal(data.exam.length,2);
+ assert.equal(data.steps.length,f.startsWith('10-')?6:3);assert.equal(data.exam.length,2);
+ assert(data.steps.every(q=>typeof q.intro==='string'&&q.intro.trim()),f+': every guided question needs visible context before asking');
  for(const q of [...data.steps,...data.exam]){
   assert(q.answer>=0&&q.answer<q.options.length);
   assert.equal(q.why.length,q.options.length);
@@ -19,6 +20,8 @@ const lessons=files.filter(f=>!f.startsWith('14-')).map(f=>{
  }
  return data;
 });
+assert(lessons[9].steps[0].intro.includes('当 a 为奇数时，f(a)=3a+1'));
+assert(lessons[9].steps[0].intro.includes('当 a 为偶数时，f(a)=a/2'));
 // Recompute the original numerical problems independently of their explanations.
 assert.equal(-(2**3)/4+Math.abs(-4)**3/((-2)**4),2);
 assert.equal(.5+(-.5+2/3-1/6)*12-4-5,-8.5);
@@ -39,4 +42,4 @@ for(let a=-5;a<=5;a++)for(let b=-5;b<=5;b++){
 }
 const index=fs.readFileSync(path.join(dir,'index.html'),'utf8');
 for(const file of files)assert(index.includes('href="'+file+'"'));
-console.log('PASS: 13 portable lessons, 65 answer/feedback records, JavaScript syntax, navigation, original arithmetic, 100 checkerboards, cycle sum, four movement cases, algebra identities.');
+console.log('PASS: 13 portable lessons, 68 answer/feedback records, JavaScript syntax, navigation, original arithmetic, 100 checkerboards, cycle sum, four movement cases, algebra identities.');

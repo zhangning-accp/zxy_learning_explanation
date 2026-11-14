@@ -1,18 +1,206 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>迭代：上一站的输出，是下一站的输入 · 数学小课堂</title><style>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>新定义与规律：从算下一步开始 · 数学小课堂</title><style>
 :root{--ink:#193c39;--muted:#61746c;--green:#146b56;--bg:#f5f5ed;--line:#dce5db}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Microsoft YaHei",system-ui,sans-serif}a{color:var(--green)}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button{cursor:pointer;border:1px solid #bfcec1;border-radius:12px;background:white;color:var(--ink);padding:10px 16px}button:hover{background:#e8f2e7}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c98018;outline-offset:3px}.primary{background:var(--green);color:white}.primary:hover{background:#0c5343}.shell{max-width:1100px;margin:auto;padding:30px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px}.small{font-size:13px;color:var(--muted)}h1{font-size:clamp(26px,4vw,38px);line-height:1.4;margin:10px 0}h2{font-size:23px;line-height:1.5}.eyebrow{font-size:12px;font-weight:bold;letter-spacing:2px;color:var(--green)}.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:25px}aside nav{display:grid;gap:9px}nav button{text-align:left}nav button[aria-current=step]{background:#e0eddf;border-color:var(--green)}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;margin-bottom:20px;min-width:0}.scene{background:#f1f6ee;border:1px solid #d9e5d5;border-radius:16px;padding:20px;margin:20px 0}.controls,.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}input[type=range]{min-width:110px;flex:1;accent-color:var(--green)}select{max-width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}output{font-weight:bold}.formula{font-size:21px;background:white;border-radius:10px;padding:12px 16px;margin:14px 0;overflow-wrap:anywhere}.options{display:grid;gap:10px}.options button{text-align:left}.feedback{padding:14px;background:#fff0d6;border-radius:12px;margin-top:15px}.feedback:empty{display:none}.good{background:#e2f2df}.hint{border-left:3px solid #a9bdd0;padding-left:12px}.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tile{padding:6px 12px;border-radius:8px;background:white;border:1px solid #cfdbcd}.negative{color:#a5422d}.positive{color:#215e9a}svg{display:block;width:100%;height:auto}svg text{font-family:inherit}.grid{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.grid a{text-decoration:none}.grid .card:hover{border-color:var(--green)}progress{width:100%;accent-color:var(--green)}details{margin:15px 0}summary{cursor:pointer}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}.scroll{overflow:auto}.badge{background:#e5eee0;padding:3px 10px;border-radius:15px;font-size:13px}.checklist{line-height:2}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:760px){.layout{grid-template-columns:1fr}.shell{padding:18px 14px}.card{padding:20px}aside nav{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{padding:14px}h2{font-size:21px}.formula{font-size:18px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 /* Mobile deployment requirements: safe areas and touch targets. */
 body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
 button,select,input,summary{min-height:44px}button,select{min-width:44px}a{min-height:44px;min-width:44px}header a,.topnav a,.route-steps a,.secondary{display:inline-flex;align-items:center}img{max-width:100%;height:auto}
 @media(max-width:768px){.small,.eyebrow,.tag,.side-note,.scene-title,.scene-note,.readout,.lesson-footer p,.lesson-nav strong,.lesson-nav small,.header-tools button,.scene-controls label,.scene-controls button,.topnav,.meta,.caption,.route p,.route-steps a,.count,.number,.card-bottom,.method span,footer,.filters button{font-size:14px}.route-steps a{padding:0 5px}header{flex-wrap:wrap}}
-</style><body><div class="shell"><header><a href="index.html">← 数学小课堂</a><span class="small">一次弄懂一点点 · 可离线学习</span></header><div class="layout"><aside><span class="eyebrow">LESSON 10</span><h2>一步一步来</h2><nav id="nav" aria-label="学习步骤"></nav><p class="small" id="saved"></p><button id="reset">重新学习本课</button></aside><main><h1>迭代：上一站的输出，是下一站的输入</h1><p>逐项执行定义，定位循环起点，再分组求和。</p><p class="small">对应周练：第 23 题 · 建议 10～15 分钟，可分次完成</p><div id="app"></div></main></div></div><script>const LESSON={"slug": "10-迭代与周期", "title": "迭代：上一站的输出，是下一站的输入", "source": "第 23 题", "goal": "逐项执行定义，定位循环起点，再分组求和。", "logic": ["奇数用 3a＋1，偶数用 a÷2。每次都看当前的数是奇是偶，不能一直用同一条规则。", "从 a₁=10 开始：10、5、16、8、4、2、1、4、2、1……。从第 5 项开始，每 3 项为一组 4、2、1。", "前 4 项和为 39；剩下 2015−4=2011 项，2011=3×670＋1。每组和 7，余下第一项 4，所以总和 39＋670×7＋4=4733。"], "demo": "iteration", "steps": [{"text": "当前数为 5，下一项是？", "options": ["2.5", "16", "6"], "answer": 1, "why": ["5 是奇数，不能用偶数分支。", "3×5＋1=16。", "奇数分支是先乘 3 再加 1。"], "hint": "每一步重新判断奇偶。"}, {"text": "本题从第几项起，可以按 4、2、1 分组？", "options": ["第 1 项", "第 4 项", "第 5 项"], "answer": 2, "why": ["10 不在循环中。", "第 4 项为 8，还未进入 4、2、1。", "正确，第 5 项为 4，第 8 项又是 4，后续重复。"], "hint": "给每个数标上项号，不能把数值当项号。"}, {"text": "2011=3×670＋1，最后剩下的那一项是？", "options": ["1", "4", "7"], "answer": 1, "why": ["余数 1 表示剩一项，不表示这一项的值为 1。", "从循环开头取 1 项，就是 4。", "7 是完整一组的和。"], "hint": "从 4、2、1 的左边开始拿。"}], "exam": [{"text": "本题前 10 项的和为？", "options": ["53", "49", "46"], "answer": 0, "why": ["前 4 项和 39，后 6 项是两组，39＋14=53。", "前 4 项和 39，后 6 项是两组，39＋14=53。", "前 4 项和 39，后 6 项是两组，39＋14=53。"], "hint": ""}, {"text": "序列 8、3、1、3、1、3、1……，前 12 项和？", "options": ["31", "32", "24"], "answer": 0, "why": ["先留 8，余 11 项=5 组(3＋1)＋3，合计 31。", "先留 8，余 11 项=5 组(3＋1)＋3，合计 31。", "先留 8，余 11 项=5 组(3＋1)＋3，合计 31。"], "hint": ""}]};
+</style><style id="math-theme">
+:root {
+  --ink: #142540;
+  --muted: #495d79;
+  --navy: #132945;
+  --blue: #2456b5;
+  --blue-dark: #19448f;
+  --orange: #a7470c;
+  --green: var(--blue);
+  --line: #ccd8e9;
+  --paper: #f2f5fa;
+  --bg: var(--paper);
+  --white: #fff;
+  --wash: #eaf1fc;
+  --warm: #fff0df;
+  --grid-line: #dbe5f3;
+  --math-font: "Cambria Math", Cambria, Georgia, serif;
+}
+
+body { background: var(--paper); color: var(--ink); }
+::selection { background: #cddefe; color: var(--navy); }
+a { text-underline-offset: .2em; }
+button, select, input { border-radius: 6px; }
+button:not(:disabled), select, input:not([type=range]) { border-color: var(--line); }
+button:hover:not(:disabled) { background: var(--wash); border-color: var(--blue); }
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid #bd5a0c;
+  outline-offset: 3px;
+}
+.primary, button[aria-pressed=true] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+}
+.primary:hover:not(:disabled), button[aria-pressed=true]:hover:not(:disabled) { background: var(--blue-dark); color: #fff; }
+button:disabled { opacity: .58; }
+input[type=range], progress { accent-color: var(--blue); }
+input, output, .number, .num, .formula, .equation, .readout { font-variant-numeric: tabular-nums; }
+h1, h2, h3 { text-wrap: balance; }
+.formula, .equation, .symbol, #unitValue, .readout b {
+  font-family: var(--math-font), "Microsoft YaHei", sans-serif;
+  color: var(--blue-dark);
+}
+.formula, .proof { background: var(--wash); border: 1px solid var(--line); border-radius: 6px; }
+.equation { overflow-wrap: anywhere; }
+.hint { border: 1px solid var(--line); background: var(--wash); border-radius: 6px; padding: 10px 14px; }
+.feedback:not(:empty) { background: var(--warm); color: #74360d; border-radius: 6px; }
+.feedback.good:not(:empty), .feedback[data-result=correct]:not(:empty) { background: var(--wash); color: var(--blue-dark); }
+.muted, .small { color: var(--muted); }
+.badge, .tag { background: var(--wash); color: var(--blue-dark); border-radius: 4px; }
+.card, .course, .figure, .lesson, details.card { border-radius: 10px; box-shadow: none; }
+
+.brand { color: inherit; }
+body > .shell > header, .angle-page > header, .home-page > header {
+  background: var(--navy); color: var(--white); border-radius: 8px;
+  padding: 12px 20px; gap: 12px; align-items: center;
+}
+body > .shell > header a, .angle-page > header a, .home-page > header a { color: var(--white) !important; }
+body > .shell > header .small, .topnav { color: #dbe7fa; }
+.brand span, .logo { background: #274771; color: #fff; border-radius: 5px; }
+body > .shell > header button { background: #243e61; color: #fff; border-color: #627eaa; }
+body > .shell > header button:hover:not(:disabled) { background: #365985; }
+
+/* Graph paper marks the drawing surface; explanations use a plain background. */
+#diagram, #experiment > svg, #drawing, .scene > svg, .scene #out > svg, .hero-drawing {
+  background-color: #f6f9fe;
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 20px 20px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.scene { background: #f7faff; border-color: var(--line); border-radius: 8px; }
+.scene select, .tile, .readout { border-color: var(--line); }
+
+/* Home and course directory. */
+.home-page { padding-top: 22px; }
+.home-page header { margin-bottom: 22px; }
+.home-page .hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 5vw, 66px);
+  padding: clamp(22px, 4vw, 50px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.hero h1 { color: var(--navy); font-size: clamp(34px, 5.3vw, 64px); letter-spacing: -.03em; margin: 0 0 10px; }
+.hero .intro { color: var(--muted); font-size: clamp(16px, 2vw, 20px); }
+.hero .primary { color: #fff; }
+.hero .meta { color: var(--muted); margin-top: 16px; }
+.hero .meta b { color: var(--blue-dark); }
+.hero-drawing { display: block; width: 100%; height: auto; }
+.hero-drawing text { font-family: var(--math-font); fill: var(--blue-dark); }
+.hero .illustration { margin: 0; max-width: none; }
+.hero .caption { color: var(--muted); margin: 8px 0 0; }
+.route { margin-top: 18px; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; }
+.route-steps p { display: flex; flex-wrap: wrap; gap: 0 5px; }
+.route-steps a { min-width: 32px; justify-content: center; font-variant-numeric: tabular-nums; }
+.route-step { display: inline-flex; align-items: center; gap: 5px; }
+.route-steps a:hover { color: var(--orange); }
+.filters button[aria-pressed=true] { background: var(--blue); }
+.filters button:hover { border-color: var(--blue); }
+.search { border-radius: 6px; }
+.catalog { gap: 14px; }
+.course, .course[data-category] {
+  --accent: var(--blue-dark); --tint: var(--wash);
+  background: var(--white); border-color: var(--line); min-height: 214px; padding: 20px;
+}
+.course[data-category="几何与角度"] { --accent: var(--orange); --tint: var(--warm); }
+.course:hover { border-color: var(--blue); box-shadow: 0 8px 18px #193a6715; transform: translateY(-2px); }
+.course .symbol { color: var(--accent); border-radius: 5px; }
+.course .number { letter-spacing: .04em; font-weight: 650; }
+.course .card-bottom, .how, .home-page footer { border-color: var(--line); }
+.method span { color: var(--orange); }
+
+/* Lesson navigation and working space. */
+.shell .layout { gap: clamp(16px, 3vw, 30px); }
+.shell aside { min-width: 0; }
+.shell aside .eyebrow { color: var(--blue-dark); letter-spacing: .04em; }
+.shell aside nav button { border-radius: 6px; }
+.shell aside nav button[aria-current=step] { background: var(--wash); border-color: var(--blue); font-weight: 650; }
+.shell .step-dots .past { background: #98b4e8; }
+.shell .meter, .shell .step-dots span { background: #dbe5f4; }
+.shell .meter span, .shell .step-dots .now { background: var(--blue); }
+.shell main h1 { color: var(--navy); }
+.shell .options button, .shell .answer { min-height: 44px; }
+.shell .answer.selected { background: var(--wash); color: var(--navy); border-color: var(--blue); }
+.shell .readout { border: 1px solid var(--line); border-radius: 6px; }
+.shell .callout { background: var(--warm); }
+dialog::backdrop { background: #13294588; }
+
+/* Angle lesson. */
+.angle-page .task { background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: 14px 22px; }
+.angle-page .task h2, .angle-page .figure h2 { margin-top: 5px; }
+.angle-page .layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.angle-page .figure, .angle-page .lesson { background: var(--white); }
+.angle-page #diagram { margin-top: 12px; }
+.angle-page .tabs { margin-bottom: 0; }
+.angle-page .rail button { background: var(--white); color: var(--ink); }
+.angle-page .rail button[aria-pressed=true] { background: var(--blue); color: #fff; }
+.angle-page .bar span { background: var(--wash); border-color: #9eb7de; }
+.angle-page .bar span:nth-child(n+7) { background: var(--warm); }
+.angle-page .feedback:not(:empty) { padding: 10px 14px; }
+.angle-page .feedback:empty { display: none; }
+.angle-page .answer { margin: 18px 0; }
+.angle-page .exam { border-top: 1px solid var(--line); padding-top: 12px; }
+
+@media(max-width: 760px) {
+  body > .shell > header, .angle-page > header, .home-page > header { padding: 8px 12px; }
+  .home-page { padding-top: 12px; }
+  .home-page .hero, .angle-page .layout { grid-template-columns: minmax(0, 1fr); }
+  .home-page .hero { padding: 20px; }
+  .hero .illustration { width: 100%; max-width: 420px; }
+  .home-page .catalog { grid-template-columns: minmax(0, 1fr); }
+  .course, .course[data-category] { min-height: 0; }
+  .angle-page .task { padding: 12px 16px; }
+  .angle-page .tabs button { flex: 1 1 auto; }
+}
+@media(prefers-reduced-motion: reduce) { .course:hover { transform: none; } }
+</style><body><div class="shell"><header><a href="index.html">← 数学小课堂</a><span class="small">七年级数学 · 可离线学习</span></header><div class="layout"><aside><span class="eyebrow">第 10 课</span><h2>学习步骤</h2><nav id="nav" aria-label="学习步骤"></nav><p class="small" id="saved"></p><button id="reset">重新学习本课</button></aside><main><h1>新定义与规律：从算下一步开始</h1><p>先认识题目给的运算规则，从 10 开始一步步计算，再理解重复和分组求和。</p><p class="small">建议 10～15 分钟，可分次完成</p><div id="app"></div></main></div></div><script>const LESSON={"slug": "10-迭代与周期", "title": "新定义与规律：从算下一步开始", "source": "第 23 题", "goal": "先认识题目给的运算规则，从 10 开始一步步计算，再理解重复和分组求和。", "logic": ["对于正整数 a：当 a 为奇数时，f(a)=3a+1；当 a 为偶数时，f(a)=a/2。a 是本次输入，f(a) 是本次输出；每轮都根据当前 a 的奇偶性选择分支。", "从 a₁=10 开始：10、5、16、8、4、2、1、4、2、1……。上一次的输出成为下一次输入，这叫迭代。从第 5 项开始，每 3 项为一组 4、2、1。", "前 4 项和为 39；剩下 2015−4=2011 项，2011=3×670＋1。每组和 7，余下第一项 4，所以总和 39＋670×7＋4=4733。"], "demo": "iteration", "steps": [{"text": "按刚才的规则，输入 6，输出是多少？", "options": ["3", "19", "12"], "answer": 0, "why": ["6 是偶数，用 6÷2＝3。", "乘 3 加 1 是奇数的规则，6 应走偶数分支。", "偶数规则是除以 2，不是乘以 2。"], "hint": "先判断 6 能不能被 2 整除。", "nav": "认识运算规则", "title": "先读规则，才知道怎么算", "intro": "对于正整数 a，规定：<br><b>当 a 为奇数时，f(a)=3a+1；<br>当 a 为偶数时，f(a)=a/2。</b><br>f(a) 表示“把 a 按这套规则算一次所得的结果”，不是 f 乘 a。也就是：奇数先乘 3 再加 1；偶数除以 2。<br>例如 f(5)=3×5+1=16，f(8)=8/2=4。先看规则和例子，再做下面的小题。"}, {"text": "第 2 项已经算出是 5。那么第 3 项应该用哪一步？", "options": ["仍用 10÷2＝5", "用 5×3＋1＝16", "用 5÷2＝2.5"], "answer": 1, "why": ["每轮要换成刚算出的结果，不能一直用起点 10。", "对，输入变成奇数 5，按奇数分支得 16。", "5 是奇数，这一步要切换规则。"], "hint": "每一轮都重新看当前输入，不是只在第一轮判断奇偶。", "nav": "把结果接着算", "title": "上一轮的输出，成为下一轮的输入", "intro": "原题接着给出：<b>a₁=10，a₂=f(a₁)，a₃=f(a₂)，a₄=f(a₃)，……</b>。下标 1、2、3 表示项号，不是乘数；每次把上一项的值代入 f。<br>a₁=10 是偶数，所以 a₂=f(10)=10/2=5；下一轮输入变成奇数 5，要重新选分支。反复把输出作为新输入，就是“迭代”。"}, {"text": "当前输入是 1，按题目规则下一项是什么？", "options": ["0.5", "2", "4"], "answer": 2, "why": ["1 是奇数，不走除以 2 的分支。", "奇数不是只加 1，而是先乘 3 再加 1。", "1×3＋1＝4，所以数列又回到了 4。"], "hint": "规则不会因为数字变小而改变，1 也是奇数。", "nav": "把数列算出来", "title": "先算几步，再观察发生了什么", "intro": "从 10 开始，按规则逐项得到 <b>10 → 5 → 16 → 8 → 4 → 2 → 1 → 4</b>。<br>先不要猜后面有多少项。请在实验台逐步检查每一步的奇偶和算式，特别留意 1 为什么又变回 4。"}, {"text": "本题可以从哪一项起，按“4、2、1”每 3 项分组？", "options": ["第 1 项", "第 4 项", "第 5 项"], "answer": 2, "why": ["前面 10、5、16、8 不在这组循环中。", "第 4 项是 8，它是循环前的最后一项。", "第 5 项是 4，接着是 2、1；第 8 项又回到 4。"], "hint": "先标项号，再找第一次出现循环起点 4 的位置。", "nav": "理解为什么重复", "title": "回到同一个输入，就会走同一条路", "intro": "<b>4 → 2 → 1 → 4</b>：4÷2＝2，2÷2＝1，1×3＋1＝4。又回到 4 后，下一步仍只能是 2，再下一步仍只能是 1。<br>这套规则只由当前数决定，所以从 4 出发会反复走这条路。重复的一组“4、2、1”叫一个周期，每组有 3 项。不是看到一个数重复，就不用解释后面的规则了。"}, {"text": "求前 11 项之和：剩下 7 项＝2 组＋1 项，最后多出的那一项是？", "options": ["1", "4", "7"], "answer": 1, "why": ["余 1 表示还剩一项，不表示这一项的值是 1。", "下一组从 4 开始，所以多出的这一项是 4；总和 39＋14＋4＝57。", "7 是完整一组的和，这里只剩一项。"], "hint": "按 4、2、1 的顺序，从开头取 1 项。", "nav": "先用少量项求和", "title": "前面的单算，重复的按组算", "intro": "前 4 项 10＋5＋16＋8＝<b>39</b>，先单独留下。以后每组 4＋2＋1＝<b>7</b>。<br>例如前 10 项：扣掉前 4 项，还剩 6 项，正好 2 组，总和是 39＋2×7＝53。若还有余项，要从下一组开头按顺序取，不能把“余数”直接当成项的值。"}, {"text": "原题前 2015 项之和应怎样计算？", "options": ["39＋670×7＋4＝4733", "39＋670×7＋1＝4730", "671×7＝4697"], "answer": 0, "why": ["正确：39 是前段，670×7 是整组，4 是余项。", "最后余 1 项，它的数值是 4，不能把项数 1 加进去。", "前 4 项不属于周期，剩下也不是 671 个完整周期。"], "hint": "按“前段、完整组、余项”分别写一行。", "nav": "求前 2015 项的和", "title": "项数变大，方法不变", "intro": "原题要求 a₁＋a₂＋…＋a₂₀₁₅。从 10 开始的规则和数列都没有变。<br>① 前 4 项和为 39。② 剩下 2015−4＝2011 项。③ 2011＝3×670＋1，即 670 个完整周期，另剩下一项 4。<br>现在把三部分相加：<b>前段和＋完整周期和＋余项和</b>。"}], "exam": [{"text": "对于正整数 a，当 a 为奇数时 f(a)=3a+1，当 a 为偶数时 f(a)=a/2。a₁=10，后一项为前一项经过 f 运算的结果，前 10 项的和为？", "options": ["53", "49", "46"], "answer": 0, "why": ["前 4 项和 39，后 6 项是两组，39＋14=53。", "前 4 项和 39，后 6 项是两组，39＋14=53。", "前 4 项和 39，后 6 项是两组，39＋14=53。"], "hint": ""}, {"text": "序列 8、3、1、3、1、3、1……，前 12 项和？", "options": ["31", "32", "24"], "answer": 0, "why": ["先留 8，余 11 项=5 组(3＋1)＋3，合计 31。", "先留 8，余 11 项=5 组(3＋1)＋3，合计 31。", "先留 8，余 11 项=5 组(3＋1)＋3，合计 31。"], "hint": ""}], "progressVersion": "math-lab-v3-"};
+function iterationNext(a){return a%2===0?a/2:3*a+1;}
+function iterationTerms(count){const terms=[10];while(terms.length<count)terms.push(iterationNext(terms[terms.length-1]));return terms;}
+function iterationSummary(count){const remaining=count-4,groups=Math.floor(remaining/3),remainder=remaining%3,tail=[4,2,1].slice(0,remainder);return {remaining,groups,remainder,tail,total:39+7*groups+tail.reduce((a,b)=>a+b,0)};}
+function renderIterationScene({step,scene,slider,live,$}){
+  const tokens=values=>'<div class="tiles">'+values.map(v=>`<span class="tile">${v}</span>`).join('')+'</div>';
+  if(step===0){
+    scene('<p><b>规则机器：输入一个数，只算一次。</b></p>'+slider('输入 a',1,16,8)+'<div id="ruleOutput" role="status"></div><p>换一个输入试试：5 和 8 为什么走不同的分支？</p>');
+    live(a=>{$('#ruleOutput').innerHTML=`<div class="tiles"><div class="tile" style="${a%2?'border:2px solid #2456b5':''}">a 为奇数<br>f(a)=3a+1<br>乘 3，再加 1</div><div class="tile" style="${a%2?'':'border:2px solid #2456b5'}">a 为偶数<br>f(a)=a/2<br>除以 2</div></div><div class="formula">输入 ${a} → ${a%2?'奇数':'偶数'}分支<br>${a}${a%2?'×3＋1':'÷2'}＝${iterationNext(a)}<br>输出：f(${a})＝${iterationNext(a)}</div>`;});return;
+  }
+  if(step===1||step===2){
+    let count=1;
+    scene('<p><b>从 a₁＝10 开始，一次只算下一项。</b>看清当前输入，再点按钮。</p><div id="sequenceTrace"></div><div class="actions"><button id="traceNext" class="primary">按规则算下一项 →</button><button id="traceReset">回到起点 10</button></div><p id="traceReason" role="status"></p>');
+    function draw(){const terms=iterationTerms(count),current=terms[count-1],previous=terms[count-2];$('#sequenceTrace').innerHTML=tokens(terms.map((a,i)=>`第 ${i+1} 项：${a}`))+`<div class="formula">当前输入：${current}<br>应走${current%2?'奇数：乘 3 加 1':'偶数：除以 2'}分支</div>`;$('#traceReason').textContent=count===1?'还没有做运算。10 是题目给定的起点，不是算出来的第 2 项。':`刚才用第 ${count-1} 项 ${previous} 作输入：${previous}${previous%2?'×3＋1':'÷2'}＝${current}，得到第 ${count} 项。${count>=8?'注意：第 5 项是 4，第 8 项又是 4。下一小步再解释这意味着什么。':''}`;$('#traceNext').disabled=count===11;}
+    $('#traceNext').onclick=()=>{if(count<11)count++;draw();};$('#traceReset').onclick=()=>{count=1;draw();};draw();return;
+  }
+  if(step===3){
+    scene(`<p><b>同一个输入＋同一套规则＝同一个输出。</b></p><svg viewBox="0 0 360 235" style="max-width:460px;margin:auto" role="img" aria-label="闭合循环：4 除以 2 得 2，2 除以 2 得 1，1 乘 3 加 1 又得 4"><defs><marker id="loopArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#2456b5"/></marker></defs><g fill="none" stroke="#2456b5" stroke-width="2" marker-end="url(#loopArrow)"><path d="M71 55H142"/><path d="M210 55H283"/><path d="M315 85V176H45V85"/></g><g fill="#dce9fc" stroke="#8ca8d4"><circle cx="45" cy="55" r="28"/><circle cx="177" cy="55" r="28"/><circle cx="315" cy="55" r="28"/></g><g fill="#142540" text-anchor="middle"><text x="45" y="64" font-size="28">4</text><text x="177" y="64" font-size="28">2</text><text x="315" y="64" font-size="28">1</text><text x="108" y="36" font-size="20">÷2</text><text x="247" y="36" font-size="20">÷2</text><text x="180" y="163" font-size="20">×3＋1</text><text x="180" y="215" font-size="18">又回到 4，同样的路再走一遍</text></g></svg><p>第 1～4 项：10、5、16、8（循环之前）。</p>${tokens(['第 5 项：4','第 6 项：2','第 7 项：1'])}${tokens(['第 8 项：4','第 9 项：2','第 10 项：1'])}<p>每 3 项重复一组，所以周期长度是 3。这只说明本题从 10 出发的序列，不需要猜测所有起点是否都会如此。</p>`);return;
+  }
+  function groupHTML(count,showTerms){
+    const s=iterationSummary(count);
+    let groups='';if(showTerms)for(let g=0;g<s.groups;g++)groups+=`<div class="tile">第 ${5+g*3}～${7+g*3} 项<br><b>4＋2＋1＝7</b></div>`;
+    return `<p>① 前段：第 1～4 项，10＋5＋16＋8＝<b>39</b>。</p><p>② 剩下 ${count}−4＝${s.remaining} 项，${s.remaining}＝3×${s.groups}＋${s.remainder}。</p>${showTerms?'<div class="tiles">'+groups+'</div>':''}<p>③ 完整组有 ${s.groups} 组，每组和为 7。</p><p>④ 余下 ${s.remainder} 项：<b>${s.tail.length?s.tail.join('、'):'没有余项'}</b>${s.tail.length?'（从下一组的 4 开始取）':''}。</p><div class="formula">总和＝39＋${s.groups}×7＋${s.tail.reduce((a,b)=>a+b,0)}＝${s.total}</div>`;
+  }
+  if(step===4){scene('<p><b>先试 10 项，再试 11、12 项。</b>重点观察最后剩下的项。</p>'+slider('求前多少项的和',4,16,10)+'<div id="groupOutput"></div>');live(count=>{$('#groupOutput').innerHTML=groupHTML(count,true);});return;}
+  scene('<p><b>原题的起点是 10，要求前 2015 项的和。</b>也可以输入刚才练过的小项数，比较方法是否一样。</p><form id="sumForm"><div class="controls"><label for="sumCount">项数（4～10000）</label><input id="sumCount" type="number" min="4" max="10000" step="1" value="2015" style="width:130px"><button class="primary">分成三部分</button></div></form><p id="sumError" role="status"></p><div id="sumOutput"></div>');
+  $('#sumForm').onsubmit=e=>{e.preventDefault();const count=Number($('#sumCount').value);if(!Number.isInteger(count)||count<4||count>10000){$('#sumError').textContent='请填 4 到 10000 之间的整数。';$('#sumOutput').innerHTML='';return;}$('#sumError').textContent='';$('#sumOutput').innerHTML=groupHTML(count,false);};
+}
+
 (()=>{'use strict';
-const $=s=>document.querySelector(s), key='math-lab-v1-'+LESSON.slug;
+const $=s=>document.querySelector(s), key=(LESSON.progressVersion||'math-lab-v1-')+LESSON.slug, last=LESSON.steps.length;
 let state={step:0,done:[],result:null}, storage=true, exam=null, ei=0, responses=[];
-try{const v=JSON.parse(localStorage.getItem(key));if(v&&Number.isInteger(v.step)&&v.step>=0&&v.step<=3&&Array.isArray(v.done)){state.step=v.step;state.done=v.done.filter(n=>[0,1,2].includes(n));if(Number.isInteger(v.result)&&v.result>=0&&v.result<=2)state.result=v.result;}}catch{storage=false;}
+try{const v=JSON.parse(localStorage.getItem(key));if(v&&Number.isInteger(v.step)&&v.step>=0&&v.step<=last&&Array.isArray(v.done)){state.step=v.step;state.done=v.done.filter(n=>Number.isInteger(n)&&n>=0&&n<last);if(Number.isInteger(v.result)&&v.result>=0&&v.result<=2)state.result=v.result;}}catch{storage=false;}
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));}catch{storage=false;}$('#saved').textContent=storage?'进度保存在当前浏览器。':'浏览器未允许保存；本次仍可正常学习。';};
 const fmt=n=>Number.isInteger(n)?String(n):String(Math.round(n*10000)/10000);
-function render(){save();$('#nav').innerHTML=['先猜与观察','找到原因','回到原题','独立检查'].map((n,i)=>`<button data-step="${i}" ${state.step===i?'aria-current="step"':''}>${state.done.includes(i)?'✓ ':''}${i+1}. ${n}</button>`).join('');document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{state.step=+b.dataset.step;exam=null;render();});if(state.step===3){intro();return;}const n=state.step,q=LESSON.steps[n];$('#app').innerHTML=`<article class="card"><span class="badge">第 ${n+1} 小步 / 3</span><h2>${['先做一个预测','把观察变成道理','用原题检验思路'][n]}</h2><p>${n===0?'先想想下面的问题，再用实验台验证。答错也没关系。':LESSON.logic[n-1]}</p><div id="question"></div><details id="lab" ${n>0?'open':''}><summary>动手实验台 · 拖一拖、换一换</summary><div class="scene" id="scene"></div></details><details><summary>这一课的底层逻辑</summary><ol>${LESSON.logic.map(s=>`<li>${s}</li>`).join('')}</ol></details><div class="actions"><button id="next" class="primary" ${state.done.includes(n)?'':'disabled'}>${n===2?'进入独立检查':'下一小步 →'}</button></div><p class="small">先回答当前问题，答对后继续；也可用侧边步骤自由复习。</p></article>`;question(q,false);demo();$('#next').onclick=()=>{state.step++;render();};}
+function render(){save();$('#nav').innerHTML=[...LESSON.steps.map((q,i)=>q.nav||['先猜与观察','找到原因','回到原题'][i]||'继续学习'),'独立检查'].map((n,i)=>`<button data-step="${i}" ${state.step===i?'aria-current="step"':''}>${state.done.includes(i)?'✓ ':''}${i+1}. ${n}</button>`).join('');document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{state.step=+b.dataset.step;exam=null;render();});if(state.step===last){intro();return;}const n=state.step,q=LESSON.steps[n];$('#app').innerHTML=`<article class="card"><span class="badge">第 ${n+1} 小步 / ${last}</span><h2>${q.title||['先做一个预测','把观察变成道理','用原题检验思路'][n]||q.nav}</h2><p>${q.intro||(n===0?'先想想下面的问题，再用实验台验证。答错也没关系。':LESSON.logic[n-1])}</p><div id="question"></div><details id="lab" ${n>0?'open':''}><summary>动手实验台 · 拖一拖、换一换</summary><div class="scene" id="scene"></div></details><details><summary>这一课的底层逻辑</summary><ol>${LESSON.logic.map(s=>`<li>${s}</li>`).join('')}</ol></details><div class="actions"><button id="next" class="primary" ${state.done.includes(n)?'':'disabled'}>${n===last-1?'进入独立检查':'下一小步 →'}</button></div><p class="small">先回答当前问题，答对后继续；也可用侧边步骤自由复习。</p></article>`;question(q,false);demo();$('#next').onclick=()=>{state.step++;render();};}
 function question(q,independent){$('#question').innerHTML=`<h2>${q.text}</h2><div class="options">${q.options.map((s,i)=>`<button data-answer="${i}">${String.fromCharCode(65+i)} · ${s}</button>`).join('')}</div><div id="feedback" role="status" class="feedback"></div>${independent?'':`<div class="actions"><button id="hint">给我一点提示</button></div><p class="hint" id="hintText"></p>`}`;
 document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{const a=+b.dataset.answer;if(independent){responses.push(a);ei++;examQuestion();return;}const good=a===q.answer;$('#feedback').className='feedback'+(good?' good':'');$('#feedback').textContent=(good?'✓ ':'再想一想：')+q.why[a];if(good){if(!state.done.includes(state.step))state.done.push(state.step);$('#next').disabled=false;save();}document.querySelectorAll('[data-answer]').forEach(other=>other.setAttribute('aria-pressed',String(other===b)));});if(!independent)$('#hint').onclick=()=>$('#hintText').textContent=q.hint;}
 function intro(){$('#app').innerHTML=`<article class="card"><span class="badge">换一道题 · 自己完成</span><h2>先不看提示，检查会不会迁移</h2><p>共 2 题。每题首次选择会被记下，全部完成后再看原因。可用纸笔，也可以选择“还不会”。</p><p>上次记录：${state.result===null?'还未完成':state.result+' / 2 题正确'}。建议隔一天再用纸笔复做原题。</p><button id="start" class="primary">开始独立检查</button></article>`;$('#start').onclick=()=>{exam=LESSON.exam;ei=0;responses=[];examQuestion();};}
@@ -22,21 +210,21 @@ function scene(html){$('#scene').innerHTML=html;}
 function slider(label,min,max,value,step=1){return `<div class="controls"><label for="range">${label}</label><input id="range" type="range" min="${min}" max="${max}" step="${step}" value="${value}"><output id="value" for="range"></output></div>`;}
 function live(fn){const r=$('#range');const draw=()=>{$('#value').textContent=r.value;fn(+r.value);};r.oninput=draw;draw();return draw;}
 function tiles(values){return '<div class="tiles">'+values.map(s=>`<span class="tile">${s}</span>`).join('')+'</div>';}
-function axis(points,min,max){const x=n=>40+600*(n-min)/(max-min);let out='<line x1="25" x2="675" y1="100" y2="100" stroke="#819582" stroke-width="2"/>';for(let i=min;i<=max;i+=max-min>25?3:1)out+=`<path d="M${x(i)} 100v6" stroke="#819582"/><text x="${x(i)}" y="130" text-anchor="middle" font-size="16">${i}</text>`;points.forEach((p,i)=>{out+=`<circle cx="${x(p[0])}" cy="100" r="7" fill="${i?'#ad5b2c':'#146b56'}"/><text x="${x(p[0])}" y="${40+i*24}" text-anchor="middle" font-size="18">${p[1]}</text>`;});return `<svg viewBox="0 0 700 155" role="img" aria-label="${points.map(p=>p[1]+' 在 '+fmt(p[0])).join('；')}">${out}</svg>`;}
+function axis(points,min,max){const x=n=>40+600*(n-min)/(max-min);let out='<line x1="25" x2="675" y1="100" y2="100" stroke="#617593" stroke-width="2"/>';for(let i=min;i<=max;i+=max-min>25?3:1)out+=`<path d="M${x(i)} 100v6" stroke="#617593"/><text x="${x(i)}" y="130" text-anchor="middle" font-size="16">${i}</text>`;points.forEach((p,i)=>{out+=`<circle cx="${x(p[0])}" cy="100" r="7" fill="${i?'#ad5b2c':'#2456b5'}"/><text x="${x(p[0])}" y="${40+i*24}" text-anchor="middle" font-size="18">${p[1]}</text>`;});return `<svg viewBox="0 0 700 155" role="img" aria-label="${points.map(p=>p[1]+' 在 '+fmt(p[0])).join('；')}">${out}</svg>`;}
 function demo(){const type=LESSON.demo;
 if(type==='terms'){scene('<p>把字母按同一顺序排列。改变系数或顺序，会改变“种类”吗？</p><label for="kind">与 3mn² 比较：</label><select id="kind"><option>−4n²m</option><option>5m²n</option><option>7mn²</option><option>3mn</option></select><div id="out"></div>');const draw=()=>{const i=$('#kind').selectedIndex;$('#out').innerHTML=tiles(['基准：m¹ n²',['比较：m¹ n²','比较：m² n¹','比较：m¹ n²','比较：m¹ n¹'][i]])+`<div class="formula">${['同一类：(3−4)mn² = −mn²','不同类：m、n 的指数都不匹配','同一类：(3＋7)mn² = 10mn²','不同类：n 的指数 2 ≠ 1'][i]}</div><p>换一个选项，解释是哪一个字母的指数决定了结果。</p>`;};$('#kind').onchange=draw;draw();}
 if(type==='power'){scene('<p>固定数字 4，只改变指数。观察三种写法在奇数次、偶数次时的区别。</p>'+slider('指数 n',1,5,2)+'<div id="out"></div>');live(n=>{$('#out').innerHTML=tiles(Array(n).fill('4'))+`<p>|−4|<sup>${n}</sup> = ${Array(n).fill('4').join(' × ')} = <b>${4**n}</b></p><p>−4<sup>${n}</sup> = −(${4**n}) = <b>${-(4**n)}</b></p><p>(−4)<sup>${n}</sup> = ${Array(n).fill('(−4)').join(' × ')} = <b>${(-4)**n}</b></p><p>指数表示“乘了几个相同因子”，不是乘以 ${n}。</p>`;});}
 if(type==='order'){scene('<p>每次只完成一个层级。先预测下一行，再拖动步骤。</p>'+slider('运算步骤',0,3,0)+'<div id="out"></div>');live(n=>{$('#out').innerHTML=`<div class="formula">${['−2³ × ¼ ＋ |−4|³ ÷ (−2)⁴','−8 × ¼ ＋ 64 ÷ 16','−2 ＋ 4','2'][n]}</div><p>${['先认范围：−2³ 的负号不在底数内。','乘方已完成，接着算两个乘除项。','乘除已完成，最后做有理数加法。','检查：后项 4 大于前项绝对值 2，结果应为正。'][n]}</p>`;});}
-if(type==='fee'){scene('<label for="mode">选择情境：</label><select id="mode"><option value="phone">话费：前 3 分钟共 0.22 元</option><option value="pen">水笔：前 10 支原价</option></select><p>先预测多用一个单位要多付多少，再拖动数量。</p>'+slider('总数量 x',1,40,5)+'<div id="out"></div>');const draw=live(x=>{const phone=$('#mode').value==='phone',cut=phone?3:10,extra=Math.max(0,x-cut),base=phone?.22:1.5*Math.min(x,10),price=phone?.2:.9,total=base+extra*price;$('#out').innerHTML=`<div style="display:flex;height:24px;border-radius:6px;overflow:hidden"><div style="width:${Math.min(x,cut)/40*100}%;background:#146b56"></div><div style="width:${extra/40*100}%;background:#ce8c40"></div></div>${tiles(['基础部分 '+Math.min(x,cut),'超出部分 '+extra])}<div class="formula">${fmt(base)} ＋ ${extra} × ${price} = ${total.toFixed(2)} 元</div><p>${phone?(x<=3?'还在前 3 分钟内，费用固定为 0.22 元。':'超出量是 x−3：0.22＋0.2(x−3)=0.2x−0.38。'):(x<=10?'未超过 10 支，甲店费用为 1.5x。':`甲：15＋0.9(x−10)=0.9x＋6；乙：1.2x=${(1.2*x).toFixed(2)} 元。`)}</p><p>先停在分界点，再增加 1：新增费用只来自超出部分。</p>`;});$('#mode').onchange=draw;}
+if(type==='fee'){scene('<label for="mode">选择情境：</label><select id="mode"><option value="phone">话费：前 3 分钟共 0.22 元</option><option value="pen">水笔：前 10 支原价</option></select><p>先预测多用一个单位要多付多少，再拖动数量。</p>'+slider('总数量 x',1,40,5)+'<div id="out"></div>');const draw=live(x=>{const phone=$('#mode').value==='phone',cut=phone?3:10,extra=Math.max(0,x-cut),base=phone?.22:1.5*Math.min(x,10),price=phone?.2:.9,total=base+extra*price;$('#out').innerHTML=`<div style="display:flex;height:24px;border-radius:6px;overflow:hidden"><div style="width:${Math.min(x,cut)/40*100}%;background:#2456b5"></div><div style="width:${extra/40*100}%;background:#ce8c40"></div></div>${tiles(['基础部分 '+Math.min(x,cut),'超出部分 '+extra])}<div class="formula">${fmt(base)} ＋ ${extra} × ${price} = ${total.toFixed(2)} 元</div><p>${phone?(x<=3?'还在前 3 分钟内，费用固定为 0.22 元。':'超出量是 x−3：0.22＋0.2(x−3)=0.2x−0.38。'):(x<=10?'未超过 10 支，甲店费用为 1.5x。':`甲：15＋0.9(x−10)=0.9x＋6；乙：1.2x=${(1.2*x).toFixed(2)} 元。`)}</p><p>先停在分界点，再增加 1：新增费用只来自超出部分。</p>`;});$('#mode').onchange=draw;}
 if(type==='absolute'){scene('<p>固定 A 在 −5，移动 P。找出距离相等的两个位置，再检查是否重合。</p>'+slider('P 的位置',-7,7,0)+'<div id="out"></div>');live(p=>{$('#out').innerHTML=axis([[-5,'A'],[p,'P']],-7,7)+tiles(['OA=5','OP='+Math.abs(p),'若 P=m−3，则 m='+(p+3)])+`<p>${Math.abs(p)!==5?'还不等距。尝试把 P 移到 5 或 −5。':p===-5?'等距，但两点重合，不满足“不同两点”。':'等距，且两点不同：这才是有效位置。'}</p>`;});}
 if(type==='relations'){scene('<p>具体的 x、y 改变时，比值会不会变？这里始终设 x=−y。</p>'+slider('y（0 不允许）',-5,5,2)+'<label for="z">z 的分支：</label><select id="z"><option value="1">z=1</option><option value="-1">z=−1</option></select><div id="out"></div>');const draw=live(y=>{$('#out').innerHTML=y===0?'<p class="feedback">y=0 时不能计算 x/y，原式无意义，必须排除。</p>':`<div class="formula">x=${-y}，y=${y}，x/y=−1<br>1−3×(−1)＋(${$('#z').value}) = ${4+Number($('#z').value)}</div><p>换一个非零 y：固定部分一直等于 4。</p>`;});$('#z').onchange=draw;}
 if(type==='sum'){scene('<p>逐天加入记录。比较“差值累计”和“实际量累计”，两条路应汇合。</p>'+slider('已记录天数',0,7,0)+'<div id="out"></div>');live(n=>{const all=[5,-2,-5,14,-8,22,-6],a=all.slice(0,n),positive=a.filter(v=>v>0).reduce((s,v)=>s+v,0),negative=a.filter(v=>v<0).reduce((s,v)=>s+v,0),sum=positive+negative;$('#out').innerHTML=tiles(a.map((v,i)=>`第${i+1}天：${v>0?'+':''}${v}`))+`<p>正数合计 ${positive}，负数合计 ${negative}，净变化 ${sum}。</p><div class="formula">基准法：${n}×100＋(${sum}) = ${n*100+sum}<br>逐天法：${a.map(v=>100+v).join('＋')||'0'} = ${a.reduce((s,v)=>s+100+v,0)}</div><p>两条路径结果一致，才更可靠。全部 7 天完成后再算收入。</p>`;});}
 if(type==='definition'){scene('<p>满足条件的 m、n 不止一组。改变 m，让 n 自动满足 4m²−3n=2，观察目标值。</p>'+slider('m',0,5,1)+'<div id="out"></div>');live(m=>{const n=(4*m*m-2)/3;$('#out').innerHTML=`<p>取 n=(${4*m*m}−2)/3=${fmt(n)}（小数显示为近似）。</p><div class="formula">4m²−3n = 2<br>8m²−6n＋2024 = 2×2＋2024 = 2028</div><p>m 与 n 都能变，但这个整体始终等于 2。不是必须分别求出每个字母。</p>`;});}
-if(type==='pattern'){scene('<p>每个黑格标出所在行类别。先数一行，再数这样的行有几行。</p>'+slider('图形序号 n',1,8,3)+'<div id="out"></div>');live(n=>{const side=2*n-1,cell=280/side;let cells='';for(let r=0;r<side;r++)for(let c=0;c<side;c++)cells+=`<rect x="${c*cell}" y="${r*cell}" width="${cell}" height="${cell}" fill="${(r+c)%2?'#fff':r%2?'#a76532':'#193c39'}" stroke="#c6d4c2"/>`;$('#out').innerHTML=`<svg viewBox="0 0 300 290" style="max-width:310px;margin:auto" role="img" aria-label="${side}乘${side}棋盘，黑格${n*n+(n-1)**2}个">${cells}</svg><p>深绿：${n} 行，每行 ${n} 个；棕色：${n-1} 行，每行 ${n-1} 个。两色都表示原题中的黑格。</p><div class="formula">${n}²＋${n-1}² = ${n*n+(n-1)**2}</div><p>总格数 ${side}²=${side*side}；黑格比白格多 1，也得到 (${side*side}＋1)÷2。</p>`;});}
-if(type==='iteration'){scene('<p>先猜下一项，再增加项数。留意：重复一个数后，确定的规则会把后续路线也重复。</p>'+slider('显示前几项',1,16,1)+'<div id="out"></div>');live(n=>{let a=[10];while(a.length<n){const last=a.at(-1);a.push(last%2?3*last+1:last/2);}$('#out').innerHTML=tiles(a.map((v,i)=>`a${i+1}：${v}`))+`<div class="formula">当前 ${a.at(-1)} 是${a.at(-1)%2?'奇':'偶'}数，下一项用${a.at(-1)%2?'3a＋1':'a÷2'}得到 ${a.at(-1)%2?3*a.at(-1)+1:a.at(-1)/2}</div><p>已显示部分的和：${a.reduce((s,v)=>s+v,0)}。${n>=8?'第 5 项与第 8 项都是 4，此后重复 4→2→1→4。':'继续观察，循环并非从第 1 项开始。'}</p>`;});}
+if(type==='pattern'){scene('<p>每个黑格标出所在行类别。先数一行，再数这样的行有几行。</p>'+slider('图形序号 n',1,8,3)+'<div id="out"></div>');live(n=>{const side=2*n-1,cell=280/side;let cells='';for(let r=0;r<side;r++)for(let c=0;c<side;c++)cells+=`<rect x="${c*cell}" y="${r*cell}" width="${cell}" height="${cell}" fill="${(r+c)%2?'#fff':r%2?'#a76532':'#142540'}" stroke="#c3d1e5"/>`;$('#out').innerHTML=`<svg viewBox="0 0 300 290" style="max-width:310px;margin:auto" role="img" aria-label="${side}乘${side}棋盘，黑格${n*n+(n-1)**2}个">${cells}</svg><p>深蓝：${n} 行，每行 ${n} 个；棕色：${n-1} 行，每行 ${n-1} 个。两色都表示原题中的黑格。</p><div class="formula">${n}²＋${n-1}² = ${n*n+(n-1)**2}</div><p>总格数 ${side}²=${side*side}；黑格比白格多 1，也得到 (${side*side}＋1)÷2。</p>`;});}
+if(type==='iteration'){renderIterationScene({step:state.step,scene,slider,live,$});}
 if(type==='brackets'){scene('<p>同一个 U，用整体法和展开法算，结果应一致。这里固定 b=3，改变 a。</p>'+slider('a',-3,5,2)+'<div id="out"></div>');live(a=>{const u=2*(a+3)-3*a;$('#out').innerHTML=`<div class="formula">U=2(${a}＋3)−(${a})×3=${u}<br>整体法：3U−U = 2×(${u}) = ${2*u}<br>展开法：4a＋4b−2ab = ${4*a}＋12−(${6*a}) = ${2*u}</div><p>无论怎样改变 a，两种算法一致。回到原题的条件 a=2、b=3 时，结果为 8。</p>`;});}
-if(type==='coeff'){scene('<label for="params">选择参数：</label><select id="params"><option value="0">n=1，m=4：只剩二次项</option><option value="1">n=2，m=1：只剩一次项</option><option value="2">n=2，m=4：两项都消失</option></select><p>先选参数，再移动 x。想让所有 x 都给出同一结果，需要去掉哪些项？</p>'+slider('x',-3,3,0)+'<div id="out"></div>');const draw=live(x=>{const pairs=[[1,4],[2,1],[2,4]], [n,m]=pairs[+$('#params').value],a=3*n-6,b=m-4;$('#out').innerHTML=`<div class="formula">(${a})x²＋(${b})x−14<br>x=${x} 时，值为 ${a*x*x+b*x-14}</div><p>x² 的系数：${a}；x 的系数：${b}。${a===0&&b===0?'两项均消失，只剩常数 −14。':'仍有含 x 的项；某一次恰好等于 −14，不代表与 x 无关。'}</p>`;});$('#params').onchange=draw;}
-if(type==='rolling'){scene('<label for="direction">两圆方向：</label><select id="direction"><option value="0">大向右，小向右</option><option value="1">大向左，小向左</option><option value="2">大向右，小向左</option><option value="3">大向左，小向右</option></select><p>数轴刻度以 π 为单位；大、小两点表示当时圆与数轴的接触位置。</p>'+slider('时间（秒）',0,9,0,.5)+'<div id="out"></div><button id="target">到达相距 9π 的时刻</button><details><summary>再看往返运动：第 26(1)</summary><div class="scroll"><table><tr><th>次数</th><th>本次时间</th><th>累计时间</th><th>位置</th></tr>'+[-1,2,-4,-2,3,6].map((t,i)=>`<tr><td>${i+1}</td><td>${t}</td><td>${[-1,1,-3,-5,-2,4][i]}</td><td>${[-2,2,-6,-10,-4,8][i]}π</td></tr>`).join('')+'</table></div><p>最远：第 4 次，距离 10π。总路程：(1＋2＋4＋2＋3＋6)×2π=36π。最终距离：|8π|=8π。</p></details>');const draw=live(t=>{const i=+$('#direction').value,[a,b]=[[2,1],[-2,-1],[2,-1],[-2,1]][i],big=a*t,small=b*t;$('#out').innerHTML=axis([[big,'大'],[small,'小']],-18,18)+`<div class="formula">大：${fmt(big)}π；小：${fmt(small)}π<br>间距 = |${fmt(big)}−(${fmt(small)})|π = ${fmt(Math.abs(big-small))}π</div><p>${i<2?'同向：每秒增加 (2−1)π=π。':'异向：每秒增加 (2＋1)π=3π。'}${Math.abs(big-small)===9?'✓ 已到目标距离。记下这组有序位置，再切换方向。':''}</p>`;});$('#direction').onchange=draw;$('#target').onclick=()=>{$('#range').value=+$('#direction').value<2?9:3;draw();};}
+if(type==='coeff'){scene('<p>这个实验中，A=(3/2)nx²−2x−1，B=2x²−(1/3)mx＋4。化简后，2A−3B=(3n−6)x²＋(m−4)x−14。m、n 是可调整的参数；要研究选什么参数，才能让 x 改变时结果保持不变。</p><label for="params">选择参数：</label><select id="params"><option value="0">n=1，m=4：只剩二次项</option><option value="1">n=2，m=1：只剩一次项</option><option value="2">n=2，m=4：两项都消失</option></select><p>先选参数，再移动 x。想让所有 x 都给出同一结果，需要去掉哪些项？</p>'+slider('x',-3,3,0)+'<div id="out"></div>');const draw=live(x=>{const pairs=[[1,4],[2,1],[2,4]], [n,m]=pairs[+$('#params').value],a=3*n-6,b=m-4;$('#out').innerHTML=`<div class="formula">(${a})x²＋(${b})x−14<br>x=${x} 时，值为 ${a*x*x+b*x-14}</div><p>x² 的系数：${a}；x 的系数：${b}。${a===0&&b===0?'两项均消失，只剩常数 −14。':'仍有含 x 的项；某一次恰好等于 −14，不代表与 x 无关。'}</p>`;});$('#params').onchange=draw;}
+if(type==='rolling'){scene('<label for="direction">两圆方向：</label><select id="direction"><option value="0">大向右，小向右</option><option value="1">大向左，小向左</option><option value="2">大向右，小向左</option><option value="3">大向左，小向右</option></select><p>数轴刻度以 π 为单位；大、小两点表示当时圆与数轴的接触位置。</p>'+slider('时间（秒）',0,9,0,.5)+'<div id="out"></div><button id="target">到达相距 9π 的时刻</button><details><summary>再看往返运动</summary><div class="scroll"><table><tr><th>次数</th><th>本次时间</th><th>累计时间</th><th>位置</th></tr>'+[-1,2,-4,-2,3,6].map((t,i)=>`<tr><td>${i+1}</td><td>${t}</td><td>${[-1,1,-3,-5,-2,4][i]}</td><td>${[-2,2,-6,-10,-4,8][i]}π</td></tr>`).join('')+'</table></div><p>最远：第 4 次，距离 10π。总路程：(1＋2＋4＋2＋3＋6)×2π=36π。最终距离：|8π|=8π。</p></details>');const draw=live(t=>{const i=+$('#direction').value,[a,b]=[[2,1],[-2,-1],[2,-1],[-2,1]][i],big=a*t,small=b*t;$('#out').innerHTML=axis([[big,'大'],[small,'小']],-18,18)+`<div class="formula">大：${fmt(big)}π；小：${fmt(small)}π<br>间距 = |${fmt(big)}−(${fmt(small)})|π = ${fmt(Math.abs(big-small))}π</div><p>${i<2?'同向：每秒增加 (2−1)π=π。':'异向：每秒增加 (2＋1)π=3π。'}${Math.abs(big-small)===9?'✓ 已到目标距离。记下这组有序位置，再切换方向。':''}</p>`;});$('#direction').onchange=draw;$('#target').onclick=()=>{$('#range').value=+$('#direction').value<2?9:3;draw();};}
 }
 $('#reset').onclick=()=>{if(confirm('清除本课的进度和检查记录，重新学习？')){state={step:0,done:[],result:null};exam=null;render();}};
 render();

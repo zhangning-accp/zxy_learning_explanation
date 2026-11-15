@@ -180,6 +180,7 @@ catalog = lessons + [dict(slug='14-动点问题', title='动点问题：一步�
 catalog.append(dict(slug='15-角的比例与平分线',title='角的比例与平分线：找到那半份',goal='用等份角尺、方程与角差三种思路，理解比例和平分线。'))
 # Embed the common theme so every HTML page still works offline.
 angle = (ROOT / 'tools/angle_lesson.html').read_text(encoding='utf-8')
+angle = angle.replace('@@ANGLE_ADAPTIVE@@', (ROOT / 'tools/angle_adaptive.js').read_text(encoding='utf-8'))
 (OUT / '15-角的比例与平分线.html').write_text(angle.replace('</style>', '</style>' + THEME_BLOCK, 1), encoding='utf-8')
 moving_path = OUT / '14-动点问题.html'
 moving = moving_path.read_text(encoding='utf-8')

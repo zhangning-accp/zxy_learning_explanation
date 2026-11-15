@@ -1,6 +1,13 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>角的比例与平分线 · 数学小课堂</title>
 <style>
 :root{--ink:#193c39;--green:#146b56;--paper:#f5f5ed;--line:#c8d8cf;--orange:#a7470c}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Microsoft YaHei",system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:26px 24px}a{color:var(--green)}header{display:flex;justify-content:space-between;gap:20px;align-items:center}h1{font-size:clamp(27px,4vw,38px);line-height:1.4;margin:30px 0 12px}h2{font-size:23px;line-height:1.5}p{margin:12px 0}.muted{color:#596e64;font-size:15px}.task{border-bottom:1px solid var(--line);padding-bottom:22px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}.figure,.lesson{background:#fffefa;border:1px solid var(--line);border-radius:16px;padding:22px;min-width:0}svg{display:block;width:100%;height:auto}svg text{font-family:inherit}button,input,select{font:inherit;color:inherit}button{background:white;border:1px solid #a9c0b3;border-radius:9px;padding:9px 14px;min-height:44px;cursor:pointer}button:hover{background:#e4eee2}button[aria-pressed=true],.primary{background:var(--green);color:white}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #aa6425;outline-offset:3px}input{max-width:100%;border:1px solid #a9c0b3;border-radius:6px;padding:7px;min-height:44px}input[type=number]{width:100px}input[type=range]{width:100%;accent-color:var(--green)}select{max-width:100%;min-height:44px;padding:6px}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0 15px}.equation{font-size:20px;line-height:1.8;color:var(--green);overflow-wrap:anywhere}.feedback{margin:15px 0;padding:10px 0;min-height:30px;font-weight:600}.answer{display:grid;gap:8px}.answer button{text-align:left}.rail{display:flex;gap:6px;margin:16px 0}.rail button{flex:1;padding:5px}.explain{margin-top:30px;padding-top:15px;border-top:1px solid var(--line)}.bar{height:38px;display:flex;margin:15px 0}.bar span{flex:1;text-align:center;border:1px solid #9bb5aa;background:#e2eee1;font-size:14px}.bar span:nth-child(n+7){background:#f3e5d4}.proof{background:#edf3e8;padding:16px;border-radius:10px}.exam{margin:30px 0}summary{cursor:pointer;min-height:44px}::selection{background:#d1e7c9}footer{border-top:1px solid var(--line);padding-top:20px;margin-top:30px}@media(max-width:760px){main{padding:18px 14px}.layout{grid-template-columns:1fr;gap:16px}.figure,.lesson{padding:17px}.tabs button{flex:1}header{font-size:14px}.rail{flex-wrap:wrap}.rail button{flex:0 0 calc(25% - 6px)}}
+.adaptive-entry { margin: 24px 0; }
+.adaptive-entry h2 { margin-top: 0; }
+#adaptivePanel { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 12px; }
+#adaptivePanel > button { margin: 6px 8px 0 0; }
+#adaptivePanel li + li { margin-top: 14px; }
+.adaptive-diagram { max-width: 320px; background: var(--wash); border: 1px solid var(--line); border-radius: 6px; }
+#adaptiveStatus:empty { display: none; }
 </style><style id="math-theme">
 :root {
   --ink: #142540;
@@ -164,11 +171,19 @@ dialog::backdrop { background: #13294588; }
 </style>
 <main class="angle-page"><header><a href="index.html">← 数学小课堂</a><span>第 15 课</span></header><h1>角的比例与平分线</h1><p>先认清每个角，再用三种思路把已知条件连起来。</p>
 <section class="task"><h2>已知条件与求解目标</h2><p>如图，∠AOB∶∠BOC＝3∶2，OD是∠BOC的平分线，OE是∠AOC的平分线，且∠BOE＝16°。求：①∠DOE；②∠AOC。</p><p class="muted">所有射线从O出发；从OA向OC依次经过OE、OB、OD。角名中间的字母是顶点，例如∠BOE的顶点是O，两边是OB、OE。</p></section>
+<section class="lesson adaptive-entry" aria-labelledby="adaptive-title">
+  <h2 id="adaptive-title">先看看哪一步需要练</h2>
+  <p>先独立回答三个小问题，再选出你用到的理由。接下来的练习会随作答调整。</p>
+  <div class="row"><button class="primary" id="adaptiveStart">开始学习</button><button id="adaptiveReview" hidden>看学习记录</button><button id="openGuided" aria-expanded="false">查看完整讲解</button></div>
+  <div id="adaptivePanel" hidden></div>
+  <p id="adaptiveStatus" role="status" aria-live="polite" class="muted"></p>
+</section>
+<div id="guidedAngleLesson" hidden>
 <div class="layout"><section class="figure"><h2>看图，选中一个角</h2><label for="angle">高亮角：</label><select id="angle"><option value="BOE">∠BOE</option><option value="AOB">∠AOB</option><option value="BOC">∠BOC</option><option value="AOC">∠AOC</option><option value="DOE">∠DOE</option><option value="COD">∠COD</option><option value="COE">∠COE</option></select><div id="diagram"></div><p id="diagramCaption" class="muted"></p><p class="muted">这是按题目关系重绘的图。解题依据是比例与平分关系，不靠量图猜角度。</p></section>
 <section class="lesson"><p class="muted" id="stepCount"></p><h2 id="stepTitle"></h2><div id="stepText"></div><div id="question" class="answer"></div><p id="feedback" class="feedback" role="status" aria-live="polite"></p><div class="row"><button id="prev">上一步</button><button id="next" class="primary">下一步</button></div><nav class="rail" aria-label="学习步骤" id="steps"></nav><button id="reset">重新学习</button></section></div>
 <section class="explain"><h2>同一道题，三种思路</h2><p>选一种自己能讲明白的方法。三种展示共用同一组条件，拖动时只有角的大小改变，3∶2和两条平分关系始终保留。</p><div class="tabs" aria-label="解题方法"><button data-method="0" aria-pressed="true">① 等份角尺</button><button data-method="1" aria-pressed="false">② 方程联动</button><button data-method="2" aria-pressed="false">③ 角差抵消</button></div><div class="layout"><div><label for="unit">改变一份角的大小：<output id="unitValue">32°</output></label><input id="unit" type="range" min="12" max="35" value="32" step="1"><button id="restore">回到题目条件：∠BOE＝16°</button><div id="experiment"></div><p class="muted">滑块是探索工具。只有∠BOE＝16°时才满足本题全部条件。</p></div><div id="methodText"></div></div></section>
 <section class="exam"><h2>换个条件，独立试一试</h2><p>仍有∠AOB∶∠BOC＝3∶2，两条平分线和射线顺序不变。现在∠BOE＝12°。请先在纸上画图，求两个角。</p><form id="exam"><p><label>∠DOE＝<input name="doe" type="number" step="any" required> °</label></p><p><label>∠AOC＝<input name="aoc" type="number" step="any" required> °</label></p><button class="primary">检查答案</button><button type="button" id="examHint">给一点提示</button></form><p id="examFeedback" role="status" aria-live="polite"></p></section>
-<details><summary>完整书写示范：学完后再核对</summary><p>设∠AOB＝3x°，∠BOC＝2x°，则∠AOC＝5x°。因为OE平分∠AOC，所以∠AOE＝2.5x°。由图中的射线顺序，∠BOE＝∠AOB−∠AOE＝0.5x°＝16°，解得x＝32。</p><p>因为OD平分∠BOC，所以∠BOD＝x°＝32°。所以∠DOE＝∠DOB＋∠BOE＝32°＋16°＝48°；∠AOC＝5x°＝160°。</p><p>检验：∠AOB＝96°，∠BOC＝64°，比为3∶2；∠AOE＝∠EOC＝80°，∠BOD＝∠DOC＝32°，∠BOE＝96°−80°＝16°。</p></details><footer><a href="index.html">回到全部课程</a><p class="muted">可离线使用。学习步骤保存在当前浏览器；独立检查不计入考试成绩。</p></footer></main>
+<details><summary>完整书写示范：学完后再核对</summary><p>设∠AOB＝3x°，∠BOC＝2x°，则∠AOC＝5x°。因为OE平分∠AOC，所以∠AOE＝2.5x°。由图中的射线顺序，∠BOE＝∠AOB−∠AOE＝0.5x°＝16°，解得x＝32。</p><p>因为OD平分∠BOC，所以∠BOD＝x°＝32°。所以∠DOE＝∠DOB＋∠BOE＝32°＋16°＝48°；∠AOC＝5x°＝160°。</p><p>检验：∠AOB＝96°，∠BOC＝64°，比为3∶2；∠AOE＝∠EOC＝80°，∠BOD＝∠DOC＝32°，∠BOE＝96°−80°＝16°。</p></details></div><footer><a href="index.html">回到全部课程</a><p class="muted">可离线使用。学习步骤保存在当前浏览器；独立检查不计入考试成绩。</p></footer></main>
 <script>
 const $=s=>document.querySelector(s),points={A:0,E:2.5,B:3,D:4,C:5};
 function geometry(u){return {AOB:3*u,BOC:2*u,AOC:5*u,BOE:u/2,DOE:1.5*u,COD:u,COE:2.5*u};}
@@ -205,4 +220,253 @@ const texts=[`<h3>把角展开成一把“份数尺”</h3><p>每个小格表示
 `<h3>共同部分相减，为什么只剩一半？</h3><div class="row"><button data-proof="0" aria-pressed="${proof===0}">看COE</button><button data-proof="1" aria-pressed="${proof===1}">看COD</button><button data-proof="2" aria-pressed="${proof===2}">看两角之差</button></div><p>从同一条边OC出发，COE包含COD。去掉重合的COD，留下DOE。</p><p class="equation">DOE＝COE−COD<br>＝½AOC−½BOC<br>＝½(AOC−BOC)＝½AOB</p><p>这一步来自两次平分和角的相减，不靠图上看起来相等。当前：${g.COE}°−${g.COD}°＝${g.DOE}°，正好是${g.AOB}°的一半。</p><p>又因为DOB＝½BOC，而DOE＝DOB＋BOE，所以BOE＝½(AOB−BOC)。比例是3∶2，差为1份，BOE就是半份。DOE是1.5份，恰好是BOE的3倍。</p><p class="equation">DOE＝3×16°＝48°<br>AOB＝2×48°＝96°<br>AOC＝96°×(5÷3)＝160°</p><p class="muted">这种加减写法依赖本题射线的位置顺序；换图时要先确认谁包含谁。</p>`];$('#methodText').innerHTML=texts[method];}
 document.querySelectorAll('[data-method]').forEach(b=>b.onclick=()=>{method=+b.dataset.method;document.querySelectorAll('[data-method]').forEach(x=>x.setAttribute('aria-pressed',x===b));experiment();});$('#methodText').onclick=e=>{if(e.target.matches('[data-proof]')){proof=+e.target.dataset.proof;experiment();}};$('#unit').oninput=experiment;$('#restore').onclick=()=>{$('#unit').value=32;experiment();};
 $('#exam').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),a=Number(f.get('doe')),b=Number(f.get('aoc'));$('#examFeedback').textContent=a===36&&b===120?'两题都对：半份＝12°，一份＝24°，DOE＝36°，AOC＝120°。试着不用看讲解，说明半份是怎么来的。':a===36?'DOE正确。整个AOC是5份，也就是10个半份，再检查第二空。':b===120?'AOC正确。DOE跨过3个半份，再检查第一空。':'先别套上一次的48°和160°。这次半份为12°；先求一份，再分别看DOE、AOC占几份。';};$('#examHint').onclick=()=>{$('#examFeedback').textContent='条件只改变了角的大小，份数关系没变。BOE是半份，DOE是1.5份，AOC是5份。';};render();experiment();
+</script>
+<script>(() => {
+  const panel = document.querySelector('#adaptivePanel');
+  const status = document.querySelector('#adaptiveStatus');
+  const start = document.querySelector('#adaptiveStart');
+  const review = document.querySelector('#adaptiveReview');
+  const guided = document.querySelector('#guidedAngleLesson');
+  const openGuided = document.querySelector('#openGuided');
+  const key = 'math-angle-adaptive-v1';
+
+  // Each question has an independent answer and reason, with a separate later check.
+  const paths = [
+    {
+      title: '找准平分线所分的角',
+      lessonStep: 0,
+      prompt: '先指出大角的两条边，再找夹在中间的射线。沿这条射线分出的两个小角相等。',
+      practice: ['∠MON＝54°。OP在OM、ON之间，并平分∠MON。∠MOP是多少？', '27°', ['54°', '108°'], 'OP把54°平均分成两个角。', ['OP让每个角保持54°。', '从OM到OP要经过两个54°。']],
+      probe: ['题目给出OD平分∠BOC。它能直接说明哪两个角相等？', '∠BOD和∠DOC', ['∠DOE和∠EOB', '∠AOE和∠DOC'], 'OB、OC是两条外边，OD是分界线。', ['OD与OE都经过O，所以两边的角相等。', '图中有两条平分线，它们分出的所有角都相等。']],
+      check: ['射线OS在OR、OT之间并平分∠ROT。若∠SOT＝31°，∠ROT是多少？', '62°', ['31°', '15.5°'], '∠ROT由两个31°的小角拼成。', ['平分后的角等于整个角。', '应把已知的小角再平分一次。']],
+      later: ['∠XQZ＝74°。QY平分∠XQZ。∠YQZ是多少？', '37°', ['74°', '148°'], '整个角被QY分成大小相等的两半。', ['整个角的度数就是每个小角的度数。', '应把整个角的度数乘以2。']]
+    },
+    {
+      title: '把比例换成等份',
+      lessonStep: 1,
+      prompt: '把两个角按比看成大小相同的小份。整个角的度数要除以总份数，才能得到每份的大小。',
+      probe: ['∠AOB∶∠BOC＝3∶2，OB在∠AOC内部。如果把∠AOB看成3份，∠AOC有几份？', '5份', ['3份', '1份'], '相邻的两块共3＋2份，每份同样大。', ['∠AOC只包含∠AOB那3份。', '整个角应取两小角相差的份数。']],
+      practice: ['相邻两角的比为4∶3，合起来是84°。每一份是多少度？', '12°', ['21°', '7°'], '总角度对应7份，计算84÷7。', ['84°只对应4份。', '4＋3得到的7就是每份的度数。']],
+      check: ['一个96°的角被分成3∶5的两个小角，较小的角是多少度？', '36°', ['12°', '60°'], '96°对应8份，较小的角占3份。', ['求出一份就得到了较小的角。', '较小的角占5份。']],
+      later: ['两个角的和为98°，比为2∶5。较小的角是多少度？', '28°', ['14°', '70°'], '98°对应7份，较小的角占2份。', ['较小角就是一份。', '较小角占5份。']]
+    },
+    {
+      title: '根据射线位置选择加减',
+      lessonStep: 2,
+      prompt: '先沿着边走一遍。相邻两块拼成整个角时相加，从大角里取出剩余的一块时相减。',
+      probe: ['从OA向OB先经过OE。用∠AOB和∠AOE表示∠BOE，应选哪一个式子？', '∠AOB−∠AOE', ['∠AOB＋∠AOE', '∠AOE−∠AOB'], '∠AOB包含∠AOE和∠EOB，去掉前一块就得到后一块。', ['都从OA出发的两个角可以直接合并。', '∠AOE是包含∠AOB的大角。']],
+      practice: ['按OA、OB、OC的顺序，∠AOC＝86°，∠AOB＝52°。∠BOC是多少？', '34°', ['138°', '52°'], '∠AOC由∠AOB和∠BOC拼成，应算86°−52°。', ['两个已知角是相邻的两块，应相加。', 'OB一定平分∠AOC。']],
+      check: ['从OE向OD先经过OB。若∠EOB＝14°、∠BOD＝25°，∠EOD是多少？', '39°', ['11°', '25°'], 'OB把∠EOD分成相邻的14°和25°，应相加。', ['∠BOD包含∠EOB，所以应相减。', '只取两块中较大的那块。']],
+      later: ['依次有OP、OQ、OR三条射线。∠POR＝91°，∠QOR＝37°。∠POQ是多少？', '54°', ['128°', '37°'], '去掉整角里的∠QOR，留下∠POQ。', ['两个已知角是相邻的角，应相加。', 'OQ一定平分∠POR。']]
+    }
+  ];
+
+  const baseQueue = phase => paths.map((_, index) => ({ index, phase }));
+  function readState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      const validTask = task => Number.isInteger(task?.index) && paths[task.index]
+        && ['probe', 'practice', 'check', 'later'].includes(task.phase);
+      if (saved && Array.isArray(saved.attempts) && saved.attempts.every(validTask)
+        && Array.isArray(saved.queue) && saved.queue.every(validTask)) return saved;
+    } catch {}
+    return null;
+  }
+  let session = readState();
+  function save() {
+    try {
+      localStorage.setItem(key, JSON.stringify(session));
+    } catch {
+      status.textContent = '当前浏览器无法保存进度。本次仍可继续练习。';
+    }
+  }
+
+  function choices(correct, other, rotation) {
+    const options = [...other];
+    options.splice(rotation % 3, 0, correct);
+    return options;
+  }
+
+  function currentQuestion() {
+    const task = session.queue[0];
+    const path = paths[task.index];
+    const [question, answer, alternatives, reason, otherReasons] = path[task.phase];
+    return { task, path, question, answer, alternatives, reason, otherReasons };
+  }
+
+  function showGuided(show) {
+    guided.hidden = !show;
+    openGuided.setAttribute('aria-expanded', show);
+    openGuided.textContent = show ? '收起完整讲解' : '查看完整讲解';
+  }
+
+  function begin() {
+    session = { queue: baseQueue('probe'), attempts: [], answer: null, hint: false, viewedGuide: false, feedback: '' };
+    showGuided(false);
+    save();
+    render();
+  }
+
+  function nextTask() {
+    session.feedback = '';
+    session.answer = null;
+    session.hint = false;
+    session.viewedGuide = !guided.hidden;
+    // Plan the next round only after all three initial observations are in.
+    if (session.queue.length === 0 && !session.attempts.some(attempt => attempt.phase !== 'probe')) {
+      session.queue = session.attempts.flatMap(attempt => {
+        const needsPractice = !attempt.supported || attempt.helped;
+        const check = { index: attempt.index, phase: 'check' };
+        return needsPractice ? [{ index: attempt.index, phase: 'practice' }, check] : [check];
+      });
+    }
+    save();
+    render();
+  }
+
+  function record(choice) {
+    const { task, path, answer, reason } = currentQuestion();
+    const correctAnswer = session.answer === answer;
+    const correctReason = choice === reason;
+    const unsure = session.answer === '还没想好' || choice === '理由还不确定';
+    const helped = session.hint || session.viewedGuide;
+    const supported = correctAnswer && correctReason;
+    session.attempts.push({ ...task, answer: session.answer, reason: choice, helped, supported, unsure });
+    session.queue.shift();
+    if (task.phase === 'probe') {
+      session.feedback = supported && !helped
+        ? '答案和理由一致。接下来用另一道题确认。'
+        : unsure ? '这一步的证据还不够。等三个问题答完，会安排一道小练习。'
+        : correctAnswer ? '答案对了，理由还需要确认。等三个问题答完，再练这一处。'
+        : '已记录这一步的作答，等三个问题答完再一起看。';
+    } else if (supported) {
+      session.feedback = (helped || task.phase === 'practice' ? '这一步做对了。' : '这次独立答对，理由也成立。') + ' ' + reason;
+    } else {
+      session.feedback = (correctAnswer ? '答案相符，理由还需确认。' : '回到这条关系再看一遍。') + ' ' + path.prompt + ' 这道题可用的理由是：' + reason;
+    }
+    save();
+    render();
+  }
+
+  function button(text, callback, parent = panel) {
+    const element = document.createElement('button');
+    element.type = 'button';
+    element.textContent = text;
+    element.onclick = callback;
+    parent.append(element);
+    return element;
+  }
+
+  function renderSummary() {
+    const checked = session.attempts.filter(attempt => attempt.phase === 'check' || attempt.phase === 'later');
+    const latest = paths.map((_, index) => checked.filter(attempt => attempt.index === index).at(-1));
+    const list = document.createElement('ul');
+    for (const [index, path] of paths.entries()) {
+      const attempt = latest[index];
+      const first = session.attempts.find(item => item.index === index && item.phase === 'probe');
+      if (!first) continue;
+      const result = !attempt || attempt.unsure ? '证据不足，建议继续观察' : attempt.supported && !attempt.helped
+        ? '本次独立复查通过' : attempt.supported ? '提示后通过，可再独立试一次' : '这一关系需要再练';
+      const row = document.createElement('li');
+      const title = document.createElement('b');
+      title.textContent = `${path.title} · ${result}`;
+      row.append(title, document.createElement('br'), `首次选择：${first.answer}`, document.createElement('br'), `理由：${first.reason}`);
+      if (attempt) row.append(document.createElement('br'), `最近一次：${attempt.answer}。理由：${attempt.reason}${attempt.helped ? '（用过帮助）' : ''}`);
+      list.append(row);
+    }
+    const helpedCount = session.attempts.filter(attempt => attempt.helped).length;
+    panel.innerHTML = `<h3>本课学习记录</h3><p>已作答 ${session.attempts.length} 次，其中 ${helpedCount} 次用过提示或讲解。</p>`;
+    panel.append(list);
+    const complete = !session.queue.length && !session.feedback;
+    if (complete && !checked.some(attempt => attempt.phase === 'later')) {
+      button('下次用新题复查', () => {
+        session.queue = baseQueue('later');
+        showGuided(false);
+        save();
+        render();
+      });
+    }
+    if (!complete) button('继续当前学习', render);
+    if (complete) button('重新做一次起步题', begin);
+  }
+
+  function render() {
+    start.textContent = session ? '继续学习' : '开始学习';
+    review.hidden = !session?.attempts.length;
+    if (!session) return;
+    panel.hidden = false;
+    if (session.feedback) {
+      panel.innerHTML = '<p class="feedback" role="status"></p>';
+      panel.querySelector('.feedback').textContent = session.feedback;
+      button('继续', nextTask).className = 'primary';
+      return;
+    }
+    if (!session.queue.length) {
+      renderSummary();
+      return;
+    }
+    const { task, path, question, answer, alternatives, reason, otherReasons } = currentQuestion();
+    const heading = { probe: '起步看看', practice: '补练一步', check: '换题复查', later: '再次独立复查' }[task.phase];
+    // Show the diagram on the initial geometry questions without revealing the reason.
+    const figure = task.phase === 'probe' && task.index !== 1 ? `<div class="adaptive-diagram">${diagram(32, 'BOE')}</div>` : '';
+    const priorProbe = session.attempts.find(item => item.index === task.index && item.phase === 'probe');
+    const explanation = task.phase === 'practice'
+      ? `<p>刚才这一步还需要确认。${path.prompt}</p>`
+      : task.phase === 'check' && priorProbe?.supported && !priorProbe.helped
+        ? '<p>刚才的答案和理由一致，直接试一道新题。</p>' : '';
+    panel.innerHTML = `<h3>${heading} · ${path.title}</h3>${explanation}${figure}<p><b>${question}</b></p><div class="answer"></div>`;
+    const options = panel.querySelector('.answer');
+    if (session.answer === null) {
+      function chooseAnswer(choice) {
+        session.answer = choice;
+        save();
+        render();
+      }
+      const rotation = ({ probe: [0, 2, 1], practice: [1, 0, 2], check: [2, 1, 0], later: [1, 2, 0] })[task.phase][task.index];
+      for (const choice of [...choices(answer, alternatives, rotation), '还没想好']) button(choice, () => chooseAnswer(choice), options);
+    } else {
+      const label = document.createElement('p');
+      label.textContent = `已选：${session.answer}。先自己说一遍理由，再选与你思路最接近的一项。`;
+      options.append(label);
+      const rotation = ({ probe: [2, 0, 1], practice: [0, 2, 1], check: [1, 0, 2], later: [2, 1, 0] })[task.phase][task.index];
+      for (const choice of [...choices(reason, otherReasons, rotation), '理由还不确定']) button(choice, () => record(choice), options);
+    }
+    if (session.hint) {
+      const hint = document.createElement('p');
+      hint.className = 'hint';
+      hint.textContent = path.prompt;
+      panel.append(hint);
+    } else {
+      button('拆开提示', () => {
+        session.hint = true;
+        save();
+        render();
+      });
+    }
+    if (task.phase === 'practice') button('回看对应讲解', () => {
+      session.viewedGuide = true;
+      save();
+      showGuided(true);
+      document.querySelector(`[data-step="${path.lessonStep}"]`).click();
+      guided.scrollIntoView();
+    });
+  }
+
+  start.onclick = () => {
+    if (!session) begin();
+    else render();
+  };
+  review.onclick = () => { panel.hidden = false; renderSummary(); };
+  openGuided.onclick = () => {
+    if (guided.hidden && session?.queue.length && !session.feedback) {
+      session.viewedGuide = true;
+      save();
+    }
+    showGuided(guided.hidden);
+  };
+  if (session) {
+    start.textContent = '继续学习';
+    review.hidden = !session.attempts.length;
+  }
+})();
 </script></html>

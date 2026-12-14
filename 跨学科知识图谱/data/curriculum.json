@@ -1,0 +1,2972 @@
+{
+  "source": {
+    "查询日期": "2026-12-13",
+    "智启报告的记录版本": "v2.20261019.1",
+    "核对范围": "知识点依据智启查询与分册资料整理，例子由项目编写。标注“活动定位”的课名来自相关活动，章课仍需核对学校用书。",
+    "智启离线资料": "智启分册资料于 2026-12-14 核对，各册版本可能不同。"
+  },
+  "books": [
+    {
+      "id": "math7a",
+      "subject": "math",
+      "name": "人教版数学，六三制七年级上册，2022课标",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "有理数",
+          "coverage": "已逐课查询智启检出的 9 个课时。8 课有 36 条可用于学习的知识点；章末复习可沿本章关系走图，另有 6 条智启记录待核对。平台没有整章清单，教材另列的阅读和习题栏目未查到同名独立课时。",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-01-01-01",
+              "name": "正数和负数的概念",
+              "points": [
+                {
+                  "id": "math-sign",
+                  "name": "正数和负数的定义",
+                  "platformCode": "C-MATH7A-40121",
+                  "source": "智启 math7a · 《正数和负数的概念》 · 第 00001 段",
+                  "content": "学习提示（项目编写） · 把 +4、−4 和 0 分成三类。0 既不是正数，也不是负数。",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                }
+              ],
+              "note": "本课在智启确认一条知识点，直接先修查询为空。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-01-01-02",
+              "name": "用正负数表示量的变化",
+              "points": [
+                {
+                  "id": "C-MATH7A-40126",
+                  "name": "用正负数表示增减变化量",
+                  "platformCode": "C-MATH7A-40126",
+                  "source": "智启 math7a · 《用正负数表示量的变化》 · 第 00001 段",
+                  "content": "学习提示（项目编写） · 昨天 5 ℃，今天 3 ℃。今天的温度是正数，这两天的温度变化却记为 −2 ℃。",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "math-zero",
+                  "name": "0作为基准的多重含义",
+                  "platformCode": "C-MATH7A-40127",
+                  "source": "智启 math7a · 《用正负数表示量的变化》 · 第 00002 段",
+                  "content": "学习提示（项目编写） · 把出发楼层定为 0，上移一层记 +1。回到 0 表示回到了哪一层？",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40128",
+                  "name": "学生能用正负数表示增长率、偏差等变化量",
+                  "platformCode": "C-MATH7A-40128",
+                  "source": "智启 math7a · 《用正负数表示量的变化》 · 第 00003 段",
+                  "content": "学习提示（项目编写） · 零件的目标长度为 10 cm，实测 9.8 cm。以“实测减目标”计算偏差，写出符号和单位。",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40129",
+                  "name": "学生能理解0不仅表示\"没有\"",
+                  "platformCode": "C-MATH7A-40129",
+                  "source": "智启 math7a · 《用正负数表示量的变化》 · 第 00004 段",
+                  "content": "学习提示（项目编写） · 登山时把起点记为 0 m，这个 0 表示相对起点的高度。起点可以在海平面以上。",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40130",
+                  "name": "学生能在海拔、账单、产品检测等情境中灵活运用正负数描述信息",
+                  "platformCode": "C-MATH7A-40130",
+                  "source": "智启 math7a · 《用正负数表示量的变化》 · 第 00005 段",
+                  "content": "学习提示（项目编写） · 一笔 −20 元的账、一处 −20 m 的海拔，两处的 0 分别代表什么？各自的负号说明什么？",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                }
+              ],
+              "note": "智启内容栏复述知识点名称。下面的例子和问题由本项目编写。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-02-01-01",
+              "name": "有理数的概念与分类",
+              "points": [
+                {
+                  "id": "math-rational-1",
+                  "name": "有理数的定义",
+                  "prerequisite": "math-sign",
+                  "platformCode": "C-MATH7A-40131",
+                  "source": "智启 math7a · 《有理数的概念与分类》 · 第 00001 段"
+                },
+                {
+                  "id": "math-rational-2",
+                  "name": "有理数的分类体系",
+                  "prerequisite": "math-sign",
+                  "source": "智启 math7a · 《有理数的概念与分类》 · 第 00002 段",
+                  "platformCode": "C-MATH7A-40132"
+                },
+                {
+                  "id": "math-rational-3",
+                  "name": "学生能说出有理数的定义",
+                  "prerequisite": "math-sign",
+                  "source": "智启 math7a · 《有理数的概念与分类》 · 第 00003 段",
+                  "platformCode": "C-MATH7A-40133"
+                },
+                {
+                  "id": "math-rational-4",
+                  "name": "学生能按照“正负”或“整分”两种标准对有理数进行分类",
+                  "prerequisite": "math-sign",
+                  "source": "智启 math7a · 《有理数的概念与分类》 · 第 00004 段",
+                  "platformCode": "C-MATH7A-40134"
+                },
+                {
+                  "id": "math-rational-5",
+                  "name": "学生能识别正整数、负整数、正分数、负分数",
+                  "prerequisite": "math-sign",
+                  "source": "智启 math7a · 《有理数的概念与分类》 · 第 00005 段",
+                  "platformCode": "C-MATH7A-40135"
+                }
+              ],
+              "note": "这五条记录的共同先修是正数和负数的定义。智启未提供分类体系的下级条目，分类标准见本课第四条。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-02-02-01",
+              "name": "数轴",
+              "points": [
+                {
+                  "id": "C-MATH7A-40136",
+                  "name": "数轴的定义与三要素",
+                  "platformCode": "C-MATH7A-40136",
+                  "source": "智启 math7a · 1.2.2 · 第 00001 段",
+                  "mastery": "数轴的定义与三要素",
+                  "prerequisite": "math-rational-1",
+                  "content": "学习提示（项目编写） · 在直线上选定原点、正方向和单位长度。把 0 标在原点，再按同一个单位长度标出各数。"
+                },
+                {
+                  "id": "C-MATH7A-40137",
+                  "name": "有理数与数轴上的点的对应关系",
+                  "platformCode": "C-MATH7A-40137",
+                  "source": "智启 math7a · 1.2.2 · 第 00002 段",
+                  "mastery": "有理数与数轴上的点的对应关系",
+                  "prerequisite": "math-rational-1",
+                  "content": "学习提示（项目编写） · 每个有理数都能在数轴上找到对应的点。例如每格是 1 时，−1.5 在 −1 与 −2 两点的正中间。"
+                },
+                {
+                  "id": "C-MATH7A-40138",
+                  "name": "学生能说出数轴的三要素及其含义",
+                  "platformCode": "C-MATH7A-40138",
+                  "source": "智启 math7a · 1.2.2 · 第 00003 段",
+                  "mastery": "学生能说出数轴的三要素及其含义",
+                  "prerequisite": "math-rational-1",
+                  "content": "学习提示（项目编写） · 找一张只标了 0 的直线图。还需要知道正方向和每格代表多少，才能确定 −2 在哪里。"
+                },
+                {
+                  "id": "C-MATH7A-40139",
+                  "name": "学生能在数轴上准确表示给定有理数",
+                  "platformCode": "C-MATH7A-40139",
+                  "source": "智启 math7a · 1.2.2 · 第 00004 段",
+                  "mastery": "学生能在数轴上准确表示给定有理数",
+                  "prerequisite": "math-rational-1",
+                  "content": "学习提示（项目编写） · 先看每格的大小。向右为正、每格 2 个单位时，−3 在原点左侧一格半的位置。"
+                },
+                {
+                  "id": "C-MATH7A-40140",
+                  "name": "学生能借助数轴分析数与点的位置关系",
+                  "platformCode": "C-MATH7A-40140",
+                  "source": "智启 math7a · 1.2.2 · 第 00005 段",
+                  "mastery": "学生能借助数轴分析数与点的位置关系",
+                  "prerequisite": "math-rational-1",
+                  "content": "学习提示（项目编写） · 给出一个点，先看它在 0 的哪一边，再数单位长度，就能读出它表示的数。"
+                }
+              ],
+              "note": "智启本次检出 5 条连续记录。掌握要求复述各知识点名称，内容栏缺少例题与具体解释。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-02-03-01",
+              "name": "相反数",
+              "points": [
+                {
+                  "id": "C-MATH7A-40141",
+                  "name": "相反数的定义",
+                  "platformCode": "C-MATH7A-40141",
+                  "source": "智启 math7a · 《相反数》 · 第 00001 段",
+                  "content": "学习提示（项目编写） · 在数轴上标出 +3 和 −3，观察它们在原点两侧的位置。再想想，0 的相反数是谁？",
+                  "prerequisite": "C-MATH7A-40136",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40142",
+                  "name": "相反数的代数表示",
+                  "platformCode": "C-MATH7A-40142",
+                  "source": "智启 math7a · 《相反数》 · 第 00002 段",
+                  "content": "学习提示（项目编写） · 用 −a 表示 a 的相反数。把 a 换成 −2，看看 −a 是正数还是负数。",
+                  "prerequisite": "C-MATH7A-40136",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40143",
+                  "name": "学生能说出相反数的定义",
+                  "platformCode": "C-MATH7A-40143",
+                  "source": "智启 math7a · 《相反数》 · 第 00003 段",
+                  "content": "学习提示（项目编写） · 拿 4 与 −4 举例，解释两个数的符号和绝对值有什么特点，再单独说说 0。",
+                  "prerequisite": "C-MATH7A-40136",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40144",
+                  "name": "学生能求任意有理数的相反数",
+                  "platformCode": "C-MATH7A-40144",
+                  "source": "智启 math7a · 《相反数》 · 第 00004 段",
+                  "content": "学习提示（项目编写） · 试写出 −1/2、0 和 +2.5 的相反数，然后把每一对标在数轴上。",
+                  "prerequisite": "C-MATH7A-40136",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40145",
+                  "name": "学生能理解“在任意数前添'-'号即得其相反数”的一般规律",
+                  "platformCode": "C-MATH7A-40145",
+                  "source": "智启 math7a · 《相反数》 · 第 00005 段",
+                  "content": "学习提示（项目编写） · 把一个数看作整体，例如 −(−7)。连续取两次相反数，会回到什么数？",
+                  "prerequisite": "C-MATH7A-40136",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                }
+              ],
+              "note": "智启内容栏复述知识点名称。下面的例子和问题由本项目编写。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-02-04-01",
+              "name": "绝对值",
+              "points": [
+                {
+                  "id": "C-MATH7A-40146",
+                  "name": "绝对值的几何定义",
+                  "platformCode": "C-MATH7A-40146",
+                  "source": "智启 math7a · 《绝对值》 · 第 00001 段",
+                  "content": "学习提示（项目编写） · 数轴上，−4 到原点有 4 个单位长度，记作 |−4|＝4。哪个点到原点也是 4 个单位长度？",
+                  "prerequisite": "C-MATH7A-40141",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40147",
+                  "name": "绝对值的代数求法",
+                  "platformCode": "C-MATH7A-40147",
+                  "source": "智启 math7a · 《绝对值》 · 第 00002 段",
+                  "content": "学习提示（项目编写） · 分别算 |+3|、|−3| 和 |0|，再写下你对这三种情况的算法。",
+                  "prerequisite": "C-MATH7A-40141",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40148",
+                  "name": "学生能说出绝对值的几何意义",
+                  "platformCode": "C-MATH7A-40148",
+                  "source": "智启 math7a · 《绝对值》 · 第 00003 段",
+                  "content": "学习提示（项目编写） · 画出 −2.5 所在的点，说说点到原点的距离与数所在的方向各告诉你什么。",
+                  "prerequisite": "C-MATH7A-40141",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40149",
+                  "name": "学生能根据数的正负分三种情况求绝对值",
+                  "platformCode": "C-MATH7A-40149",
+                  "source": "智启 math7a · 《绝对值》 · 第 00004 段",
+                  "content": "学习提示（项目编写） · 当 a 为正、为负或为 0 时，|a| 分别等于什么？用三个具体的数检查答案。",
+                  "prerequisite": "C-MATH7A-40141",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40150",
+                  "name": "学生能理解绝对值的非负性",
+                  "platformCode": "C-MATH7A-40150",
+                  "source": "智启 math7a · 《绝对值》 · 第 00005 段",
+                  "content": "学习提示（项目编写） · 能找到一个点，让它到原点的距离为 −2 个单位长度吗？绝对值最小可以是多少？",
+                  "prerequisite": "C-MATH7A-40141",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                }
+              ],
+              "note": "智启内容栏复述知识点名称。下面的例子和问题由本项目编写。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-02-05-01",
+              "name": "有理数的大小比较",
+              "points": [
+                {
+                  "id": "C-MATH7A-40151",
+                  "name": "有理数大小比较法则",
+                  "platformCode": "C-MATH7A-40151",
+                  "source": "智启 math7a · 1.2.5 · 第 00001 段",
+                  "mastery": "有理数大小比较法则",
+                  "prerequisite": "C-MATH7A-40146",
+                  "content": "学习提示（项目编写） · 正数大于 0，负数小于 0。两个负数比较，绝对值较大的数更小。"
+                },
+                {
+                  "id": "C-MATH7A-40152",
+                  "name": "利用数轴比较大小的方法",
+                  "platformCode": "C-MATH7A-40152",
+                  "source": "智启 math7a · 1.2.5 · 第 00002 段",
+                  "mastery": "利用数轴比较大小的方法",
+                  "prerequisite": "C-MATH7A-40146",
+                  "content": "学习提示（项目编写） · 在向右为正的同一条数轴上，靠右的点表示较大的数。两个点重合时，两个数相等。"
+                },
+                {
+                  "id": "C-MATH7A-40153",
+                  "name": "学生能说出有理数大小比较的规则",
+                  "platformCode": "C-MATH7A-40153",
+                  "source": "智启 math7a · 1.2.5 · 第 00003 段",
+                  "mastery": "学生能说出有理数大小比较的规则",
+                  "prerequisite": "C-MATH7A-40146",
+                  "content": "学习提示（项目编写） · 试着分三种情况讲规则：异号、同为正数、同为负数。再补充一个数为 0 时怎么办。"
+                },
+                {
+                  "id": "C-MATH7A-40154",
+                  "name": "学生能比较任意两个有理数的大小",
+                  "platformCode": "C-MATH7A-40154",
+                  "source": "智启 math7a · 1.2.5 · 第 00004 段",
+                  "mastery": "学生能比较任意两个有理数的大小",
+                  "prerequisite": "C-MATH7A-40146",
+                  "content": "学习提示（项目编写） · 分别比较 −0.5 和 −2、0 和 1、1/2 和 0.5，为每组选择大于、小于或等于。"
+                },
+                {
+                  "id": "C-MATH7A-40155",
+                  "name": "学生能综合运用相反数、绝对值知识比较含复合表达式的数的大小",
+                  "platformCode": "C-MATH7A-40155",
+                  "source": "智启 math7a · 1.2.5 · 第 00005 段",
+                  "mastery": "学生能综合运用相反数、绝对值知识比较含复合表达式的数的大小",
+                  "prerequisite": "C-MATH7A-40146",
+                  "content": "学习提示（项目编写） · 先化简符号再比较。例如 −|−4|＝−4，−(−3)＝3，所以前者更小。"
+                }
+              ],
+              "note": "智启本次检出 5 条连续记录。掌握要求复述各知识点名称，内容栏缺少例题与具体解释。 平台对这五条只标注了“绝对值的几何定义”为直接先修。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-03-00-01",
+              "name": "数学活动：体重调查与猜数游戏",
+              "points": [
+                {
+                  "id": "C-MATH7A-40156",
+                  "name": "正负数在数据分析中的综合应用",
+                  "platformCode": "C-MATH7A-40156",
+                  "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00001 段",
+                  "content": "学习提示（项目编写） · 两袋米的质量比标签分别多 0.2 kg、少 0.1 kg。把两次偏差用同一种约定记下来，别人能还原实测值吗？",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40157",
+                  "name": "绝对值在“最接近标准”判断中的作用",
+                  "platformCode": "C-MATH7A-40157",
+                  "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00002 段",
+                  "content": "学习提示（项目编写） · 两次猜数与答案的差分别是 −3、+2。只比谁更接近答案，该看带符号的差还是差的绝对值？",
+                  "prerequisites": [
+                    "math-sign",
+                    "C-MATH7A-40146"
+                  ],
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40158",
+                  "name": "学生能在体重数据中运用正负数判断超出或不足标准体重的情况",
+                  "platformCode": "C-MATH7A-40158",
+                  "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00003 段",
+                  "content": "学习提示（项目编写） · 用虚构数据练习，约定 40 kg 为记录基准。38 kg 和 42 kg 跟基准各相差多少？这里的基准只用于算差。",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40159",
+                  "name": "学生能在猜数游戏中运用有理数大小比较制定高效猜测策略",
+                  "platformCode": "C-MATH7A-40159",
+                  "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00004 段",
+                  "content": "学习提示（项目编写） · 我想了一个 −10 到 +10 之间的整数。先猜 0；听到“猜小了”以后，哪些数可以排除？",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                },
+                {
+                  "id": "C-MATH7A-40160",
+                  "name": "学生能综合运用本章正负数、绝对值、大小比较等知识解决实际问题",
+                  "platformCode": "C-MATH7A-40160",
+                  "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00005 段",
+                  "content": "学习提示（项目编写） · 猜数时，一人猜 7，一人猜 12，答案为 10。先记录猜测值减答案的差，再说明谁猜得更接近。",
+                  "prerequisite": "math-sign",
+                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                }
+              ],
+              "note": "智启内容栏复述知识点名称。下面的例子和问题由本项目编写。"
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-01-04-01-01",
+              "name": "章末小结与复习",
+              "points": [],
+              "reviewPaths": [
+                "distance-from-zero",
+                "mountain-temperature"
+              ],
+              "note": "用下面两个问题复习第一章。智启把六条涉及后续章节的记录编在这节课，教材归属待核对，可在下方展开查看。",
+              "pendingRecords": [
+                {
+                  "platformCode": "C-MATH7A-40229",
+                  "segment": "00006",
+                  "name": "有理数运算法则体系",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40166",
+                    "name": "有理数加法法则",
+                    "chapter": "02",
+                    "lessonSuffix": "02-01-01-01"
+                  }
+                },
+                {
+                  "platformCode": "C-MATH7A-40230",
+                  "segment": "00007",
+                  "name": "运算律体系",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40166",
+                    "name": "有理数加法法则",
+                    "chapter": "02",
+                    "lessonSuffix": "02-01-01-01"
+                  }
+                },
+                {
+                  "platformCode": "C-MATH7A-40231",
+                  "segment": "00008",
+                  "name": "学生能系统梳理有理数五种运算的法则及其内在联系",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40166",
+                    "name": "有理数加法法则",
+                    "chapter": "02",
+                    "lessonSuffix": "02-01-01-01"
+                  }
+                },
+                {
+                  "platformCode": "C-MATH7A-40232",
+                  "segment": "00009",
+                  "name": "学生能综合运用全章法则与运算律解决复杂混合运算及实际问题",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40166",
+                    "name": "有理数加法法则",
+                    "chapter": "02",
+                    "lessonSuffix": "02-01-01-01"
+                  }
+                },
+                {
+                  "platformCode": "C-MATH7A-40233",
+                  "segment": "00010",
+                  "name": "学生能从数系扩充角度反思有理数运算的一致性",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40166",
+                    "name": "有理数加法法则",
+                    "chapter": "02",
+                    "lessonSuffix": "02-01-01-01"
+                  }
+                },
+                {
+                  "platformCode": "C-MATH7A-40444",
+                  "segment": "00026",
+                  "name": "本章知识体系的结构化梳理",
+                  "platformPrerequisite": {
+                    "platformCode": "C-MATH7A-40389",
+                    "name": "立体图形与平面图形的概念",
+                    "chapter": "06",
+                    "lessonSuffix": "06-01-01-01"
+                  }
+                }
+              ]
+            }
+          ],
+          "directorySources": [
+            "https://keben.app/book/0079",
+            "https://www.wulouai.com/courseDetail/53070"
+          ]
+        },
+        {
+          "number": "02",
+          "name": "有理数的运算",
+          "coverage": "按智启章码整理 14 个明确课名，含进位制拓展。相近的学习目标放在同一知识点理解。跨章混排和语句残缺的记录留待回查，尚未核全纸书目录。",
+          "lessons": [
+            {
+              "id": "math7a-add",
+              "name": "有理数的加法法则",
+              "points": [
+                {
+                  "id": "C-MATH7A-40166",
+                  "name": "有理数加法法则",
+                  "platformCode": "C-MATH7A-40166",
+                  "content": "同号两数相加，符号不变，绝对值相加。异号时用较大的绝对值减较小的，取绝对值较大的数的符号。互为相反数的两个数相加得 0。",
+                  "source": "智启 · C-MATH7A-40166",
+                  "prerequisite": "C-MATH7A-40146"
+                },
+                {
+                  "id": "C-MATH7A-40167",
+                  "name": "加法运算中\"先定符号、再算绝对值\"的运算程序",
+                  "platformCode": "C-MATH7A-40167",
+                  "content": "算 −8 + 3 时，先看哪一边离 0 更远。8 比 3 大，和随 −8 取负号，两个绝对值相差 5，结果是 −5。",
+                  "source": "智启 · C-MATH7A-40167 · 第 00002 段",
+                  "prerequisites": [
+                    "C-MATH7A-40146",
+                    "C-MATH7A-40147"
+                  ]
+                },
+                {
+                  "id": "C-MATH7A-40170",
+                  "name": "学生能在温度变化、收支等实际情境中列出加法算式并计算",
+                  "platformCode": "C-MATH7A-40170",
+                  "content": "从起点加上带符号的变化量，得到变化后的数。升温 5 ℃ 记作 +5 ℃，降温 5 ℃ 记作 −5 ℃。",
+                  "source": "智启 · C-MATH7A-40170 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40146",
+                  "mapName": "用加法求变化后的量"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-01-01-02",
+              "name": "有理数加法的运算律及应用",
+              "points": [
+                {
+                  "id": "C-MATH7A-40171",
+                  "name": "有理数加法交换律",
+                  "platformCode": "C-MATH7A-40171",
+                  "content": "互换两个加数的位置，和不变。例如 −7 + 2 与 2 + (−7) 都等于 −5。",
+                  "source": "智启 · C-MATH7A-40171 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40166"
+                },
+                {
+                  "id": "C-MATH7A-40172",
+                  "name": "利用运算律简化多个有理数的加法运算",
+                  "platformCode": "C-MATH7A-40172",
+                  "content": "把互为相反数的项放在一起。例如 −8 + 3 + 8 + 7，可以先算 −8 + 8，再算 3 + 7。",
+                  "source": "智启 · C-MATH7A-40172 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40166"
+                }
+              ]
+            },
+            {
+              "id": "math7a-subtract",
+              "name": "有理数的减法法则",
+              "points": [
+                {
+                  "id": "C-MATH7A-40176",
+                  "name": "有理数减法法则",
+                  "platformCode": "C-MATH7A-40176",
+                  "content": "减去一个数，等于加上这个数的相反数。例如 2 − (−3) = 2 + 3 = 5。",
+                  "source": "智启 · C-MATH7A-40176",
+                  "prerequisite": "C-MATH7A-40166"
+                },
+                {
+                  "id": "C-MATH7A-40177",
+                  "name": "有理数减法运算的基本程序",
+                  "platformCode": "C-MATH7A-40177",
+                  "content": "先把减法改写成加法，再算和。3 − (−2) = 3 + 2。第一个数仍是 3。",
+                  "source": "智启 · C-MATH7A-40177 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40166"
+                },
+                {
+                  "id": "C-MATH7A-40180",
+                  "name": "学生能理解在有理数范围内减法运算不再受\"被减数≥减数\"限制",
+                  "platformCode": "C-MATH7A-40180",
+                  "content": "有了负数，较小的数也能减去较大的数。气温从 2 ℃ 下降 5 ℃，最后是 2 − 5 = −3 ℃。",
+                  "source": "智启 · C-MATH7A-40180 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40166"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-01-02-02",
+              "name": "有理数的加减混合运算",
+              "points": [
+                {
+                  "id": "C-MATH7A-40181",
+                  "name": "加减混合运算统一为加法运算的原理",
+                  "platformCode": "C-MATH7A-40181",
+                  "content": "把每次增减写成带符号的变化量，再相加。先升 12 米、后降 7 米，合起来就是 12 + (−7) = 5 米。",
+                  "source": "智启 · C-MATH7A-40181 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40176",
+                  "mapName": "把加减统一成加法"
+                },
+                {
+                  "id": "C-MATH7A-40182",
+                  "name": "省略加号和括号的简化写法及其两种读法",
+                  "platformCode": "C-MATH7A-40182",
+                  "content": "把 (−5) + (+8) + (−2) 写成 −5 + 8 − 2，可以读成“负五加八减二”，也可以看成负五、正八、负二的和。",
+                  "source": "智启 · C-MATH7A-40182 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40176"
+                }
+              ]
+            },
+            {
+              "id": "math7a-multiply",
+              "name": "有理数的乘法法则",
+              "points": [
+                {
+                  "id": "C-MATH7A-40186",
+                  "name": "有理数乘法法则",
+                  "platformCode": "C-MATH7A-40186",
+                  "content": "两个非零数相乘，同号得正，异号得负，绝对值相乘。任何数乘 0 都得 0。",
+                  "source": "智启 · C-MATH7A-40186",
+                  "prerequisite": "C-MATH7A-40166"
+                },
+                {
+                  "id": "C-MATH7A-40187",
+                  "name": "有理数乘法的基本运算程序",
+                  "platformCode": "C-MATH7A-40187",
+                  "content": "先看两个因数的符号，再乘它们的绝对值。每小时下降 3 ℃，连续 2 小时的变化量是 (−3) × 2 = −6 ℃。",
+                  "source": "智启 · C-MATH7A-40187 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40166"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-02-01-02",
+              "name": "有理数乘法的运算律与多数相乘",
+              "points": [
+                {
+                  "id": "C-MATH7A-40190",
+                  "name": "乘法交换律",
+                  "platformCode": "C-MATH7A-40190",
+                  "content": "交换两个因数的位置，积不变。4 × (−3) 和 (−3) × 4 都等于 −12。",
+                  "source": "智启 · C-MATH7A-40190 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40186"
+                },
+                {
+                  "id": "C-MATH7A-40191",
+                  "name": "多个不为0的数相乘时积的符号判定规则",
+                  "platformCode": "C-MATH7A-40191",
+                  "content": "几个非零数相乘，负因数有偶数个，积为正。有奇数个，积为负。出现 0 时，积就是 0。",
+                  "source": "智启 · C-MATH7A-40191 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40186"
+                },
+                {
+                  "id": "C-MATH7A-40192",
+                  "name": "学生能叙述有理数乘法的交换律、结合律和分配律",
+                  "platformCode": "C-MATH7A-40192",
+                  "content": "交换、结合能帮我们凑整，分配律能把一组乘法拆开。例如 8 × (10 − 1) = 80 − 8。",
+                  "source": "智启 · C-MATH7A-40192 · 第 00003 段",
+                  "prerequisite": "C-MATH7A-40186"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-02-02-01",
+              "name": "有理数的除法法则",
+              "points": [
+                {
+                  "id": "C-MATH7A-40195",
+                  "name": "有理数除法法则",
+                  "platformCode": "C-MATH7A-40195",
+                  "content": "除以一个非零数，等于乘它的倒数。120 人住在 3 平方千米的范围里，平均每平方千米有 120 ÷ 3 = 40 人。",
+                  "source": "智启 · C-MATH7A-40195 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40186"
+                },
+                {
+                  "id": "C-MATH7A-40196",
+                  "name": "除法的符号规则",
+                  "platformCode": "C-MATH7A-40196",
+                  "content": "两个非零数相除，同号得正，异号得负。0 除以任何非零数都得 0，除数不能是 0。",
+                  "source": "智启 · C-MATH7A-40196 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40186"
+                },
+                {
+                  "id": "C-MATH7A-40199",
+                  "name": "学生能理解有理数可表示为p/q",
+                  "platformCode": "C-MATH7A-40199",
+                  "content": "有理数都能写成两个整数的比 p/q，其中 q ≠ 0。例如 −0.75 = −3/4。",
+                  "source": "智启 · C-MATH7A-40199 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40186"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-02-02-02",
+              "name": "有理数的四则混合运算",
+              "points": [
+                {
+                  "id": "C-MATH7A-40200",
+                  "name": "乘除混合运算的统一处理",
+                  "platformCode": "C-MATH7A-40200",
+                  "content": "同一级的乘除从左往右算。12 ÷ 3 × 2 等于 8，把除法换成乘倒数后，算式是 12 × (1/3) × 2。",
+                  "source": "智启 · C-MATH7A-40200 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40195"
+                },
+                {
+                  "id": "C-MATH7A-40201",
+                  "name": "有理数四则混合运算的顺序规则",
+                  "platformCode": "C-MATH7A-40201",
+                  "content": "有括号先算括号。没有括号时，先乘除，后加减。算平均每份有多少，先想清楚要把哪个总量拿来分。",
+                  "source": "智启 · C-MATH7A-40201 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40195",
+                  "mapName": "四则混合运算的顺序"
+                }
+              ]
+            },
+            {
+              "id": "math7a-power",
+              "name": "乘方的概念与运算",
+              "points": [
+                {
+                  "id": "math-powers",
+                  "name": "乘方的定义",
+                  "platformCode": "C-MATH7A-40204",
+                  "content": "求几个相同因数的积叫作乘方。例如 2³ 表示三个 2 相乘，结果是 8。",
+                  "source": "智启 · C-MATH7A-40204",
+                  "prerequisite": "C-MATH7A-40186"
+                },
+                {
+                  "id": "C-MATH7A-40205",
+                  "name": "负数的幂的符号规则",
+                  "platformCode": "C-MATH7A-40205",
+                  "content": "负数的正整数次幂，指数为偶数时结果为正，指数为奇数时结果为负。注意 (−3)² = 9，−3² = −9。",
+                  "source": "智启 · C-MATH7A-40205 · 第 00002 段 · 先修含智启教学推断",
+                  "prerequisites": [
+                    "C-MATH7A-40186",
+                    "C-MATH7A-40191"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-03-01-02",
+              "name": "有理数的混合运算（含乘方）",
+              "points": [
+                {
+                  "id": "C-MATH7A-40209",
+                  "name": "含乘方的混合运算顺序",
+                  "platformCode": "C-MATH7A-40209",
+                  "content": "含有乘方时，先算括号里的式子，再按乘方、乘除、加减的顺序算。例如 2 + 3 × 2² = 14。",
+                  "source": "智启 · C-MATH7A-40209 · 第 00001 段",
+                  "prerequisite": "math-powers"
+                },
+                {
+                  "id": "C-MATH7A-40213",
+                  "name": "学生能在规律探究问题中观察乘方的数列变化规律",
+                  "platformCode": "C-MATH7A-40213",
+                  "content": "从 1 开始，每轮翻一倍，得到 1、2、4、8、16。第 n 轮结束时是 2 的 n 次方，前提是每轮都按同一规则变化。",
+                  "source": "智启 · C-MATH7A-40213 · 第 00005 段",
+                  "prerequisite": "math-powers"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-03-02-01",
+              "name": "科学记数法",
+              "points": [
+                {
+                  "id": "C-MATH7A-40214",
+                  "name": "科学记数法的定义",
+                  "platformCode": "C-MATH7A-40214",
+                  "content": "把一个大于或等于 10 的数写成 a × 10ⁿ，前面的数满足 1 ≤ a < 10。例如 45 000 = 4.5 × 10⁴。",
+                  "source": "智启 · C-MATH7A-40214 · 第 00001 段",
+                  "prerequisite": "math-powers"
+                },
+                {
+                  "id": "C-MATH7A-40215",
+                  "name": "n位整数用科学记数法表示时10的指数为n−1",
+                  "platformCode": "C-MATH7A-40215",
+                  "content": "一个有 n 位的正整数，写成科学记数法时，小数点要向左移 n − 1 位。例如 12 000 有五位，写成 1.2 × 10⁴。",
+                  "source": "智启 · C-MATH7A-40215 · 第 00002 段",
+                  "prerequisites": [
+                    "math-powers",
+                    "C-MATH7A-40205"
+                  ]
+                },
+                {
+                  "id": "C-MATH7A-40218",
+                  "name": "学生能在天文数据、人口数据等实际情境中运用科学记数法简化大数的表达与比较",
+                  "platformCode": "C-MATH7A-40218",
+                  "content": "把人数都用相同的计数单位表示。1.5 亿写成 1.5 × 10⁸，3 亿写成 3 × 10⁸，便于比较两个数的大小和倍数。",
+                  "source": "智启 · C-MATH7A-40218 · 第 00005 段",
+                  "prerequisite": "math-powers",
+                  "mapName": "科学记数法比大小"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-03-03-01",
+              "name": "近似数与精确度",
+              "points": [
+                {
+                  "id": "C-MATH7A-40219",
+                  "name": "近似数与准确数的概念",
+                  "platformCode": "C-MATH7A-40219",
+                  "content": "清点得到的 30 本书可以是准确数。用“约 30 本”估计一摞书的数量，得到的是近似数。读资料时要把“约”“多”等字一起读进去。",
+                  "source": "智启 · C-MATH7A-40219 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40214"
+                },
+                {
+                  "id": "C-MATH7A-40220",
+                  "name": "精确度的含义",
+                  "platformCode": "C-MATH7A-40220",
+                  "content": "近似数要看最后保留到哪一位。按四舍五入得到的 2.0 米精确到十分位，2.00 米精确到百分位。",
+                  "source": "智启 · C-MATH7A-40220 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40214"
+                },
+                {
+                  "id": "C-MATH7A-40222",
+                  "name": "学生能按照四舍五入法对给定数取指定精确度的近似数",
+                  "platformCode": "C-MATH7A-40222",
+                  "content": "先找到要保留的最后一位，再看它右边一位决定舍入。例如 26.47 保留一位小数，得到 26.5。",
+                  "source": "智启 · C-MATH7A-40222 · 第 00004 段",
+                  "prerequisite": "C-MATH7A-40214",
+                  "mapName": "按要求四舍五入"
+                },
+                {
+                  "id": "C-MATH7A-40223",
+                  "name": "学生能在测量、统计等实际场景中判断数据属于准确数还是近似数",
+                  "platformCode": "C-MATH7A-40223",
+                  "content": "同一份记录里，清点出来的件数和用尺量出的长度，准确程度可能不同。先看看数字是怎样得到的。",
+                  "source": "智启 · C-MATH7A-40223 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40214",
+                  "mapName": "辨别准确数与近似数"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-04-00-01",
+              "name": "数学活动：收支账目与填幻方",
+              "points": [
+                {
+                  "id": "C-MATH7A-40224",
+                  "name": "有理数四则运算在生活收支中的综合应用",
+                  "platformCode": "C-MATH7A-40224",
+                  "content": "记录一笔收支前先约定收入记正、支出记负。原有 40 元，收入 12 元又支出 15 元，余额为 40 + 12 − 15 = 37 元。",
+                  "source": "智启 · C-MATH7A-40224 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40209"
+                },
+                {
+                  "id": "C-MATH7A-40225",
+                  "name": "幻方中有理数加法的等和规律",
+                  "platformCode": "C-MATH7A-40225",
+                  "content": "填幻方时，每行、每列和两条对角线的数之和都要相等。知道目标和与一行中其余的数，就能倒推空格。",
+                  "source": "智启 · C-MATH7A-40225 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40209"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-02-06-00-01",
+              "name": "进位制的认识与转换",
+              "points": [
+                {
+                  "id": "C-MATH7A-40234",
+                  "name": "进位制的概念",
+                  "platformCode": "C-MATH7A-40234",
+                  "content": "十进制满十进一，二进制满二进一。进位的规则决定了每一位表示多少。",
+                  "source": "智启 · C-MATH7A-40234 · 第 00001 段",
+                  "prerequisite": "math-powers"
+                },
+                {
+                  "id": "C-MATH7A-40235",
+                  "name": "不同进位制数与十进制数之间的转换方法",
+                  "platformCode": "C-MATH7A-40235",
+                  "content": "把各位上的数乘它所在位置的位权，再相加。二进制 1011 表示 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1，即十进制的 11。",
+                  "source": "智启 · C-MATH7A-40235 · 第 00002 段",
+                  "prerequisite": "math-powers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": "代数式",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-01-01-01",
+              "name": "代数式的概念与书写规范",
+              "points": [
+                {
+                  "id": "C-MATH7A-40241",
+                  "name": "代数式的定义",
+                  "platformCode": "C-MATH7A-40241",
+                  "content": "可以用含字母的式子表示数量。例如每本书 x 元，买 3 本要 3x 元。",
+                  "source": "智启 · C-MATH7A-40241 · 第 00001 段"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-01-01-02",
+              "name": "列代数式表示数量关系",
+              "points": [
+                {
+                  "id": "C-MATH7A-40246",
+                  "name": "根据实际问题中的数量关系列代数式的方法",
+                  "platformCode": "C-MATH7A-40246",
+                  "content": "先说清字母代表什么。两部分分别重 100 克和 S 克，合起来就重 (100 + S) 克。",
+                  "source": "智启 · C-MATH7A-40246 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "列代数式表示数量关系"
+                }
+              ]
+            }
+          ],
+          "coverage": "先取与化学溶液有关的两个知识点。智启把教材 3.1 拆为多个学习任务。"
+        }
+      ]
+    },
+    {
+      "id": "phy8a",
+      "subject": "phy",
+      "name": "人教版物理八年级上册",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "机械运动",
+          "coverage": "已收录测量长度、时间、误差、参照物和速度。",
+          "lessons": [
+            {
+              "id": "phy8a-length",
+              "name": "长度和时间的测量",
+              "points": [
+                {
+                  "id": "C-PHY8A-002",
+                  "name": "长度测量",
+                  "platformCode": "C-PHY8A-002",
+                  "content": "看清量程和分度值。把尺沿着被测边放好，读数时视线与尺面垂直，并按要求估读。",
+                  "source": "智启 · C-PHY8A-002"
+                },
+                {
+                  "id": "C-PHY8A-003",
+                  "name": "时间测量",
+                  "platformCode": "C-PHY8A-003",
+                  "content": "用停表测量一段时间，先明确从哪个时刻开始、到哪个时刻结束。",
+                  "source": "智启 · C-PHY8A-003"
+                },
+                {
+                  "id": "C-PHY8A-004",
+                  "name": "测量误差",
+                  "platformCode": "C-PHY8A-004",
+                  "content": "测量值和真实值之间有差异。多次测量取平均值可以减小一些误差，不能消除所有误差。",
+                  "source": "智启 · C-PHY8A-004",
+                  "prerequisite": "C-PHY8A-002"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-motion",
+              "name": "运动的描述",
+              "points": [
+                {
+                  "id": "C-PHY8A-005",
+                  "name": "参照物",
+                  "platformCode": "C-PHY8A-005",
+                  "content": "判断物体的位置有没有改变，要先说明相对谁来观察。坐在行驶的车里，相对座位不动，相对路边的树却在运动。",
+                  "source": "智启 · C-PHY8A-005 · 第 005 段"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-speed",
+              "name": "运动的快慢",
+              "points": [
+                {
+                  "id": "C-PHY8A-006",
+                  "name": "速度",
+                  "platformCode": "C-PHY8A-006",
+                  "content": "速度表示运动的快慢。一段路程除以走完这段路所用的时间，得到这段路上的平均速度。",
+                  "source": "智启 · C-PHY8A-006",
+                  "prerequisites": [
+                    "C-PHY8A-002",
+                    "C-PHY8A-003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "name": "声现象",
+          "coverage": "目前收录声音的特性。",
+          "lessons": [
+            {
+              "id": "phy8a-sound",
+              "name": "声音的特性",
+              "points": [
+                {
+                  "id": "C-PHY8A-013",
+                  "name": "响度",
+                  "platformCode": "C-PHY8A-013",
+                  "content": "响度指声音的强弱。振幅和听者到声源的距离都会影响响度。",
+                  "source": "智启 · PHY8A-02-014"
+                },
+                {
+                  "id": "C-PHY8A-014",
+                  "name": "音色",
+                  "platformCode": "C-PHY8A-014",
+                  "content": "即使两个声音音调相同、响度相近，你也可能听出是不同乐器在演奏。声音的这种特色叫音色。",
+                  "source": "智启 · PHY8A-02-015"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": "物态变化",
+          "coverage": "目前收录温度的含义。温度计操作尚未查到独立记录。",
+          "lessons": [
+            {
+              "id": "phy8a-temperature",
+              "name": "温度",
+              "points": [
+                {
+                  "id": "phy-temperature",
+                  "name": "温度",
+                  "content": "温度表示物体的冷热程度。",
+                  "source": "智启 · PHY8A-03-020",
+                  "mastery": "能解释温度的含义、条件或应用",
+                  "platformCode": "C-PHY8A-018"
+                }
+              ],
+              "platformCode": "PHY8A-03"
+            }
+          ]
+        },
+        {
+          "number": "06",
+          "name": "质量与密度",
+          "coverage": "已收录质量、密度和密度测量。",
+          "lessons": [
+            {
+              "id": "phy8a-mass",
+              "name": "质量",
+              "points": [
+                {
+                  "id": "C-PHY8A-043",
+                  "name": "质量",
+                  "platformCode": "C-PHY8A-043",
+                  "content": "质量表示物体所含物质的多少。用同一块橡皮泥捏出不同形状，材料没有增减，质量不变。",
+                  "source": "智启 · C-PHY8A-043"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-density-concept",
+              "name": "密度",
+              "points": [
+                {
+                  "id": "C-PHY8A-044",
+                  "name": "密度",
+                  "platformCode": "C-PHY8A-044",
+                  "content": "某种物质组成的物体的质量与它的体积之比，叫作这种物质的密度。",
+                  "source": "智启 · C-PHY8A-044",
+                  "prerequisite": "C-PHY8A-043"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-density",
+              "name": "测量液体和固体的密度",
+              "points": [
+                {
+                  "id": "phy-density",
+                  "name": "密度测量",
+                  "platformCode": "C-PHY8A-045",
+                  "content": "测出同一份物质的质量和体积，再用质量除以体积。例如 20 cm³ 的液体质量为 16 g，密度是 0.8 g/cm³。",
+                  "source": "智启 · PHY8A-06-051 · 先修含智启教学推断",
+                  "prerequisite": "C-PHY8A-043"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo7a",
+      "subject": "geo",
+      "name": "人教版地理七年级上册",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "地球",
+          "coverage": "已采第二节的经线、纬线与经纬网。定位是经纬网的应用活动。",
+          "lessons": [
+            {
+              "id": "geo7a-globe",
+              "name": "地球与地球仪",
+              "points": [
+                {
+                  "id": "C-GEO7A-006",
+                  "name": "经线",
+                  "platformCode": "C-GEO7A-006",
+                  "content": "连接南北两极的半圆。经度从本初子午线起算，东西两侧分别用 E、W 标记。",
+                  "source": "智启 · GEO7A-01-006"
+                },
+                {
+                  "id": "C-GEO7A-007",
+                  "name": "纬线",
+                  "platformCode": "C-GEO7A-007",
+                  "content": "赤道是 0° 纬线。其他纬线与赤道平行，北纬用 N、南纬用 S 表示。",
+                  "source": "智启 · GEO7A-01-007"
+                },
+                {
+                  "id": "geo-graticule",
+                  "name": "经纬网",
+                  "platformCode": "C-GEO7A-008",
+                  "content": "经线和纬线交织成网。只知道 20°S，可以找到一整条纬线。再知道 110°E，就能找到两条线的交点。",
+                  "source": "智启 · GEO7A-01-008 · 定位活动 EX-GEO7A-002",
+                  "prerequisites": [
+                    "C-GEO7A-006",
+                    "C-GEO7A-007"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "name": "地图",
+          "coverage": "三节各有采集记录。地图的选择和应用目前只查到“地图的选择”，其余记录待查。",
+          "lessons": [
+            {
+              "id": "geo7a-map",
+              "name": "地图的阅读",
+              "points": [
+                {
+                  "id": "C-GEO7A-015",
+                  "name": "地图",
+                  "platformCode": "C-GEO7A-015",
+                  "content": "地图用一定的规则和符号，把实际地理事物按比例缩小，表示在平面上。",
+                  "source": "智启 · C-GEO7A-015"
+                },
+                {
+                  "id": "C-GEO7A-016",
+                  "name": "地图方向",
+                  "platformCode": "C-GEO7A-016",
+                  "content": "有指向标的地图，先看指向标找到北。转动纸张，图上的北方仍由指向标决定。",
+                  "source": "智启 · GEO7A-02-018"
+                },
+                {
+                  "id": "C-GEO7A-017",
+                  "name": "比例尺",
+                  "platformCode": "C-GEO7A-017",
+                  "content": "比例尺是图上距离与实地距离的比。写数值比例尺时，先把两段距离换成相同单位。",
+                  "source": "智启 · C-GEO7A-017"
+                },
+                {
+                  "id": "C-GEO7A-018",
+                  "name": "图例",
+                  "platformCode": "C-GEO7A-018",
+                  "content": "图例告诉你图上的符号表示什么。同一个图形，在两张地图上未必代表同一类地点。",
+                  "source": "智启 · C-GEO7A-018"
+                }
+              ]
+            },
+            {
+              "id": "geo7a-terrain",
+              "name": "地形图的判读",
+              "points": [
+                {
+                  "id": "C-GEO7A-019",
+                  "name": "海拔",
+                  "platformCode": "C-GEO7A-019",
+                  "content": "以平均海平面为起点量垂直高度。高于这个基准的地点海拔为正，低于它的地点海拔为负。",
+                  "source": "智启 · C-GEO7A-019"
+                },
+                {
+                  "id": "C-GEO7A-020",
+                  "name": "相对高度",
+                  "platformCode": "C-GEO7A-020",
+                  "content": "两个地点之间的垂直高度差。山顶海拔 850 米，山脚海拔 600 米，两地相对高度为 250 米。",
+                  "source": "智启 · C-GEO7A-020",
+                  "prerequisite": "C-GEO7A-019"
+                },
+                {
+                  "id": "C-GEO7A-021",
+                  "name": "等高线",
+                  "platformCode": "C-GEO7A-021",
+                  "content": "在地图上连接海拔相同的点，得到等高线。同一条线上的地点高度相同，位置可以不同。",
+                  "source": "智启 · C-GEO7A-021",
+                  "prerequisite": "C-GEO7A-019"
+                },
+                {
+                  "id": "C-GEO7A-022",
+                  "name": "等高线地形图",
+                  "platformCode": "C-GEO7A-022",
+                  "content": "同一幅等高距相同的地形图上，等高线密的地方通常坡陡，稀的地方通常坡缓。",
+                  "source": "智启 · C-GEO7A-022"
+                }
+              ]
+            },
+            {
+              "id": "geo7a-choose",
+              "name": "地图的选择和应用",
+              "points": [
+                {
+                  "id": "C-GEO7A-025",
+                  "name": "地图的选择",
+                  "platformCode": "C-GEO7A-025",
+                  "content": "先想清楚要解决什么问题，再选择地图的内容、范围和比例尺。看城市之间的方位和找校园里的一间教室，需要不同的图。",
+                  "source": "智启 · C-GEO7A-025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": "陆地和海洋",
+          "lessons": [
+            {
+              "id": "geo7a-continents",
+              "name": "大洲和大洋",
+              "points": [
+                {
+                  "id": "C-GEO7A-026",
+                  "name": "海陆分布",
+                  "platformCode": "C-GEO7A-026",
+                  "content": "地球表面海洋面积比陆地面积大。比较海陆所占的比例，要先说清看的是整个地球，还是其中一个半球。",
+                  "source": "智启 · C-GEO7A-026 · 第 029 段"
+                },
+                {
+                  "id": "C-GEO7A-027",
+                  "name": "七大洲",
+                  "platformCode": "C-GEO7A-027",
+                  "content": "七大洲包括亚洲、欧洲、非洲、北美洲、南美洲、大洋洲和南极洲。读航海史时，可以先在地图上找出起点和到达地点所在的大洲。",
+                  "source": "智启 · C-GEO7A-027 · 第 030 段"
+                },
+                {
+                  "id": "C-GEO7A-028",
+                  "name": "四大洋",
+                  "platformCode": "C-GEO7A-028",
+                  "content": "四大洋是太平洋、大西洋、印度洋和北冰洋。把世界地图转到以太平洋为中心，更容易看到大洋周围的陆地和岛屿。",
+                  "source": "智启 · C-GEO7A-028 · 第 031 段"
+                }
+              ]
+            },
+            {
+              "id": "geo7a-landforms",
+              "name": "世界的地形",
+              "points": [
+                {
+                  "id": "C-GEO7A-029",
+                  "name": "基本地形",
+                  "platformCode": "C-GEO7A-029",
+                  "content": "平原、高原、山地、丘陵和盆地是常见的陆地地形。判断地形既要看海拔，也要看地表起伏和周围地势。",
+                  "source": "智启 · C-GEO7A-029 · 第 032 段"
+                }
+              ]
+            },
+            {
+              "id": "geo7a-change",
+              "name": "海陆的变迁",
+              "points": [
+                {
+                  "id": "C-GEO7A-030",
+                  "name": "地壳运动",
+                  "platformCode": "C-GEO7A-030",
+                  "content": "地球内部的力量可以让地壳发生抬升、下降或水平移动。判断地面有没有移动，先选定比较的参照。",
+                  "source": "智启 · C-GEO7A-030 · 第 033 段"
+                },
+                {
+                  "id": "C-GEO7A-031",
+                  "name": "板块构造学说",
+                  "platformCode": "C-GEO7A-031",
+                  "content": "地球表层的岩石圈分成许多板块。它们在缓慢运动，交界处往往更活跃。板块边界与海岸线并不重合。",
+                  "source": "智启 · C-GEO7A-031 · 第 034 段",
+                  "prerequisite": "C-GEO7A-030"
+                },
+                {
+                  "id": "C-GEO7A-032",
+                  "name": "海陆变迁",
+                  "platformCode": "C-GEO7A-032",
+                  "content": "地壳升降、海平面变化和人类活动都可能改变海陆面貌。判断一个地方过去的环境，可以查找岩层和化石留下的线索。",
+                  "source": "智启 · C-GEO7A-032 · 第 035 段"
+                }
+              ]
+            }
+          ],
+          "coverage": "按智启三个课名整理七个知识点。试着把七大洲联系到宋代海上贸易，把海陆变迁联系到岩层中的化石。"
+        },
+        {
+          "number": "04",
+          "name": "天气与气候",
+          "coverage": "目前收录气温的变化与分布。",
+          "lessons": [
+            {
+              "id": "geo7a-air",
+              "name": "气温的变化与分布",
+              "points": [
+                {
+                  "id": "C-GEO7A-035",
+                  "name": "气温变化",
+                  "platformCode": "C-GEO7A-035",
+                  "content": "同一地点的气温在一天中和一年中都有变化。按时间排列读数，再画出曲线，可以看出气温何时升高或降低。",
+                  "source": "智启 · C-GEO7A-035"
+                },
+                {
+                  "id": "C-GEO7A-036",
+                  "name": "气温分布",
+                  "platformCode": "C-GEO7A-036",
+                  "content": "世界气温总体上从低纬向高纬降低，海陆位置和地形也会影响它的分布。",
+                  "source": "智启 · C-GEO7A-036"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "05",
+          "name": null,
+          "lessons": [
+            {
+              "id": "geo7a-population",
+              "name": "人口与人种",
+              "points": [
+                {
+                  "id": "C-GEO7A-042",
+                  "name": "人口自然增长",
+                  "platformCode": "C-GEO7A-042",
+                  "content": "同一年、同一地区，出生率减去死亡率得到人口自然增长率。人口总量的变化还会受迁入和迁出影响。",
+                  "source": "智启 · C-GEO7A-042 · 第 046 段"
+                },
+                {
+                  "id": "C-GEO7A-043",
+                  "name": "人口密度",
+                  "platformCode": "C-GEO7A-043",
+                  "content": "把区域内的人口总数除以这片区域的陆地面积，可以算出人口密度，常用人/平方千米表示。平均数不能告诉我们每个人具体住在哪儿。",
+                  "source": "智启 · C-GEO7A-043 · 第 047 段"
+                },
+                {
+                  "id": "C-GEO7A-044",
+                  "name": "人口分布",
+                  "platformCode": "C-GEO7A-044",
+                  "content": "人们在不同地方居住的疏密不同。总人数相同的两个地区，可能一个集中在城市，另一个分散在许多村镇。",
+                  "source": "智启 · C-GEO7A-044 · 第 048 段"
+                }
+              ]
+            }
+          ],
+          "coverage": "先收录人口自然增长、人口密度和人口分布，方便结合历史资料读懂人口变化。"
+        }
+      ]
+    },
+    {
+      "id": "geo8a",
+      "subject": "geo",
+      "name": "人教版地理八年级上册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "中国的自然环境",
+          "coverage": "借助公开教学设计定位到第二节。智启返回的版本标记为 2025，待核学校用书。",
+          "lessons": [
+            {
+              "id": "geo8a-climate",
+              "name": "气候",
+              "points": [
+                {
+                  "id": "geo-mountain-climate",
+                  "name": "地形对中国高原山地气候的影响",
+                  "platformCode": "C-geo_api_v1577-172294",
+                  "content": "山地的气温和降水会随海拔变化。比较山脚和山顶的多年记录，才能看出当地的气候差异。",
+                  "source": "智启 · C-geo_api_v1577-172294 · 2025 标记，版次待核"
+                },
+                {
+                  "id": "geo-monsoon",
+                  "name": "中国东部季风气候的南北分布",
+                  "platformCode": "C-geo_api_v1577-172289",
+                  "content": "在我国东部季风区，从北向南主要分布着温带季风气候、亚热带季风气候和热带季风气候。",
+                  "source": "智启 · C-geo_api_v1577-172289 · 2025 标记，版次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hist7a",
+      "subject": "hist",
+      "name": "统编版历史七年级上册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "夏商周时期",
+          "coverage": "第 6 课先看都江堰与农业，第 8 课通过甲骨文和青铜器了解夏商周时期的文字与手工业。",
+          "lessons": [
+            {
+              "id": "hist7a-reform",
+              "name": "第6课 战国时期的社会变革",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7a-128122",
+                  "name": "经济发展",
+                  "platformCode": "C-hist_tb_63_7a-128122",
+                  "content": "战国时期，李冰主持修建都江堰，帮助成都平原防洪、灌溉。理解农业发展，可以把河流和耕地的位置放在同一张图上看。",
+                  "source": "智启 · C-hist_tb_63_7a-128122 · 活动定位",
+                  "mapName": "战国农业与都江堰"
+                }
+              ]
+            },
+            {
+              "id": "hist7a-shang",
+              "name": "第8课 夏商周时期的科技与文化",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7a-128127",
+                  "name": "夏商周时期的文字成就",
+                  "platformCode": "C-hist_tb_63_7a-128127",
+                  "content": "商代甲骨文刻写在龟甲或兽骨上。今天的人可以借助这些文字了解当时的社会生活。",
+                  "source": "智启 · C-hist_tb_63_7a-128127"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128128",
+                  "name": "夏商周时期的手工业成就",
+                  "platformCode": "C-hist_tb_63_7a-128128",
+                  "content": "商周时期的青铜器有多种器形和纹饰。研究器物本身，再结合其他材料，才能解释它的用途和社会意义。",
+                  "source": "智启 · C-hist_tb_63_7a-128128"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": "秦汉时期",
+          "coverage": "已按公开目录将智启的三条记录对应到第 9、15 课。",
+          "lessons": [
+            {
+              "id": "hist7a-qin",
+              "name": "第9课 秦统一中国",
+              "points": [
+                {
+                  "id": "hist-qin",
+                  "name": "秦朝的建立",
+                  "platformCode": "C-hist_tb_63_7a-128130",
+                  "content": "公元前 221 年，嬴政完成统一，建立秦朝，定都咸阳。",
+                  "source": "智启 · C-hist_tb_63_7a-128130"
+                },
+                {
+                  "id": "hist-standards",
+                  "name": "秦始皇巩固统一的措施",
+                  "platformCode": "C-hist_tb_63_7a-128131",
+                  "content": "秦朝统一文字、货币和度量衡等。度量衡分别涉及长度、容量和重量的标准。",
+                  "source": "智启 · C-hist_tb_63_7a-128131"
+                }
+              ]
+            },
+            {
+              "id": "hist7a-han",
+              "name": "第15课 秦汉时期的科技与文化",
+              "points": [
+                {
+                  "id": "hist-han-achievements",
+                  "name": "秦汉时期的医学、数学与农学成就",
+                  "platformCode": "C-hist_tb_63_7a-128154",
+                  "content": "其中的数学著作《九章算术》收录了许多实际问题。数学七上 1.1 还介绍了书中怎样用正负数区分买卖时钱的收支。",
+                  "source": "智启 · C-hist_tb_63_7a-128154"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "math3a",
+      "subject": "math",
+      "name": "人教版数学三年级上册（小学回顾）",
+      "chapters": [
+        {
+          "number": "03",
+          "name": "毫米、分米和千米",
+          "coverage": "为理解统一度量衡，回顾一项长度换算方法。",
+          "lessons": [
+            {
+              "id": "math3a-length",
+              "name": "毫米、分米的认识",
+              "points": [
+                {
+                  "id": "math-length",
+                  "name": "依据单位间进率进行单名数长度换算",
+                  "platformCode": "C-math_api_v1283-104279",
+                  "content": "同一段绳子，长 3 分米，也就是 30 厘米。数字变了，实际长度没有变。",
+                  "source": "智启 · C-math_api_v1283-104279"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "chn7a",
+      "subject": "chn",
+      "name": "统编版语文七年级上册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": null,
+          "coverage": "结合单元写作任务整理。",
+          "lessons": [
+            {
+              "id": "chn7a-narrative",
+              "name": "写作 · 学会记事",
+              "points": [
+                {
+                  "id": "chn-narrative",
+                  "name": "记事写作技能",
+                  "platformCode": "C-chn_api_v1617-169617",
+                  "content": "谁在什么时候、什么地方做了什么？再把事情的起因、经过、结果交代清楚。",
+                  "source": "智启 · C-chn_api_v1617-169617"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "hist8a",
+      "subject": "hist",
+      "name": "统编版历史八年级上册",
+      "chapters": [
+        {
+          "number": "01",
+          "name": null,
+          "coverage": "智启将虎门销烟收在鸦片战争的背景中。图上单列事件，方便沿时间轴查找。",
+          "lessons": [
+            {
+              "id": "hist8a-opium",
+              "name": "第1课 鸦片战争",
+              "points": [
+                {
+                  "id": "hist-opium-background",
+                  "name": "鸦片战争的背景",
+                  "platformCode": "C-hist_tb_63_8a-128263",
+                  "content": "英国试图打开中国市场，鸦片走私带来严重危害。了解战争背景，还要区分侵略目的和发动战争的借口。",
+                  "source": "智启 · C-hist_tb_63_8a-128263"
+                },
+                {
+                  "id": "hist-humen",
+                  "name": "虎门销烟",
+                  "content": "1839 年 6 月，林则徐主持在虎门当众销毁收缴的鸦片。读史料时，先说发生了什么，再说明这件事体现了什么。 智启材料写的是收缴“110 多万千克”，读这个数量时要保留“多”字。",
+                  "source": "项目摘分 · 智启 C-hist_tb_63_8a-128263 第四部分"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "mor9a",
+      "subject": "mor",
+      "name": "统编版道德与法治九年级上册",
+      "chapters": [
+        {
+          "number": "03",
+          "name": null,
+          "coverage": "按公开教学资料暂列。智启标记为 2025，单元和课名待核。",
+          "lessons": [
+            {
+              "id": "mor9a-ecology",
+              "name": "共筑生命家园（待核）",
+              "points": [
+                {
+                  "id": "mor-ecology",
+                  "name": "经济发展与生态环境保护的统一关系",
+                  "platformCode": "C-mor_api_v1818-204075",
+                  "content": "保护生态环境，也可以为当地的长远发展创造条件。判断一个案例是否支持这个观点，要看环境和发展两方面的变化。",
+                  "source": "智启 · C-mor_api_v1818-204075 · 2025 标记，版次待核"
+                },
+                {
+                  "id": "C-mor_api_v1818-204078",
+                  "name": "绿色低碳发展与碳达峰碳中和部署",
+                  "platformCode": "C-mor_api_v1818-204078",
+                  "content": "节约资源、改变能源结构等都与低碳发展有关。估计一种做法能减少多少排放，需要知道具体的用能方式。",
+                  "source": "智启 · C-mor_api_v1818-204078 · 2025 标记，课时待核"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "eng7a",
+      "subject": "eng",
+      "name": "人教版英语七年级上册",
+      "chapters": [
+        {
+          "number": "03",
+          "name": "My School",
+          "coverage": "按教材 Unit 3 展示。智启将预备单元计入顺序，内部章码为 06。",
+          "lessons": [
+            {
+              "id": "eng7a-places",
+              "name": "Unit 3 Section A 第1课时",
+              "points": [
+                {
+                  "id": "C-ENG7A-57891",
+                  "name": "学校场所类词汇",
+                  "platformCode": "C-ENG7A-57891",
+                  "content": "例如 library 表示图书馆，dining hall 表示餐厅。",
+                  "source": "智启 · C-ENG7A-57891"
+                }
+              ]
+            },
+            {
+              "id": "eng7a-location",
+              "name": "Unit 3 Section A 第2课时",
+              "points": [
+                {
+                  "id": "C-ENG7A-57896",
+                  "name": "学校场所描述",
+                  "platformCode": "C-ENG7A-57896",
+                  "content": "用熟悉的建筑作参照，说清另一处场所在哪里。例如 The library is next to the dining hall.",
+                  "source": "智启 · C-ENG7A-57896 · 例句由项目编写",
+                  "prerequisite": "C-ENG7A-57891"
+                }
+              ],
+              "platformCode": "RJ-EN-NJ13-SC-2024-AA-06-01-00-02"
+            },
+            {
+              "id": "eng7a-tour",
+              "name": "Unit 3 Section B 第4课时",
+              "points": [
+                {
+                  "id": "C-ENG7A-57897",
+                  "name": "校园导览介绍",
+                  "platformCode": "C-ENG7A-57897",
+                  "content": "选定起点，结合校园图介绍几个场所和相对位置。例如 This is our library. The playground is behind it.",
+                  "source": "智启 · C-ENG7A-57897",
+                  "prerequisite": "C-ENG7A-57896"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "chem9b",
+      "subject": "chem",
+      "name": "人教版化学九年级下册",
+      "chapters": [
+        {
+          "number": "09",
+          "name": "溶液",
+          "coverage": "围绕溶质和溶剂、饱和状态、溶解度和质量分数，核对三个课题中的计算条件。",
+          "lessons": [
+            {
+              "id": "chem9b-solution",
+              "name": "溶液及其应用",
+              "points": [
+                {
+                  "id": "C-chem_api_v1244-97539",
+                  "name": "溶质和溶剂",
+                  "platformCode": "C-chem_api_v1244-97539",
+                  "content": "用盐和水配成盐水，盐是溶质，水是溶剂。要算盐占多少，分母要用整份盐水的质量。",
+                  "source": "智启 · C-chem_api_v1244-97539 · 活动定位"
+                }
+              ]
+            },
+            {
+              "id": "chem9b-solubility",
+              "name": "溶解度",
+              "points": [
+                {
+                  "id": "C-chem_api_v1244-97550",
+                  "name": "饱和溶液和不饱和溶液",
+                  "platformCode": "C-chem_api_v1244-97550",
+                  "content": "在温度和溶剂的量不变时，如果某种溶质已经不能再溶解，就说溶液对这种溶质达到了饱和。",
+                  "source": "智启 · C-chem_api_v1244-97550 · 活动定位"
+                },
+                {
+                  "id": "C-chem_api_v1244-97557",
+                  "name": "固体溶解度的概念",
+                  "platformCode": "C-chem_api_v1244-97557",
+                  "content": "在一定温度下，100 克溶剂中溶解某种固体，达到饱和时溶解的这种固体的质量就是它在该温度下的溶解度。",
+                  "source": "智启 · C-chem_api_v1244-97557 · 活动定位 · 先修含智启教学推断",
+                  "prerequisite": "C-chem_api_v1244-97550"
+                }
+              ]
+            },
+            {
+              "id": "chem9b-fraction",
+              "name": "溶质的质量分数",
+              "points": [
+                {
+                  "id": "chem-mass-fraction",
+                  "name": "溶质质量分数的概念",
+                  "platformCode": "C-chem_api_v1244-97567",
+                  "content": "溶质质量除以溶液质量，通常写成百分数。10 g 盐完全溶入 90 g 水，得到 100 g 盐水，盐的质量分数为 10%。",
+                  "source": "智启 · C-chem_api_v1244-97567 · 先修含智启教学推断",
+                  "prerequisite": "C-chem_api_v1244-97539"
+                },
+                {
+                  "id": "C-chem_api_v1244-97569",
+                  "name": "饱和溶液的质量分数",
+                  "platformCode": "C-chem_api_v1244-97569",
+                  "content": "在一定温度下，100 克水恰好溶解 S 克这种固体。整份溶液重 (100 + S) 克，溶质质量分数是 S ÷ (100 + S) × 100%。",
+                  "source": "智启 · C-chem_api_v1244-97569 · 活动定位 · 先修含智启教学推断",
+                  "prerequisite": "C-chem_api_v1244-97557"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "chn9a",
+      "subject": "chn",
+      "name": "统编版语文九年级上册",
+      "chapters": [
+        {
+          "number": "03",
+          "name": null,
+          "coverage": "按公开教学设计对应到单元写作任务。",
+          "lessons": [
+            {
+              "id": "chn9a-evidence",
+              "name": "写作 · 议论要言之有据",
+              "points": [
+                {
+                  "id": "C-chn_api_v1623-169235",
+                  "name": "论据支撑能力",
+                  "platformCode": "C-chn_api_v1623-169235",
+                  "content": "先说清自己的观点，再选择能支持它的事实或道理。",
+                  "source": "智启 · C-chn_api_v1623-169235"
+                },
+                {
+                  "id": "C-chn_api_v1623-169236",
+                  "name": "论据分析能力",
+                  "platformCode": "C-chn_api_v1623-169236",
+                  "content": "写出证据以后，还要解释它为什么能支持这个观点。",
+                  "source": "智启 · C-chn_api_v1623-169236"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "bio7a",
+      "subject": "bio",
+      "name": "人教版生物学七年级上册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "细胞是生命活动的基本单位",
+          "coverage": "收录植物细胞、动物细胞和细胞的生活中的部分知识点。",
+          "lessons": [
+            {
+              "id": "bio7a-cell",
+              "name": "植物细胞",
+              "points": [
+                {
+                  "id": "C-BIO7A-006",
+                  "name": "植物细胞",
+                  "platformCode": "C-BIO7A-006",
+                  "content": "观察植物细胞时，可以找细胞壁、细胞膜等结构。并非所有植物细胞都有叶绿体。",
+                  "source": "智启 · BIO7A-02-007"
+                },
+                {
+                  "id": "C-BIO7A-011",
+                  "name": "叶绿体",
+                  "platformCode": "C-BIO7A-011",
+                  "content": "植物绿色细胞中的叶绿体能把光能转化为化学能。",
+                  "source": "智启 · BIO7A-02-012"
+                }
+              ]
+            },
+            {
+              "id": "bio7a-animal",
+              "name": "动物细胞",
+              "points": [
+                {
+                  "id": "C-BIO7A-007",
+                  "name": "动物细胞",
+                  "platformCode": "C-BIO7A-007",
+                  "content": "观察动物细胞时，可辨认细胞膜、细胞质、细胞核等基本结构。",
+                  "source": "智启 · C-BIO7A-007"
+                }
+              ]
+            },
+            {
+              "id": "bio7a-life",
+              "name": "细胞的生活",
+              "points": [
+                {
+                  "id": "C-BIO7A-008",
+                  "name": "细胞膜",
+                  "platformCode": "C-BIO7A-008",
+                  "content": "细胞膜将细胞内部与外界分隔开，并控制物质进出细胞。",
+                  "source": "智启 · C-BIO7A-008"
+                },
+                {
+                  "id": "C-BIO7A-010",
+                  "name": "细胞核",
+                  "platformCode": "C-BIO7A-010",
+                  "content": "细胞核中有遗传物质，参与控制细胞的生命活动。",
+                  "source": "智启 · C-BIO7A-010"
+                },
+                {
+                  "id": "C-BIO7A-013",
+                  "name": "线粒体",
+                  "platformCode": "C-BIO7A-013",
+                  "content": "细胞通过呼吸作用释放有机物中的能量。线粒体是有氧呼吸的重要场所。",
+                  "source": "智启 · C-BIO7A-013"
+                },
+                {
+                  "id": "C-BIO7A-014",
+                  "name": "细胞的物质和能量",
+                  "platformCode": "C-BIO7A-014",
+                  "content": "细胞需要物质来构成自身，也需要能量来维持生命活动。",
+                  "source": "智启 · C-BIO7A-014",
+                  "prerequisite": "C-BIO7A-008"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": "从细胞到生物体",
+          "coverage": "目前收录细胞分裂。",
+          "lessons": [
+            {
+              "id": "bio7a-division",
+              "name": "细胞通过分裂产生新细胞",
+              "points": [
+                {
+                  "id": "C-BIO7A-015",
+                  "name": "细胞分裂",
+                  "platformCode": "C-BIO7A-015",
+                  "content": "一次分裂，一个细胞变成两个，细胞数目增加。并非所有细胞都在同一时间分裂。",
+                  "source": "智启 · C-BIO7A-015",
+                  "prerequisite": "C-BIO7A-010"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio7b",
+      "subject": "bio",
+      "name": "人教版生物学七年级下册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "植物体内的物质与能量变化",
+          "coverage": "已收录水的利用与散失、光合作用、呼吸作用中的部分内容。",
+          "lessons": [
+            {
+              "id": "bio7b-water",
+              "name": "水的利用与散失",
+              "points": [
+                {
+                  "id": "C-BIO7B-008",
+                  "name": "根对水的吸收",
+                  "platformCode": "C-BIO7B-008",
+                  "content": "根吸收土壤里的水和无机盐，根尖的成熟区有许多根毛，扩大了吸收面积。",
+                  "source": "智启 · C-BIO7B-008 · 第 009 段"
+                },
+                {
+                  "id": "C-BIO7B-009",
+                  "name": "水和无机盐的运输",
+                  "platformCode": "C-BIO7B-009",
+                  "content": "根吸收的水和无机盐可以通过导管运到叶片。",
+                  "source": "智启 · BIO7B-02-010",
+                  "prerequisite": "C-BIO7B-008"
+                }
+              ]
+            },
+            {
+              "id": "bio7b-photo",
+              "name": "光合作用",
+              "points": [
+                {
+                  "id": "C-BIO7B-012",
+                  "name": "光合作用",
+                  "platformCode": "C-BIO7B-012",
+                  "content": "绿色植物利用光能，在叶绿体中把二氧化碳和水等转变成有机物，并释放氧气。",
+                  "source": "智启 · BIO7B-02-013 · 先修含智启教学推断",
+                  "prerequisites": [
+                    "C-BIO7B-009",
+                    "C-BIO7A-011",
+                    "C-BIO7A-006"
+                  ]
+                },
+                {
+                  "id": "C-BIO7B-014",
+                  "name": "光合作用的产物",
+                  "platformCode": "C-BIO7B-014",
+                  "content": "光合作用能产生有机物，并释放氧气。",
+                  "source": "智启 · C-BIO7B-014"
+                }
+              ]
+            },
+            {
+              "id": "bio7b-respire",
+              "name": "呼吸作用",
+              "points": [
+                {
+                  "id": "C-BIO7B-015",
+                  "name": "呼吸作用",
+                  "platformCode": "C-BIO7B-015",
+                  "content": "植物细胞也需要能量。以有氧呼吸为例，细胞利用氧分解有机物，产生二氧化碳和水，释放能量。",
+                  "source": "智启 · C-BIO7B-015",
+                  "prerequisites": [
+                    "C-BIO7B-014",
+                    "C-BIO7A-014"
+                  ]
+                }
+              ]
+            }
+          ],
+          "label": "第三单元 · 第 2 章"
+        },
+        {
+          "number": "04",
+          "name": "人体的营养",
+          "coverage": "智启本册章码 04，对照教材为第四单元第二章。",
+          "lessons": [
+            {
+              "id": "bio7b-nutrients",
+              "name": "食物中的营养物质",
+              "points": [
+                {
+                  "id": "C-BIO7B-021",
+                  "name": "食物中的营养物质",
+                  "platformCode": "C-BIO7B-021",
+                  "content": "一份食物中可以含有多种营养物质，例如糖类、蛋白质、脂肪和水。",
+                  "source": "智启 · C-BIO7B-021"
+                }
+              ]
+            },
+            {
+              "id": "bio7b-digestion",
+              "name": "消化和吸收",
+              "points": [
+                {
+                  "id": "C-BIO7B-025",
+                  "name": "消化",
+                  "platformCode": "C-BIO7B-025",
+                  "content": "食物中一些大分子要先分解成小分子，才能被吸收。例如淀粉最终会被分解为葡萄糖。",
+                  "source": "智启 · C-BIO7B-025",
+                  "prerequisite": "C-BIO7B-021"
+                },
+                {
+                  "id": "C-BIO7B-026",
+                  "name": "消化系统",
+                  "platformCode": "C-BIO7B-026",
+                  "content": "消化系统由消化道和消化腺组成。食物沿消化道移动，消化腺分泌的消化液帮助消化。",
+                  "source": "智启 · C-BIO7B-026"
+                },
+                {
+                  "id": "C-BIO7B-027",
+                  "name": "营养物质吸收",
+                  "platformCode": "C-BIO7B-027",
+                  "content": "营养物质穿过消化道壁进入循环系统的过程叫吸收。水等物质可以直接被吸收。",
+                  "source": "智启 · C-BIO7B-027",
+                  "prerequisite": "C-BIO7B-025"
+                }
+              ]
+            }
+          ],
+          "label": "第四单元 · 第 2 章"
+        },
+        {
+          "number": "06",
+          "name": "人体内物质的运输",
+          "coverage": "智启本册章码 06，教材按第四单元第四章展示。",
+          "lessons": [
+            {
+              "id": "bio7b-artery",
+              "name": "血流的管道—血管",
+              "points": [
+                {
+                  "id": "C-BIO7B-037",
+                  "name": "动脉",
+                  "platformCode": "C-BIO7B-037",
+                  "content": "动脉把血液从心脏输送到身体各处。手腕附近的动脉搏动可以被感知。",
+                  "source": "智启 · C-BIO7B-037"
+                }
+              ]
+            },
+            {
+              "id": "bio7b-heart",
+              "name": "输送血液的泵—心脏",
+              "points": [
+                {
+                  "id": "C-BIO7B-040",
+                  "name": "心脏",
+                  "platformCode": "C-BIO7B-040",
+                  "content": "心脏有节律地收缩和舒张，推动血液循环。",
+                  "source": "智启 · C-BIO7B-040"
+                }
+              ]
+            }
+          ],
+          "label": "第四单元 · 第 4 章"
+        }
+      ]
+    },
+    {
+      "id": "sci6a",
+      "subject": "sci",
+      "name": "教科版科学六年级上册（小学回顾）",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未提供章课位置。下方按主题整理，名称由项目拟定，待核教材。",
+          "lessons": [
+            {
+              "id": "sci6a-topic",
+              "name": "摆动快慢（主题）",
+              "points": [
+                {
+                  "id": "sci-pendulum",
+                  "name": "摆锤质量与摆动快慢的关系",
+                  "platformCode": "C-sci_api_v1624-178473",
+                  "content": "保持摆长、摆幅和释放方式相同，只改变摆锤质量，摆动快慢通常没有明显变化。",
+                  "source": "智启 · C-sci_api_v1624-178473 · 册别待核"
+                }
+              ]
+            },
+            {
+              "id": "sci6a-seasons",
+              "name": "四季变化（主题）",
+              "points": [
+                {
+                  "id": "sci-seasons",
+                  "name": "四季变化现象",
+                  "platformCode": "C-sci_api_v1624-178402",
+                  "content": "在同一地点，不同季节的气温、白昼长短和太阳高度会有变化。",
+                  "source": "智启 · C-sci_api_v1624-178402"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "labor7",
+      "subject": "labor",
+      "name": "人教版劳动七年级教师用书（推荐课程）",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未提供章课位置。下方按主题整理，名称由项目拟定，待核教材。",
+          "lessons": [
+            {
+              "id": "labor7-topic",
+              "name": "尺寸与划线（主题）",
+              "points": [
+                {
+                  "id": "labor-size",
+                  "name": "切割尺寸控制与划线",
+                  "platformCode": "C-labor_api_v1784-192860",
+                  "content": "制作前先看清要求的尺寸，量好长度并做标记，再核对实测值。",
+                  "source": "智启 · C-labor_api_v1784-192860"
+                }
+              ]
+            },
+            {
+              "id": "labor7-mark",
+              "name": "量具与划线（主题）",
+              "points": [
+                {
+                  "id": "C-labor_api_v1784-193046",
+                  "name": "量具与划线工具使用",
+                  "platformCode": "C-labor_api_v1784-193046",
+                  "content": "先选好基准边，量准距离，再用角尺等工具标出清楚的线。",
+                  "source": "智启 · C-labor_api_v1784-193046 · 简易木艺加工活动"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "music7a",
+      "subject": "music",
+      "name": "人音版音乐七年级上册",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未提供章课位置。下方按主题整理，名称由项目拟定，待核教材。",
+          "lessons": [
+            {
+              "id": "music7a-topic",
+              "name": "配器（主题）",
+              "points": [
+                {
+                  "id": "music-timbre",
+                  "name": "配器中的主题音色",
+                  "platformCode": "C-music_api_v1157-86283",
+                  "content": "同一段旋律交给不同乐器或乐器组演奏，听起来的色彩也会变化。",
+                  "source": "智启 · C-music_api_v1157-86283"
+                }
+              ]
+            },
+            {
+              "id": "music7a-beat",
+              "name": "进行曲（主题）",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86266",
+                  "name": "进行曲节奏",
+                  "platformCode": "C-music_api_v1157-86266",
+                  "content": "稳定的拍点、鲜明的重音和整齐的节奏，让人感到步伐在向前推进。",
+                  "source": "智启 · C-music_api_v1157-86266"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "math6b",
+      "subject": "math",
+      "name": "人教版数学六年级下册（小学回顾）",
+      "chapters": [
+        {
+          "number": "04",
+          "name": "比例",
+          "coverage": "比例尺及比和比例的整理。比的概念首次出现在哪一册，仍需核对学校用书。",
+          "lessons": [
+            {
+              "id": "math6b-scale",
+              "name": "比例尺",
+              "points": [
+                {
+                  "id": "C-math_api_v35-42320",
+                  "name": "比例尺的概念",
+                  "platformCode": "C-math_api_v35-42320",
+                  "content": "1∶10 000 表示图上 1 厘米相当于实地 10 000 厘米，也就是 100 米。",
+                  "source": "智启 · C-math_api_v35-42320"
+                },
+                {
+                  "id": "C-math_api_v35-42322",
+                  "name": "根据比例尺求实际距离",
+                  "platformCode": "C-math_api_v35-42322",
+                  "content": "实际距离等于图上距离除以比例尺。比例尺为 1∶10 000 时，图上 3 厘米对应实地 300 米。",
+                  "source": "智启 · C-math_api_v35-42322"
+                }
+              ]
+            },
+            {
+              "id": "math6b-ratio",
+              "name": "比和比例（整理）",
+              "points": [
+                {
+                  "id": "C-math_api_v35-42362",
+                  "name": "学生能用表格对比整理比和比例的知识",
+                  "platformCode": "C-math_api_v35-42362",
+                  "content": "两个数相除可以写成比，后项不能为 0。把比的前项和后项同时乘同一个非零数，比值不变。两个比相等可以写成比例。",
+                  "source": "智启 · C-math_api_v35-42362 · 整理主题，课时待核"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "math7b",
+      "subject": "math",
+      "name": "人教版数学七年级下册",
+      "chapters": [
+        {
+          "number": "09",
+          "name": "平面直角坐标系",
+          "coverage": "智启本册章码为 03。这里按教材第九章展示，已收录从坐标系定义到表示地点的四课。",
+          "lessons": [
+            {
+              "id": "math7b-plane",
+              "name": "平面直角坐标系的概念",
+              "points": [
+                {
+                  "id": "C-MATH7B-40580",
+                  "name": "平面直角坐标系的定义",
+                  "platformCode": "C-MATH7B-40580",
+                  "content": "两条原点重合、互相垂直的数轴组成平面直角坐标系。通常横轴向右为正，纵轴向上为正。",
+                  "source": "智启 · C-MATH7B-40580",
+                  "prerequisite": "C-MATH7A-40136"
+                }
+              ]
+            },
+            {
+              "id": "math7b-quadrants",
+              "name": "坐标与点的位置关系",
+              "points": [
+                {
+                  "id": "C-MATH7B-40585",
+                  "name": "各象限及坐标轴上点的坐标特征",
+                  "platformCode": "C-MATH7B-40585",
+                  "content": "横坐标为正、纵坐标为负的点在第四象限。若其中一个坐标为 0，点就在坐标轴上，不属于任何象限。",
+                  "source": "智启 · C-MATH7B-40585",
+                  "prerequisite": "C-MATH7B-40580"
+                }
+              ]
+            },
+            {
+              "id": "math7b-figures",
+              "name": "用坐标描述简单几何图形",
+              "points": [
+                {
+                  "id": "C-MATH7B-40590",
+                  "name": "建立平面直角坐标系描述几何图形的方法",
+                  "platformCode": "C-MATH7B-40590",
+                  "content": "把长方形的一个顶点选作原点，让两条邻边落在坐标轴上，再依次写出各个顶点的坐标。",
+                  "source": "智启 · C-MATH7B-40590",
+                  "prerequisite": "C-MATH7B-40585"
+                }
+              ]
+            },
+            {
+              "id": "math7b-locations",
+              "name": "用坐标表示地理位置",
+              "points": [
+                {
+                  "id": "C-MATH7B-40595",
+                  "name": "利用平面直角坐标系绘制地点分布图的方法",
+                  "platformCode": "C-MATH7B-40595",
+                  "content": "约定校门为原点，正东、正北为两轴的正方向，每格 10 米。向东 30 米、向北 20 米的地点可以标在 (3, 2)。",
+                  "source": "智启 · C-MATH7B-40595",
+                  "prerequisite": "C-MATH7B-40590"
+                },
+                {
+                  "id": "C-MATH7B-40596",
+                  "name": "用方向和距离表示平面内物体位置的方法",
+                  "platformCode": "C-MATH7B-40596",
+                  "content": "先选参照点，再说明方向和距离。例如，从校门向北偏东 30° 的方向走 200 米。",
+                  "source": "智启 · C-MATH7B-40596",
+                  "prerequisite": "C-MATH7B-40590"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem9a",
+      "subject": "chem",
+      "name": "人教版化学九年级上册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "空气和氧气",
+          "lessons": [
+            {
+              "id": "chem9a-oxygen",
+              "name": "氧气",
+              "points": [
+                {
+                  "id": "C-chem_api_v1243-97211",
+                  "name": "氧化反应与缓慢氧化",
+                  "platformCode": "C-chem_api_v1243-97211",
+                  "content": "有些物质与氧气反应时，变化很缓慢，难以直接看出来。有氧呼吸就是缓慢氧化的一个例子。",
+                  "source": "智启 · C-chem_api_v1243-97211 · 活动定位"
+                }
+              ]
+            }
+          ],
+          "coverage": "先收录氧气课题中的氧化反应，联系生物的有氧呼吸。"
+        },
+        {
+          "number": "05",
+          "name": "化学反应的定量关系",
+          "coverage": "已采质量守恒和粒子个数比，后者按主题暂列，待核具体课题。",
+          "lessons": [
+            {
+              "id": "chem9a-mass",
+              "name": "质量守恒定律",
+              "points": [
+                {
+                  "id": "chem-mass-conservation",
+                  "name": "质量守恒定律",
+                  "platformCode": "C-chem_api_v1243-97341",
+                  "content": "参加化学反应的各种物质的质量总和，等于反应后生成的各种物质的质量总和。要把参加反应或生成的气体也算进去。",
+                  "source": "智启 · C-chem_api_v1243-97341"
+                },
+                {
+                  "id": "C-chem_api_v1243-97348",
+                  "name": "质量守恒的微观本质",
+                  "platformCode": "C-chem_api_v1243-97348",
+                  "content": "化学反应中，原子重新组合。反应前后，原子的种类、数目和质量都不变。",
+                  "source": "智启 · C-chem_api_v1243-97348"
+                }
+              ]
+            },
+            {
+              "id": "chem9a-ratio",
+              "name": "化学方程式（主题）",
+              "points": [
+                {
+                  "id": "C-chem_api_v1243-97354",
+                  "name": "化学方程式的粒子数量关系",
+                  "platformCode": "C-chem_api_v1243-97354",
+                  "content": "配平的化学方程式中，化学计量数之比给出相应粒子参加反应或生成的个数比。个数比和质量比要分清。",
+                  "source": "智启 · C-chem_api_v1243-97354"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "07",
+          "name": "能源的合理利用与开发",
+          "lessons": [
+            {
+              "id": "chem9a-fuel",
+              "name": "燃料的燃烧",
+              "points": [
+                {
+                  "id": "C-chem_api_v1243-97433",
+                  "name": "燃烧的概念",
+                  "platformCode": "C-chem_api_v1243-97433",
+                  "content": "在常见的燃烧中，可燃物与氧气发生剧烈的氧化反应，发光、放热。只看到发光或放热，还不能确定发生了燃烧。",
+                  "source": "智启 · C-chem_api_v1243-97433 · 活动定位"
+                },
+                {
+                  "id": "C-chem_api_v1243-97437",
+                  "name": "燃烧三条件探究",
+                  "platformCode": "C-chem_api_v1243-97437",
+                  "content": "讨论通常在空气中发生的燃烧，要一起考虑可燃物、氧气和温度是否达到着火点。",
+                  "source": "智启 · C-chem_api_v1243-97437 · 活动定位"
+                }
+              ]
+            },
+            {
+              "id": "chem9a-fire-review",
+              "name": "整理与提升",
+              "points": [
+                {
+                  "id": "C-chem_api_v1243-97470",
+                  "name": "燃烧条件与灭火原理的统一",
+                  "platformCode": "C-chem_api_v1243-97470",
+                  "content": "用同一组条件解释燃烧和灭火。常见燃烧需要三个条件同时具备，缺少其中一个，燃烧通常就不能继续。",
+                  "source": "智启 · C-chem_api_v1243-97470 · 活动定位",
+                  "mapName": "燃烧条件与灭火原理"
+                },
+                {
+                  "id": "C-chem_api_v1243-97472",
+                  "name": "物质变化与能量变化",
+                  "platformCode": "C-chem_api_v1243-97472",
+                  "content": "描述一次化学反应，可以分别记录物质和能量的变化。反应物变成生成物，反应还可能向外放热或从周围吸热。",
+                  "source": "智启 · C-chem_api_v1243-97472 · 活动定位"
+                },
+                {
+                  "id": "C-chem_api_v1243-97475",
+                  "name": "能源方案的证据评价",
+                  "platformCode": "C-chem_api_v1243-97475",
+                  "content": "比较两种供能方案，先说清要满足什么需要，再对照能耗、排放、费用和技术条件。每个判断都要有相应的数据支持。",
+                  "source": "智启 · C-chem_api_v1243-97475 · 活动定位"
+                },
+                {
+                  "id": "C-chem_api_v1243-97476",
+                  "name": "节能减排与可持续发展",
+                  "platformCode": "C-chem_api_v1243-97476",
+                  "content": "同样完成供暖、照明等任务，少消耗资源、减少排放，可以从减少浪费、提高效率和改变用能方式等方面入手。",
+                  "source": "智启 · C-chem_api_v1243-97476 · 活动定位"
+                }
+              ]
+            }
+          ],
+          "coverage": "依据智启活动定位。用燃烧条件对照有氧呼吸，再从物质变化、能量去向和实际数据评价能源利用。"
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "chn8a",
+      "subject": "chn",
+      "name": "统编版语文八年级上册",
+      "chapters": [
+        {
+          "number": "05",
+          "name": null,
+          "coverage": "按内容和公开资料对应到第五单元，智启未提供具体篇名。",
+          "lessons": [
+            {
+              "id": "chn8a-garden",
+              "name": "园林说明文（主题）",
+              "points": [
+                {
+                  "id": "C-chn_api_v1621-164650",
+                  "name": "说明文体知识",
+                  "platformCode": "C-chn_api_v1621-164650",
+                  "content": "介绍园林时，可以先说整体给人的印象，再分几处景物说明这种印象是怎样形成的。",
+                  "source": "智启 · C-chn_api_v1621-164650 · 园林写法，原篇待核"
+                }
+              ]
+            },
+            {
+              "id": "chn8a-scroll",
+              "name": "梦回繁华",
+              "points": [
+                {
+                  "id": "C-chn_api_v1621-177468",
+                  "name": "文本文化阐释能力",
+                  "platformCode": "C-chn_api_v1621-177468",
+                  "content": "读《梦回繁华》时，先找到作者描写的画面细节，再联系时代背景，解释这些细节怎样表现城市生活。",
+                  "source": "智启 · C-chn_api_v1621-177468 · 按画卷内容对应课文"
+                }
+              ]
+            },
+            {
+              "id": "chn8a-features",
+              "name": "写作 · 说明事物要抓住特征",
+              "points": [
+                {
+                  "id": "C-chn_api_v1621-177469",
+                  "name": "说明对象特征把握能力",
+                  "platformCode": "C-chn_api_v1621-177469",
+                  "content": "分清对象特有的地方和一般背景。介绍一座桥时，哪些细节能让人把它和其他桥区别开来？",
+                  "source": "智启 · C-chn_api_v1621-177469"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "chn8b",
+      "subject": "chn",
+      "name": "统编版语文八年级下册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": null,
+          "coverage": "按公开目录对应到写作任务。",
+          "lessons": [
+            {
+              "id": "chn8b-order",
+              "name": "写作 · 说明的顺序",
+              "points": [
+                {
+                  "id": "chn-exposition",
+                  "name": "说明顺序选择能力",
+                  "platformCode": "C-chn_api_v1562-168882",
+                  "content": "跟着事情的发展写，可以用时间顺序。介绍位置可以用空间顺序。解释组成或原因，常用逻辑顺序。先想读者要弄清什么。",
+                  "source": "智启 · C-chn_api_v1562-168882"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "art7a",
+      "subject": "art",
+      "name": "人美版美术七年级上册",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未给出章课位置，暂按主题整理，学校用书待核。",
+          "lessons": [
+            {
+              "id": "art7a-scroll",
+              "name": "清明上河图（主题）",
+              "points": [
+                {
+                  "id": "C-art_api_v1500-139728",
+                  "name": "散点透视与移动视点",
+                  "platformCode": "C-art_api_v1500-139728",
+                  "content": "沿长卷看，视点可以移动。画家把城郊、河道、桥梁和街市接在一起，让人像是边走边看。",
+                  "source": "智启 · C-art_api_v1500-139728"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "hist7b",
+      "subject": "hist",
+      "name": "统编版历史七年级下册",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "辽宋夏金元时期",
+          "coverage": "按新版目录及教学资料定位到第 12 课。",
+          "lessons": [
+            {
+              "id": "hist7b-trade",
+              "name": "第12课 辽宋夏金元时期经济的繁荣",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7b-128223",
+                  "name": "商业的繁荣",
+                  "platformCode": "C-hist_tb_63_7b-128223",
+                  "content": "宋代城市商业活跃。观察《清明上河图》中的店铺、行人和运货船只，可以找到当时城市生活的线索。 另据这课的海外贸易资料，宋代中国商船还曾到达非洲东海岸。",
+                  "source": "智启 · C-hist_tb_63_7b-128223"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": null,
+          "lessons": [
+            {
+              "id": "hist7b-population",
+              "name": "第20课 明清时期社会经济的发展",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7b-128253",
+                  "name": "人口增长",
+                  "platformCode": "C-hist_tb_63_7b-128253",
+                  "content": "智启这段材料把康熙时期和乾隆末年的人口规模分别写作约 1.5 亿和约 3 亿，也提到人口向边疆地区迁移。比较总数以后，还要看人们住在哪里。",
+                  "source": "智启 · C-hist_tb_63_7b-128253 · 活动定位",
+                  "mapName": "清朝前期的人口增长"
+                }
+              ]
+            }
+          ],
+          "coverage": "从清朝前期的人口增长读历史材料。课题来自智启活动定位，数字按材料中的概数使用。"
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "pe8",
+      "subject": "pe",
+      "name": "华东师大版体育八年级全一册",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未给出章课位置，暂按主题整理，学校用书待核。",
+          "lessons": [
+            {
+              "id": "pe8-pulse",
+              "name": "运动与脉搏（主题）",
+              "points": [
+                {
+                  "id": "C-pe_api_v1552-168081",
+                  "name": "运动后脉搏测试",
+                  "platformCode": "C-pe_api_v1552-168081",
+                  "content": "比较运动前后相同时间内的脉搏次数，可以观察身体对运动的反应。",
+                  "source": "智启 · C-pe_api_v1552-168081"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "math6a",
+      "subject": "math",
+      "name": "人教版数学六年级上册（小学回顾）",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "智启未给出章课位置，暂按主题整理，学校用书待核。",
+          "lessons": [
+            {
+              "id": "math6a-percent",
+              "name": "百分数（主题）",
+              "points": [
+                {
+                  "id": "C-math_api_v1539-216538",
+                  "name": "百分数的标准量意义",
+                  "platformCode": "C-math_api_v1539-216538",
+                  "content": "说“占百分之几”之前，先问把哪个量看成 100%。",
+                  "source": "智启 · C-math_api_v1539-216538"
+                }
+              ]
+            }
+          ],
+          "label": "单元待核"
+        }
+      ]
+    },
+    {
+      "id": "math8b",
+      "subject": "math",
+      "name": "人教版数学八年级下册",
+      "chapters": [
+        {
+          "number": "22",
+          "name": "函数",
+          "coverage": "课时按公开目录和知识内容对应，智启未返回章码。",
+          "lessons": [
+            {
+              "id": "math8b-domain",
+              "name": "函数与自变量（主题）",
+              "points": [
+                {
+                  "id": "C-math_api_v1319-227456",
+                  "name": "自变量取值范围",
+                  "platformCode": "C-math_api_v1319-227456",
+                  "content": "先看代入后算式是否有意义，再看数值是否符合情境。路程除以时间时，经过的时间必须大于 0。",
+                  "source": "智启 · C-math_api_v1319-227456"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "23",
+          "name": "一次函数",
+          "coverage": "课时位置按公开目录整理。",
+          "lessons": [
+            {
+              "id": "math8b-linear",
+              "name": "一次函数的概念",
+              "points": [
+                {
+                  "id": "C-math_api_v1319-208744",
+                  "name": "一次函数的概念",
+                  "platformCode": "C-math_api_v1319-208744",
+                  "content": "形如 y = kx + b 的函数，其中 k、b 是常数，且 k 不为 0。",
+                  "source": "智启 · C-math_api_v1319-208744"
+                },
+                {
+                  "id": "C-math_api_v1319-227462",
+                  "name": "正比例函数的概念",
+                  "platformCode": "C-math_api_v1319-227462",
+                  "content": "当 b = 0 时，一次函数就成了 y = kx。此时 x 加倍，y 也跟着加倍。",
+                  "source": "智启 · C-math_api_v1319-227462"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math9a",
+      "subject": "math",
+      "name": "人教版数学九年级上册",
+      "chapters": [
+        {
+          "number": "27",
+          "name": "反比例函数",
+          "coverage": "按新版目录定位，纸质教材待核。",
+          "lessons": [
+            {
+              "id": "math9a-inverse",
+              "name": "反比例函数的概念",
+              "points": [
+                {
+                  "id": "C-math_api_v1320-108844",
+                  "name": "反比例函数的概念",
+                  "platformCode": "C-math_api_v1320-108844",
+                  "content": "形如 y = k/x 的函数，其中 k 是非零常数，x 不能为 0。x 和 y 的乘积保持不变。",
+                  "source": "智启 · C-math_api_v1320-108844"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phy9",
+      "subject": "phy",
+      "name": "人教版物理九年级全一册",
+      "chapters": [
+        {
+          "number": "14",
+          "name": "内能的利用",
+          "coverage": "依据智启活动定位到第 1 节。对照绿色植物合成有机物和细胞有氧呼吸，追踪能量转化与转移。",
+          "lessons": [
+            {
+              "id": "phy9-energy",
+              "name": "能量的转化与守恒",
+              "points": [
+                {
+                  "id": "C-phy_api_v1389-119406",
+                  "name": "光能与化学能转化",
+                  "platformCode": "C-phy_api_v1389-119406",
+                  "content": "绿色植物进行光合作用时，把一部分光能转化为化学能，储存在合成的有机物中。",
+                  "source": "智启 · C-phy_api_v1389-119406 · 活动定位"
+                },
+                {
+                  "id": "C-phy_api_v1389-119412",
+                  "name": "能量守恒定律",
+                  "platformCode": "C-phy_api_v1389-119412",
+                  "content": "能量可以改变形式，也能从一个物体转移到另一个物体。把所有相关物体和各种形式的能量都算上，能量的总量保持不变。",
+                  "source": "智启 · C-phy_api_v1389-119412 · 活动定位"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "17",
+          "name": "欧姆定律",
+          "coverage": "按教材活动信息对应到第二节。",
+          "lessons": [
+            {
+              "id": "phy9-ohm",
+              "name": "欧姆定律",
+              "points": [
+                {
+                  "id": "C-phy_api_v1389-119800",
+                  "name": "欧姆定律",
+                  "platformCode": "C-phy_api_v1389-119800",
+                  "content": "在满足欧姆定律的条件下，通过导体的电流 I 等于它两端的电压 U 除以电阻 R。",
+                  "source": "智启 · C-phy_api_v1389-119800"
+                },
+                {
+                  "id": "C-phy_api_v1389-119801",
+                  "name": "欧姆定律适用条件",
+                  "platformCode": "C-phy_api_v1389-119801",
+                  "content": "电流、电压和电阻必须对应同一个研究对象、同一状态。不能假设所有导体在任何条件下电阻都保持不变。",
+                  "source": "智启 · C-phy_api_v1389-119801"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "22",
+          "name": "能源与可持续发展",
+          "coverage": "依据智启活动定位到第 1 节。追问电从哪里来，以及能量守恒时为何仍需节能。",
+          "lessons": [
+            {
+              "id": "phy9-energy-use",
+              "name": "能源利用的现状和面临的挑战",
+              "points": [
+                {
+                  "id": "C-phy_api_v1389-120189",
+                  "name": "电能是二次能源",
+                  "platformCode": "C-phy_api_v1389-120189",
+                  "content": "用电器接收到的电能，是由其他形式的能量转化而来的。火力发电、风力发电和水力发电利用的能源不同。",
+                  "source": "智启 · C-phy_api_v1389-120189 · 活动定位"
+                },
+                {
+                  "id": "C-phy_api_v1389-120197",
+                  "name": "节约能源的必要性",
+                  "platformCode": "C-phy_api_v1389-120197",
+                  "content": "转化和转移有方向。散到周围的热量很难全部收回来再做同样的事。节能包括减少浪费和提高利用效率。",
+                  "source": "智启 · C-phy_api_v1389-120197 · 活动定位"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math4a-bsd",
+      "subject": "math",
+      "name": "北师大版数学四年级上册（小学回顾）",
+      "chapters": [
+        {
+          "number": "07",
+          "name": "运用数量关系解决问题",
+          "lessons": [
+            {
+              "id": "math4a-bsd-speed",
+              "name": "速度、时间与路程",
+              "points": [
+                {
+                  "id": "C-math_api_v1370-116266",
+                  "name": "三量关系的单位换算与合理性检查",
+                  "platformCode": "C-math_api_v1370-116266",
+                  "content": "换算千米/时这样的单位，路程和时间要分别换算。最后把结果放回熟悉的情境，看大小是否合理。",
+                  "source": "智启 · C-math_api_v1370-116266 · 北师大版活动 36111 定位",
+                  "mapName": "复合单位换算"
+                }
+              ]
+            }
+          ],
+          "coverage": "这是另一套教材的回顾材料，借用速度单位换算的方法，不代表学校数学六上的课时。",
+          "label": "智启第 7 单元（待核）"
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "phy8a-jk",
+      "subject": "phy",
+      "name": "教科版物理八年级上册（版本对照）",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "运动与能量",
+          "lessons": [
+            {
+              "id": "phy8a-jk-energy",
+              "name": "能量",
+              "points": [
+                {
+                  "id": "C-phy_api_v1475-134296",
+                  "name": "能量转化",
+                  "platformCode": "C-phy_api_v1475-134296",
+                  "content": "能量可以从一种形式转化为另一种形式。解释一次转化时，要说出开始和结束时能量各以什么形式存在。",
+                  "source": "智启 · C-phy_api_v1475-134296 · 活动定位"
+                }
+              ]
+            }
+          ],
+          "coverage": "这里沿用原图谱中的教科版物理。人教版物理另列，两个版本的课次分别核对。"
+        }
+      ]
+    },
+    {
+      "id": "sci7a-zj",
+      "subject": "sci",
+      "name": "浙教版科学七年级上册（拓展对照）",
+      "chapters": [
+        {
+          "number": "04",
+          "name": "多种多样的运动",
+          "lessons": [
+            {
+              "id": "sci7a-plates",
+              "name": "地球板块的缓慢运动",
+              "points": [
+                {
+                  "id": "C-sci_api_v1676-186057",
+                  "name": "火山分布规律",
+                  "platformCode": "C-sci_api_v1676-186057",
+                  "content": "许多火山分布在太平洋周围，在地中海至喜马拉雅一带也有火山分布。对照板块图，可以发现不少火山接近板块边界。",
+                  "source": "智启 · C-sci_api_v1676-186057 · 活动定位"
+                }
+              ]
+            }
+          ],
+          "coverage": "按智启活动线索收录火山分布。作为地理对照材料，学校是否使用这套科学教材待核。"
+        }
+      ]
+    },
+    {
+      "id": "bio8b",
+      "subject": "bio",
+      "name": "人教版生物学八年级下册",
+      "chapters": [
+        {
+          "number": "03",
+          "name": "生物的进化",
+          "lessons": [
+            {
+              "id": "bio8b-fossils",
+              "name": "生物进化的历程",
+              "points": [
+                {
+                  "id": "C-bio_api_v1202-93341",
+                  "name": "化石是研究生物进化的直接证据",
+                  "platformCode": "C-bio_api_v1202-93341",
+                  "content": "化石保存着古代生物形态和生活环境的线索。研究化石还要记录发现的位置和所在岩层，才能知道证据来自哪里。",
+                  "source": "智启 · C-bio_api_v1202-93341 · 活动定位",
+                  "mapName": "化石中的古环境线索"
+                }
+              ]
+            }
+          ],
+          "label": "第六单元 · 第 3 章",
+          "coverage": "依据智启活动定位，先取能帮助判断古环境的化石证据。"
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "zero-temperature",
+      "title": "0 ℃ 就是没有温度吗？",
+      "relation": "K27",
+      "points": [
+        "math-zero",
+        "phy-temperature"
+      ],
+      "connection": "用数学中对基准的理解，解释摄氏温度计上零上、零下的读数。",
+      "basis": "教学设计。两个端点来自智启答复，将它们连在一起的理由和以下问题由本项目补充。",
+      "steps": [
+        {
+          "stage": "总",
+          "text": "窗外的温度计指着 0 ℃。小朋友说今天没有温度，你怎么回答？"
+        },
+        {
+          "stage": "分",
+          "text": "画一支温度计，标出 −3 ℃、0 ℃、+3 ℃。找出两个离零刻度一样远的点，分别说说它们在零上还是零下，再指出哪一个更冷。"
+        },
+        {
+          "stage": "总",
+          "text": "冰箱有两个温区，标签分别写着 4 ℃ 和 −4 ℃。如果负号擦掉了，别人会把哪个温区看错？请孩子用自己的话说明原因。"
+        }
+      ],
+      "outcome": "孩子能说出 0 ℃ 本身就是一个温度，能读出零上和零下，并能用基准解释同样的数字为什么可以表示不同的温度。"
+    },
+    {
+      "id": "mountain-temperature",
+      "title": "同一座山，山脚和山顶哪里更冷？",
+      "relation": "K30",
+      "points": [
+        "C-MATH7A-40139",
+        "C-MATH7A-40152",
+        "phy-temperature"
+      ],
+      "connection": "从数轴上的位置判断气温高低，再沿物理的“温度”去找地理的“地形对中国高原山地气候的影响”。",
+      "basis": "两课知识点、先修及物理端点取自智启。数字、提示和跨学科提问为本项目教学设计，地理沿用 K14。",
+      "steps": [
+        {
+          "stage": "总",
+          "text": "同一时刻，山脚 +2 ℃、山顶 −5 ℃。先猜哪里更冷，再说说你想用数学里的什么方法检验。"
+        },
+        {
+          "stage": "分",
+          "text": "在纸上标出 0，约定向右为正、每格 1 ℃。标出两个读数，比较谁更靠左。再试山脚 −5 ℃、山顶 −8 ℃。卡住时，先把 −5 和 −8 都放在 0 的左边。"
+        },
+        {
+          "stage": "总",
+          "text": "点“探索相连的知识点”，从数轴经温度走到地理的山地气候。两处读数只能告诉你此刻哪里更冷。要研究海拔的影响，还要比较两地海拔、观测条件和多年的气温、降水记录。"
+        }
+      ],
+      "outcome": "能独立标出并比较一对负温度，能指出物理读数和地理解释各回答哪个问题。家长可记下孩子在哪一步需要提示。"
+    },
+    {
+      "id": "distance-from-zero",
+      "title": "哪支温度计离零刻度更远？",
+      "relation": "K35",
+      "points": [
+        "C-MATH7A-40146",
+        "phy-temperature"
+      ],
+      "connection": "用数学的绝对值，分清温度读数离零刻度有多远和温度有多高。",
+      "basis": "教学设计。数学和物理各自的知识点取自智启，温度计任务为本项目编写。",
+      "steps": [
+        {
+          "stage": "总",
+          "text": "甲地 −6 ℃，乙地 +4 ℃。有人说，甲地的读数离 0 ℃ 更远，所以甲地更暖。你同意哪半句？"
+        },
+        {
+          "stage": "分",
+          "text": "画一支等距刻度的温度计。先从 0 ℃ 分别数到两个读数，再用手从低到高指一遍。两次比较各回答什么问题？"
+        },
+        {
+          "stage": "总",
+          "text": "换成 −3 ℃ 和 +3 ℃，请你出一道比较冷热的问题，再出一道答案是“一样”的问题。"
+        }
+      ],
+      "outcome": "孩子能分别用带符号的读数比较冷热，用绝对值比较读数偏离 0 ℃ 的程度。"
+    }
+  ]
+}

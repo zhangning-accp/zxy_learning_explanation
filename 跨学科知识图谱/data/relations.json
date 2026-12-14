@@ -1,0 +1,1972 @@
+{
+  "subjects": [
+    {
+      "id": "math",
+      "name": "数学"
+    },
+    {
+      "id": "phy",
+      "name": "物理"
+    },
+    {
+      "id": "chem",
+      "name": "化学"
+    },
+    {
+      "id": "bio",
+      "name": "生物"
+    },
+    {
+      "id": "geo",
+      "name": "地理"
+    },
+    {
+      "id": "sci",
+      "name": "科学"
+    },
+    {
+      "id": "hist",
+      "name": "历史"
+    },
+    {
+      "id": "chn",
+      "name": "语文"
+    },
+    {
+      "id": "mor",
+      "name": "道法"
+    },
+    {
+      "id": "it",
+      "name": "信息"
+    },
+    {
+      "id": "eng",
+      "name": "英语"
+    },
+    {
+      "id": "labor",
+      "name": "劳动"
+    },
+    {
+      "id": "music",
+      "name": "音乐"
+    },
+    {
+      "id": "art",
+      "name": "美术"
+    },
+    {
+      "id": "pe",
+      "name": "体育"
+    }
+  ],
+  "walks": [
+    {
+      "relations": [
+        "K27",
+        "K14"
+      ],
+      "idea": "同一天，山脚是 +4 ℃，山顶是 −2 ℃。数学帮你分清零上和零下，物理告诉你两个读数表示哪里的空气更冷；带着这个比较去看地理，就可以追问海拔与气温有什么关系。"
+    },
+    {
+      "relations": [
+        "K27",
+        "K28"
+      ],
+      "idea": "读懂一个地方的温度后，还能把不同地方的气温放在地图上比较。一次读数说的是此刻的天气；要理解南北气候差异，还要看多年气温和降水。"
+    },
+    {
+      "relations": [
+        "K30",
+        "K14"
+      ],
+      "idea": "同一时刻，山脚 +2 ℃，山顶 −5 ℃。把读数标在同一条数轴上，先判断哪里更冷；再看地理的山地气候，追问海拔是否参与造成差异。只有这一组读数，还不足以说明原因。"
+    },
+    {
+      "relations": [
+        "K36",
+        "K24"
+      ],
+      "idea": "先用绝对值判断哪组密度读数更接近给定参考值，再到化学的溶质质量分数。两种实验都要测量再求比值。比较两次质量分数的偏差时，要先统一百分数的写法，差值可以用百分点表示。"
+    },
+    {
+      "relations": [
+        "K32",
+        "K37"
+      ],
+      "idea": "20°N 和 20°S 可以约定用正负号来区分。《九章算术》里的买卖题也用正负号。先弄清每个场景中哪个方向算正，才能读懂数字。"
+    },
+    {
+      "relations": [
+        "K19",
+        "K20"
+      ],
+      "idea": "历史材料里的行动能说明禁烟的决心。换到生态保护的案例，也要先找事实，再看这些事实到底支持哪一句判断。"
+    },
+    {
+      "relations": [
+        "K44",
+        "K47"
+      ],
+      "idea": "同一条校园小路，数学把图上的 3 厘米换为实地 300 米，地理提醒我们沿路线量，物理再用 300 米除以 250 秒估算平均速度。"
+    },
+    {
+      "relations": [
+        "K48",
+        "K39"
+      ],
+      "idea": "先从校园图的指向标找到北方，再用方向和距离确定位置。用英语介绍时，别忘了告诉同学你以哪座建筑为参照。"
+    },
+    {
+      "relations": [
+        "K9",
+        "K50"
+      ],
+      "idea": "消化淀粉要把参与反应的水算进去。回到物理的质量，检查一次称量时也要问清到底称了哪些物质。"
+    },
+    {
+      "relations": [
+        "K51",
+        "K52"
+      ],
+      "idea": "沿碳原子往返看。光合作用把二氧化碳中的碳带进有机物，有氧呼吸又能让有机物中的碳回到二氧化碳里。"
+    },
+    {
+      "relations": [
+        "K53",
+        "K54"
+      ],
+      "idea": "相对高度用高处减低处，得到非负的高度差。气温变化用后来减先前，正负号保留了升温和降温的方向。"
+    },
+    {
+      "relations": [
+        "K13",
+        "K15"
+      ],
+      "idea": "沿消化道介绍食物的路线，沿地图介绍季风气候的分布，两次都要先选好说明的起点和顺序。"
+    },
+    {
+      "relations": [
+        "K61",
+        "K62"
+      ],
+      "idea": "体育记录的是一段时间里的脉搏。生物解释搏动从哪里来，物理帮助我们在相同时间尺度上比较记录。"
+    },
+    {
+      "relations": [
+        "K62",
+        "K63"
+      ],
+      "idea": "脉搏和音乐拍点是两种不同的现象。比较快慢时，都需要同时知道次数和持续时间。"
+    },
+    {
+      "relations": [
+        "K1",
+        "K66"
+      ],
+      "idea": "同一个欧姆定律，先说清哪个量不变。固定电阻，电流与电压成正比。固定非零电压，电流与电阻成反比。"
+    },
+    {
+      "relations": [
+        "K70",
+        "K3"
+      ],
+      "idea": "从地球表面走到一杯盐水，两次都要先找出谁是 100%。前者看整个地球的表面积，后者看盐和水合起来的质量。"
+    },
+    {
+      "relations": [
+        "K69",
+        "K57"
+      ],
+      "idea": "先用加法补出漏记的气温，再回到物理课。不同时间的温度读数要能比较，测量条件也得一致。"
+    },
+    {
+      "relations": [
+        "K72",
+        "K73"
+      ],
+      "idea": "读清代人口材料，先用科学记数法比较人数，再把面积放回问题里。全国人口增加和每一处都变得更拥挤，是两个不同的判断。"
+    },
+    {
+      "relations": [
+        "K75",
+        "K19"
+      ],
+      "idea": "从数学看“多”字保留了数量的精确程度。从语文看，引用这段材料还要说清它能支持哪个观点。"
+    },
+    {
+      "relations": [
+        "K74",
+        "K73"
+      ],
+      "idea": "算出人口密度以后再读历史。两次记录的统计范围是否相同，会影响我们能作怎样的比较。"
+    },
+    {
+      "relations": [
+        "K78",
+        "K5",
+        "K24"
+      ],
+      "idea": "速度用路程除以时间，密度用质量除以体积，换单位都要照顾上下两边。再看盐水，溶质质量分数的分母变成了整杯盐水的质量。"
+    },
+    {
+      "relations": [
+        "K79",
+        "K58"
+      ],
+      "idea": "从世界地图回到宋代的城市画卷。海外贸易材料能说出商船到过哪里，画上的街市又让我们看见哪种商业活动？"
+    },
+    {
+      "relations": [
+        "K78",
+        "K82"
+      ],
+      "idea": "自行车和板块都可以比较运动快慢。前者常用米/秒，后者可以用厘米/年，先看清测的是谁相对谁的运动。"
+    },
+    {
+      "relations": [
+        "K83",
+        "K84"
+      ],
+      "idea": "先借太平洋找到成带分布的火山，再把火山位置和板块边界对照。海岸线与板块边界是两条不同的线。"
+    },
+    {
+      "relations": [
+        "K71",
+        "K51"
+      ],
+      "idea": "从化学的缓慢氧化走到有氧呼吸，再用原子重新组合的观点追问，产生的二氧化碳里的碳来自哪里？"
+    },
+    {
+      "relations": [
+        "K90",
+        "K52"
+      ],
+      "idea": "苹果里的糖藏着两个问题。沿能量往回找，能追到阳光。沿碳原子往回找，能追到空气中的二氧化碳。"
+    },
+    {
+      "relations": [
+        "K90",
+        "K52",
+        "K51",
+        "K95"
+      ],
+      "idea": "从一片叶子到吃下苹果的你，碳原子能从二氧化碳进入糖，再随呼吸回到空气中。能量从阳光进入有机物，供生命活动使用，也有一部分以热的形式散到周围。"
+    },
+    {
+      "relations": [
+        "K91",
+        "K92"
+      ],
+      "idea": "从手心变暖想到教室的灯。把周围环境也算进去，能量的去向就容易找了。再想一想，散出去的热还能不能直接拿回来用？"
+    },
+    {
+      "relations": [
+        "K94",
+        "K93"
+      ],
+      "idea": "电表能帮我们算出少用了百分之几的电。要判断少排了多少二氧化碳，还要查电从哪里来。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "name": "① 关系式与规律",
+      "description": "数学负责写关系，理科负责用关系"
+    },
+    {
+      "id": "g2",
+      "name": "② 守恒与转化",
+      "description": "总量不变、形式可变，这是理化的共同底座"
+    },
+    {
+      "id": "g3",
+      "name": "③ 结构与功能",
+      "description": "长什么样决定能干什么，也决定怎么讲清楚"
+    },
+    {
+      "id": "g4",
+      "name": "④ 时间与因果",
+      "description": "历史要讲清一件事，语文正好给了讲事的方法"
+    },
+    {
+      "id": "g5",
+      "name": "⑤ 位置与尺度",
+      "description": "先确认“对谁、在什么范围”，再谈结论"
+    },
+    {
+      "id": "g6",
+      "name": "⑥ 方法共通",
+      "description": "不同学科做实验、做测量的同一套手艺"
+    }
+  ],
+  "relations": [
+    {
+      "id": "K1",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1319-208744"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119800"
+      },
+      "type": "工具迁移",
+      "explanation": "电阻 R 固定且大于 0 时，I = (1/R) × U。把电压 U 当作 x、电流 I 当作 y，就是一次函数里 b = 0 的特殊情况。电压加倍，电流也加倍。",
+      "question": "固定电阻时，电流和电压的关系图线为什么经过原点？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K2",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7B-40595"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-graticule"
+      },
+      "type": "工具迁移",
+      "explanation": "在学校平面图上，用两个坐标找一个点。在地球仪上，按经度找经线、按纬度找纬线，再找交点。经纬度量的是角度，不能直接当成走了多少米。",
+      "question": "同在 20°S，110°E 和 110°W 是同一个地方吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K3",
+      "group": "g1",
+      "a": {
+        "subject": "chem",
+        "pointId": "chem-mass-fraction"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "C-math_api_v1539-216538"
+      },
+      "type": "工具迁移",
+      "explanation": "算盐水中盐的质量分数时，整杯盐水的质量是 100%。10 克盐完全溶在 90 克水里，盐占 10 ÷ 100 = 10%。",
+      "question": "为什么用 100 克作分母，不能只用水的 90 克？",
+      "evidence": "教学推断",
+      "toolFrom": "b"
+    },
+    {
+      "id": "K4",
+      "group": "g1",
+      "a": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1244-97569"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40246"
+      },
+      "type": "工具迁移",
+      "explanation": "在一定温度下，100 克水恰好溶解 36 克某种固体。水重 100 克，整份溶液却重 136 克。固体占的是 36 ÷ 136，约为 26.5%。",
+      "question": "如果换成另一种固体，100 克水恰好能溶解 20 克，分母要改成多少？",
+      "evidence": "教学推断",
+      "toolFrom": "b",
+      "transferSteps": [
+        {
+          "title": "先认清 100 克指什么",
+          "text": "溶解度说的是每 100 克溶剂中，达到饱和时所溶解的固体质量。这里用水作溶剂。"
+        },
+        {
+          "title": "用 S 表示溶解的克数",
+          "text": "整份溶液的质量就是 (100 + S) 克。溶质质量分数是 S ÷ (100 + S) × 100%。"
+        },
+        {
+          "title": "换一个数检验",
+          "text": "S 为 20 时，算 20 ÷ 120 × 100%，约为 16.7%。若仍用 100 作分母，算到的是固体质量与水的质量之比。"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "group": "g1",
+      "a": {
+        "subject": "phy",
+        "pointId": "phy-density"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "C-math_api_v1370-116266"
+      },
+      "type": "工具迁移",
+      "explanation": "密度的单位里同时有质量和体积。2.7 克/立方厘米，表示每 1 立方厘米有 2.7 克。换成千克/立方米，要把上下两个单位都换掉。",
+      "question": "同一种材料从 2.7 变成 2700，变的是材料本身，还是计量单位？",
+      "evidence": "教学推断",
+      "toolFrom": "b",
+      "transferSteps": [
+        {
+          "title": "换分子",
+          "text": "2.7 克等于 0.0027 千克。"
+        },
+        {
+          "title": "换分母",
+          "text": "1 米等于 100 厘米。1 立方米里有 100³ 个立方厘米，所以 1 立方厘米等于 0.000001 立方米。"
+        },
+        {
+          "title": "再相除",
+          "text": "0.0027 ÷ 0.000001 = 2700。用新单位写，密度是 2700 千克/立方米。"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "group": "g1",
+      "a": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97354"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "C-math_api_v35-42362"
+      },
+      "type": "工具迁移",
+      "explanation": "化学方程式给出相应粒子个数的比。例如某个反应里两种反应物的分子数比为 2∶1，两边同时乘 3，得到 6∶3，比例不变。",
+      "question": "若两种分子的质量不同，个数比为 2∶1 时，质量比也一定是 2∶1 吗？",
+      "evidence": "教学推断",
+      "toolFrom": "b"
+    },
+    {
+      "id": "K7",
+      "group": "g2",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7A-011"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1475-134296"
+      },
+      "type": "共同概念",
+      "explanation": "叶绿体接收光能。植物进行光合作用时，一部分光能转化成化学能，储存在合成的有机物里。物理帮我们追踪能量的去向，生物告诉我们转化发生在哪里。",
+      "question": "叶片合成有机物需要光。组成有机物的碳也来自阳光吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K8",
+      "group": "g2",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7A-013"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97470"
+      },
+      "type": "共同概念",
+      "explanation": "空气中常见的燃烧需要可燃物、氧气和达到着火点的温度。线粒体参与的有氧呼吸也会消耗氧气、释放能量，却能在细胞里分步进行，无需点火。",
+      "question": "两种过程都用到氧气，能把燃烧的三个条件照搬给细胞吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K9",
+      "group": "g2",
+      "a": {
+        "subject": "chem",
+        "pointId": "chem-mass-conservation"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-025"
+      },
+      "type": "内容支撑",
+      "explanation": "消化淀粉时，大分子会分解，水也参与了反应。要核对质量是否守恒，得把参加反应的水和淀粉都算上，再和生成物比较。",
+      "question": "只称原来的淀粉和最后得到的葡萄糖，漏算了哪种反应物？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K10",
+      "group": "g2",
+      "a": {
+        "subject": "chem",
+        "pointId": "chem-mass-conservation"
+      },
+      "b": {
+        "subject": "phy",
+        "point": "能量与能源",
+        "source": "教科版高中必修三",
+        "nodeId": "phy-energy-resources"
+      },
+      "type": "共同概念",
+      "explanation": "“守恒”是同一观念的两个载体：质量守恒看原子，能量守恒看转化与转移；成立条件不同，不能互相证明。",
+      "question": "两个“不变”能互相证明吗？为什么不能？",
+      "evidence": "推断"
+    },
+    {
+      "id": "K11",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "point": "能量与能源",
+        "source": "教科版高中必修三：能源开发伴随能量转化，电能是二次能源",
+        "nodeId": "phy-energy-resources"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "C-mor_api_v1818-204078"
+      },
+      "type": "应用情境",
+      "explanation": "少用一度电，可以节约电能。要估计因此减少的碳排放，还需要了解这部分电来自什么能源、发电时产生多少排放。",
+      "question": "两个地方都节约了一度电，减少的碳排放一定一样多吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K12",
+      "group": "g3",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7A-007"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97348"
+      },
+      "type": "内容支撑",
+      "explanation": "动物细胞里有细胞膜、细胞质等结构。研究细胞内的一次化学反应时，化学追踪的是原子怎样重新组合。原子数不变，不能推出细胞结构也不变。",
+      "question": "如果同学说“原子没少，所以细胞的形状一定不变”，他把哪两件事混在了一起？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K13",
+      "group": "g3",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-026"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "chn-exposition"
+      },
+      "type": "工具迁移",
+      "explanation": "用语文的说明顺序介绍消化系统。先分清消化道和消化腺，再沿着食物经过的路线说。这样就不会把分泌消化液的肝脏写成食物要经过的地方。",
+      "question": "介绍消化系统的组成，和介绍一口米饭经过哪里，适合用同一种顺序吗？",
+      "evidence": "教学推断",
+      "toolFrom": "b"
+    },
+    {
+      "id": "K14",
+      "group": "g3",
+      "a": {
+        "subject": "geo",
+        "pointId": "geo-mountain-climate"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "type": "共同概念",
+      "explanation": "物理用温度表示冷热。地理把测得的气温和海拔放在一起比较。一次观测能告诉你此刻哪里更冷，要解释山地气候，还得比较多年气温、降水和观测条件。",
+      "question": "山脚 28 ℃，山顶 16 ℃。这能证明山顶每天都冷 12 ℃ 吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K15",
+      "group": "g3",
+      "a": {
+        "subject": "chn",
+        "pointId": "chn-exposition"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-monsoon"
+      },
+      "type": "工具迁移",
+      "explanation": "介绍我国东部季风气候时，可以从北往南，依次说明温带、亚热带和热带季风气候。顺着地图写，读者更容易找到各自的位置。",
+      "question": "如果改成从南向北介绍，三种气候的顺序怎么变？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K16",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "chn-narrative"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-qin"
+      },
+      "type": "工具迁移",
+      "explanation": "用时间、人物、地点和经过把秦统一的事讲清楚。讲到“结束长期分裂”时，还要比较统一前后的局面，才能说明这件事的意义。",
+      "question": "“定都咸阳”和“结束长期分裂”，哪一句在交代地点，哪一句在解释影响？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K17",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "chn-narrative"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-opium-background"
+      },
+      "type": "工具迁移",
+      "explanation": "把鸦片走私、禁烟和战争按顺序讲清楚，再回到材料里找英国发动战争的目的。时间上先发生的事，不一定就是后面事件的根本原因。",
+      "question": "只知道虎门销烟发生在战争之前，能推断战争是禁烟造成的吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K18",
+      "group": "g4",
+      "a": {
+        "subject": "hist",
+        "pointId": "hist-standards"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "math-length"
+      },
+      "type": "应用情境",
+      "explanation": "买布时说好要三尺，如果两家店的一尺长短不同，拿到的布就可能不一样。换算要先知道两把尺的关系。统一尺度后，大家可以直接按同一把尺比较。",
+      "question": "两家都说布长三尺，要知道哪块更长，你还得问什么？",
+      "evidence": "教学推断",
+      "transferSteps": [
+        {
+          "title": "用今天的单位试一试",
+          "text": "假设两把尺每格分别长 2 分米、3 分米。量出三格，各是 60 厘米、90 厘米。这里是模拟数据。"
+        },
+        {
+          "title": "回到历史材料",
+          "text": "这个例子说明标准不同会给交易带来什么麻烦。要知道秦朝实际推行了哪些措施，还要查历史材料。"
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1623-169236"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-humen"
+      },
+      "type": "工具迁移",
+      "explanation": "史料记载了当众销毁鸦片的行动。要说明它体现了禁烟的决心，还要解释公开销毁收缴物怎样表明了态度。",
+      "question": "“1839 年”交代了时间。材料里还有哪个具体行动，能支持“禁烟决心坚定”这个判断？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K20",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1623-169236"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "mor-ecology"
+      },
+      "type": "工具迁移",
+      "explanation": "如果想用一个村庄的变化说明保护生态有助于发展，既要找环境改善的证据，也要说明这种改善怎样为村民带来收入。",
+      "question": "只看到一张河水变清的照片，能证明村民收入增加了吗？还缺什么材料？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K21",
+      "group": "g4",
+      "a": {
+        "subject": "sci",
+        "pointId": "sci-seasons"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-monsoon"
+      },
+      "type": "内容支撑",
+      "explanation": "观察四季，是在同一个地方比较不同时间。研究季风气候的南北差异，是把不同地方同一时期的多年资料放在一起比较。两种比较都需要知道时间和地点。",
+      "question": "比较北京一月和七月的气温，能直接说明北京和广州的气候差异吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K22",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119801"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "C-math_api_v1319-227456"
+      },
+      "type": "方法共通",
+      "explanation": "数学先检查自变量可以取什么值，物理还要看公式适用于谁。用 I = U/R 时，R 不能是 0，电压和电阻也必须来自同一个研究对象。",
+      "question": "两组数据都能代进公式，能把甲导体的电压和乙导体的电阻拼在一起算甲的电流吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K28",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "point": "温度",
+        "source": "人教八上",
+        "pointId": "phy-temperature"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-monsoon"
+      },
+      "type": "共同概念",
+      "explanation": "地理用气温记录比较不同地区的冷热。讨论季风气候的南北差异，需要看多年各月的气温与降水，不能只凭今天的一次读数或纬度下结论。",
+      "question": "同一天两地都是 20 ℃，就能说它们属于同一种气候吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K23",
+      "group": "g6",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-013"
+      },
+      "b": {
+        "subject": "sci",
+        "pointId": "sci-pendulum"
+      },
+      "type": "方法共通",
+      "explanation": "控制变量：只改一个条件、看结果怎么变。响度要分别控制振幅与距离，摆的实验要控制摆长与摆幅。",
+      "question": "研究“响度与距离”，哪些条件必须保持不变？说漏一个会怎样？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K24",
+      "group": "g6",
+      "a": {
+        "subject": "phy",
+        "pointId": "phy-density"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "chem-mass-fraction"
+      },
+      "type": "方法共通",
+      "explanation": "两科都要先测量再求比值。密度用质量除以体积，结果有单位。溶质质量分数用溶质质量除以溶液质量，通常写成百分数。",
+      "question": "两个实验的误差分别从哪来？哪个更容易做不准？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K25",
+      "group": "g6",
+      "a": {
+        "subject": "it",
+        "point": "编码",
+        "source": "教科版高中必修一：用二进制表示样本值"
+      },
+      "b": {
+        "subject": "math",
+        "pointId": "math-powers"
+      },
+      "type": "工具迁移",
+      "explanation": "二进制每一位对应 2 的幂，位权就是乘方；看懂这一点，编码才不是死记。",
+      "question": "1011 为什么等于 11？把每一位的位权写出来。",
+      "evidence": "推断",
+      "toolFrom": "b"
+    },
+    {
+      "id": "K26",
+      "group": "g6",
+      "a": {
+        "subject": "math",
+        "pointId": "math-powers"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7A-015"
+      },
+      "type": "工具迁移",
+      "explanation": "假设从一个细胞开始，每一轮所有细胞都各分成两个，且没有细胞死亡。三轮后是 2 × 2 × 2，也就是 2³ 个。真实细胞不一定同步分裂。",
+      "question": "从一个细胞开始，第一轮得到两个，第二轮只有其中一个分裂。还能用 2² 表示最后的数量吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K27",
+      "group": "g6",
+      "a": {
+        "subject": "math",
+        "pointId": "math-zero"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "type": "工具迁移",
+      "explanation": "0 ℃ 是摄氏温标的零刻度。比它低 3 ℃ 记作 −3 ℃，比它高 3 ℃ 记作 +3 ℃。读到零，也有温度。",
+      "transferSteps": [
+        {
+          "title": "在数轴上找基准",
+          "text": "标出 −3、0、+3。两个数离 0 都有 3 格，一个在左，一个在右。"
+        },
+        {
+          "title": "把数轴对到温度计上",
+          "text": "让数轴的 0 对准 0 ℃。在刻度向上增大的温度计上，零刻度往上 3 ℃ 读作 +3 ℃，往下 3 ℃ 读作 −3 ℃。"
+        },
+        {
+          "title": "用位置判断冷热",
+          "text": "把 −5 ℃ 和 −10 ℃ 标上去。−10 ℃ 的位置更低，所以零下十摄氏度更冷。"
+        }
+      ],
+      "question": "温度计读数是 0 ℃，能说这里没有温度吗？",
+      "evidence": "教材情境",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K29",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40139"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "把温度计上的一个读数标到横向数轴上。让 0 对应 0 ℃，向右为正，每格代表 1 ℃；这样 −5 ℃ 就落在原点左侧第 5 格。",
+      "question": "如果把每格改成 2 ℃，−5 ℃ 应标在哪里？",
+      "evidence": "教材情境"
+    },
+    {
+      "id": "K30",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40152"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "把两个摄氏温度标在同一条向右为正的数轴上，较靠左的数较小，对应的温度较低。−8 在 −5 左边，所以 −8 ℃ 更冷。",
+      "question": "山脚和山顶分别是 −5 ℃、−8 ℃。有人说“8 大，所以山顶更暖”，你能用两个点解释吗？",
+      "evidence": "教材情境"
+    },
+    {
+      "id": "K31",
+      "group": "g4",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40136"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-humen"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "制作历史时间轴时，要约定参考年份、时间前进的方向和每格代表几年。以 1835 年为参考点，向右每格一年，虎门销烟发生的 1839 年就在右侧第 4 格。",
+      "question": "如果把参考点换成 1840 年，虎门销烟落在哪一格？事件的年份变了吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K32",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "math-sign"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-graticule"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "地图用 N 和 S 区分北纬和南纬。做数学记录时，可以约定北纬记正、南纬记负。于是 20°N 和 20°S 写作 +20° 和 −20°。要找到具体地点，还要看经度。",
+      "question": "地图记录中只剩 −20° 的纬度了。你能找出一条纬线吗？还缺什么才能找到一个点？",
+      "evidence": "教学推断",
+      "transferSteps": [
+        {
+          "title": "选好基准和方向",
+          "text": "把赤道定为 0° 纬线，在记录表上约定北正南负。"
+        },
+        {
+          "title": "把符号换回地图标记",
+          "text": "沿同一条经线找 +20° 和 −20°，再把它们写成 20°N 和 20°S。"
+        },
+        {
+          "title": "试着定位",
+          "text": "沿 20°S 纬线移动，经度在变，纬度不变。想指明船的位置，还需要哪个数？"
+        }
+      ]
+    },
+    {
+      "id": "K33",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40126"
+      },
+      "b": {
+        "subject": "sci",
+        "pointId": "sci-seasons"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "把同一观测点先、后两个月的平均气温相减（后月减前月）。正号表示变暖，负号表示变冷；跟踪更多月份，就能描述一年里的气温怎样变化。",
+      "question": "两个月的平均气温依次是 12 ℃ 和 8 ℃。两个温度都大于 0，为什么变化量会是 −4 ℃？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K34",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40141"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "geo-graticule"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "用北正南负表示纬度，同一条经线上北纬 30° 和南纬 30° 的纬度数互为相反数。把一个点关于赤道对称过去，经度不变，纬度数变为相反数。",
+      "question": "一艘船在 25°N、110°E。它关于赤道的对称点在哪里？哪个数要变，哪个数要保留？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K35",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40146"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "把 0 ℃ 选作比较的基准。−6 ℃ 与 +4 ℃ 离这个基准分别有 6 ℃ 和 4 ℃。绝对值帮我们比较偏离基准的程度，比较冷热还得看原读数。",
+      "question": "−6 ℃ 和 +4 ℃，哪一个离 0 ℃ 更远？哪一个温度更高？两个答案为什么不同？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K36",
+      "group": "g6",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40157"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-density"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "同一种材料的密度参考值给定后，把每次测得的密度减去参考值，再比较偏差的绝对值。这样即使一组偏高、一组偏低，也能判断哪次结果更接近参考值。",
+      "question": "一种材料的参考密度是 2.70 g/cm³，两组测得 2.66 和 2.73 g/cm³。哪组更接近？请算出两个偏差。",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K37",
+      "group": "g4",
+      "a": {
+        "subject": "math",
+        "pointId": "math-sign"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-han-achievements"
+      },
+      "type": "应用情境",
+      "explanation": "《九章算术》里有一道家畜买卖题。卖出牲畜收到的钱记为正，买入牲畜付出的钱记为负。正负号区分的是钱流动的方向。",
+      "question": "卖出和买入各涉及 5 钱。如果账上只留下两个 5，会丢掉什么信息？",
+      "evidence": "教材情境"
+    },
+    {
+      "id": "K38",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "geo-graticule"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-qin"
+      },
+      "type": "工具迁移",
+      "explanation": "历史课告诉我们秦都在咸阳。在标出秦都且带经纬网的地图上，读出咸阳所在的经纬度范围，就能向同学描述它的位置。",
+      "question": "如果图上只有经纬网，没有古城标记，能从格子里推断哪里曾是秦都吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K39",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-016"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57896"
+      },
+      "type": "工具迁移",
+      "explanation": "先在校园图上找北，再看图书馆在餐厅的哪一边。如果在北面，就可以说 The library is north of the dining hall. 即使把图倒过来，方位也不会变。",
+      "question": "把纸转半圈，图书馆还在餐厅北面吗？它还在纸面的上方吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K40",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40128"
+      },
+      "b": {
+        "subject": "labor",
+        "pointId": "labor-size"
+      },
+      "type": "工具迁移",
+      "explanation": "把目标长度当作基准，用实测值减去目标值。目标是 200 毫米，量到 202 毫米记作 +2 毫米，量到 199 毫米记作 −1 毫米。",
+      "question": "同样与目标长度相差 2 毫米，记录 +2 和 −2 对制作有什么不同的提醒？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K41",
+      "group": "g3",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-014"
+      },
+      "b": {
+        "subject": "music",
+        "pointId": "music-timbre"
+      },
+      "type": "共同概念",
+      "explanation": "让长笛和小提琴轮流演奏同一段旋律，尽量保持音高、响度相近。物理课把听得出的声音特色叫音色，音乐课会用这种差别改变旋律的听感。",
+      "question": "如果只把同一段录音的音量调大，能说明演奏的乐器换了吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K42",
+      "group": "g6",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-012"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-013"
+      },
+      "type": "方法共通",
+      "explanation": "研究光照对光合作用的影响，可以只改变光照，尽量保持温度等条件相同。研究距离对响度的影响，可以只改变距离，保持声源不变。两科都要想办法排除其他因素。",
+      "question": "灯照得更亮，叶片也变热了。还能把观察到的变化只归给光照吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K43",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40130"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-019"
+      },
+      "type": "工具迁移",
+      "explanation": "数学用正负数区分基准的两侧。地理把平均海平面作为零点，海拔 −30 米表示低于这个基准 30 米。",
+      "question": "一处地面海拔 −30 米，它一定在水下吗？这里的零点指什么？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K44",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v35-42322"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-017"
+      },
+      "type": "工具迁移",
+      "explanation": "用数学里的比把地图上的距离换回实地距离。比例尺为 1∶10 000，沿校园小路在图上量出 3 厘米，就知道这段路约长 300 米。",
+      "question": "如果量的是两端的直线距离，能直接当成弯曲小路的长度吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a",
+      "transferSteps": [
+        {
+          "title": "顺着路线量",
+          "text": "沿路线分段量，图上两段各是 1 厘米和 2 厘米。"
+        },
+        {
+          "title": "按比例还原",
+          "text": "3 × 10 000 得到 30 000 厘米。"
+        },
+        {
+          "title": "换成走路时常用的单位",
+          "text": "每 100 厘米是 1 米，所以路长约 300 米。"
+        }
+      ]
+    },
+    {
+      "id": "K45",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-002"
+      },
+      "b": {
+        "subject": "labor",
+        "pointId": "labor-size"
+      },
+      "type": "工具迁移",
+      "explanation": "物理课学会看分度值和对齐刻度，做手工时就能把图纸上的长度准确标到材料上。尺的零刻度磨损时，可以从清楚的刻度开始量。",
+      "question": "从 2 厘米刻度开始量，要标出长 12 厘米的一段，末端应该对着几厘米？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K46",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-018"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57897"
+      },
+      "type": "工具迁移",
+      "explanation": "先看图例弄清校园图上的符号代表哪座建筑，再用英语带同学参观。图例里一本书代表图书馆，就可以指着这个符号说 This is our library.",
+      "question": "换了一张校园图，书本符号代表阅览室。原来的介绍还能直接用吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K47",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-017"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-006"
+      },
+      "type": "工具迁移",
+      "explanation": "在平坦的校园里，沿实际路线量出图上长度，用比例尺估出路程，再除以用时。走完约 300 米用了 250 秒，平均速度约为 1.2 米每秒。",
+      "question": "如果只量起点到终点的直线距离，算出的平均速度可能偏小吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K48",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7B-40596"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-016"
+      },
+      "type": "工具迁移",
+      "explanation": "先在图上找到出发点和北方，再从北向东转 30°，沿这个方向按比例尺量出 200 米。方向和距离一起给出，才能从指定起点找到目标。",
+      "question": "两个人的起点不同，都向北偏东 30° 走 200 米，会到同一个地方吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K49",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40152"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-019"
+      },
+      "type": "工具迁移",
+      "explanation": "把各地海拔标在同一条向右为正的数轴上。−20 在 −80 的右边，海拔 −20 米的地方更高，虽然两地都低于平均海平面。",
+      "question": "哪个地点离海平面更远？这和哪个地点更高是同一个问题吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K50",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-043"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "chem-mass-conservation"
+      },
+      "type": "共同概念",
+      "explanation": "物理解释质量表示什么，化学追问反应前后怎样把质量算全。气体也有质量，气体从容器里跑掉时，天平上留着的东西会变轻。",
+      "question": "敞口容器里反应后读数变小，能直接说质量守恒定律不成立吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K51",
+      "group": "g2",
+      "a": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97348"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-015"
+      },
+      "type": "内容支撑",
+      "explanation": "细胞有氧呼吸产生二氧化碳。化学告诉我们碳原子不会凭空出现。氧气中没有碳，追踪碳原子就能找回它的来源。",
+      "question": "只看葡萄糖与氧气参与的有氧呼吸，二氧化碳里的碳来自哪一种物质？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K52",
+      "group": "g2",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-014"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97348"
+      },
+      "type": "共同概念",
+      "explanation": "光合作用产生有机物。追踪其中的碳原子，可以看出植物利用二氧化碳提供碳，阳光提供能量。",
+      "question": "如果只把阳光写在原料一栏，能解释有机物里的碳从哪里来吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K53",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40176"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-020"
+      },
+      "type": "工具迁移",
+      "explanation": "算相对高度，用较高处的海拔减去较低处的海拔。平台海拔 20 米，谷底海拔 −30 米，两地相差 20 − (−30) = 50 米。",
+      "question": "从谷底到平台，高度增加了多少？从平台往下走，两地的相对高度会变吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K54",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40176"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-035"
+      },
+      "type": "工具迁移",
+      "explanation": "用后一个时刻的气温减去前一个时刻的气温，就能表示这段时间的变化。清晨 −3 ℃，中午 2 ℃，升温 5 ℃。",
+      "question": "傍晚从 2 ℃ 回到 −3 ℃，变化量是几摄氏度？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K55",
+      "group": "g3",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1621-177469"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7a-128128"
+      },
+      "type": "工具迁移",
+      "explanation": "介绍四羊方尊时，“青铜制成”适用于很多青铜器。写清四角的羊首，读者就更容易在一排器物中认出它。",
+      "question": "只写“历史悠久、做工精美”，同学能认出你在讲哪件器物吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K56",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1623-169236"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7a-128127"
+      },
+      "type": "工具迁移",
+      "explanation": "说明商代已有文字，可以举出商代甲骨上刻写的文字。材料能证明当时有人使用文字，不能直接证明人人都会写字。",
+      "question": "要判断当时哪些人会写字，还需要找什么材料？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K57",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "pointId": "phy-temperature"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-035"
+      },
+      "type": "共同概念",
+      "explanation": "一次温度读数只描述当时的冷热。把同一地点、同样条件下不同时间的气温按顺序排起来，就能观察一天的气温变化。",
+      "question": "如果上午在阴凉处测，下午把温度计直接晒在太阳下，这两次读数能公平比较吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K58",
+      "group": "g3",
+      "a": {
+        "subject": "art",
+        "pointId": "C-art_api_v1500-139728"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128223"
+      },
+      "type": "内容支撑",
+      "explanation": "画家移动视点，把河道、桥梁和街市画进同一卷。沿画面找货船、搬运者和店铺，就能看到运输和买卖怎样联系起来。一幅画不能代表所有宋代城市。",
+      "question": "画里有哪些细节能说明这里有交易？只看画面能知道一年卖出了多少货吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K59",
+      "group": "g3",
+      "a": {
+        "subject": "art",
+        "pointId": "C-art_api_v1500-139728"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1621-177468"
+      },
+      "type": "内容支撑",
+      "explanation": "读《梦回繁华》时，顺着文字在长卷上找到城郊、桥上和街市。画面中视点的移动，能帮助我们理解文章为什么这样安排场景。",
+      "question": "读到桥头一段时，你能指给同学看作者把目光从哪里移到了哪里吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K60",
+      "group": "g4",
+      "a": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128223"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1621-177468"
+      },
+      "type": "内容支撑",
+      "explanation": "了解宋代商业活动，再读《梦回繁华》中的街市描写，就能解释“繁华”除了人多，还体现在哪些行业和交易活动中。",
+      "question": "找一个写店铺或运输的细节。它怎样帮助你理解标题里的“繁华”？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K61",
+      "group": "g3",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-040"
+      },
+      "b": {
+        "subject": "pe",
+        "pointId": "C-pe_api_v1552-168081"
+      },
+      "type": "内容支撑",
+      "explanation": "心脏收缩时把血液送入动脉，动脉随之产生搏动。体育课记录脉搏次数，正是借这种搏动观察运动前后的变化。",
+      "question": "同样记录一分钟，脉搏次数和呼吸次数是在数同一种活动吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K62",
+      "group": "g6",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-003"
+      },
+      "b": {
+        "subject": "pe",
+        "pointId": "C-pe_api_v1552-168081"
+      },
+      "type": "工具迁移",
+      "explanation": "比较两次脉搏记录，先确认计时长度相同。例如 30 秒内有 40 次，平均每秒的次数与 15 秒内 20 次相同。",
+      "question": "只看 40 次和 20 次两个数，能说哪次脉搏更快吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K63",
+      "group": "g6",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-003"
+      },
+      "b": {
+        "subject": "music",
+        "pointId": "C-music_api_v1157-86266"
+      },
+      "type": "工具迁移",
+      "explanation": "用相同的时间听两段进行曲，数一数各有多少个稳定拍点。15 秒内分别有 24 拍和 30 拍，后一段的拍子更快。",
+      "question": "如果只听到重音变响，能判断节拍变快了吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K64",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7B-40590"
+      },
+      "b": {
+        "subject": "labor",
+        "pointId": "C-labor_api_v1784-193046"
+      },
+      "type": "工具迁移",
+      "explanation": "在长方形纸板上选一个角作原点，两条邻边作坐标轴。图纸上标着 (4, 3)，每格 1 厘米，就从两条基准边分别量出对应的距离再划线找交点。",
+      "question": "同一张图纸，换一个角作原点，照抄 (4, 3) 还会找到原来的位置吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K65",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-025"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57897"
+      },
+      "type": "工具迁移",
+      "explanation": "带新同学从校门去图书馆，先选能看清小路和教学楼的校园图，再用英语介绍沿途地点。城市地图只画出学校的位置，通常不够用。",
+      "question": "如果要介绍学校在全市的位置，还应该选同一张图吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K66",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1320-108844"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119800"
+      },
+      "type": "工具迁移",
+      "explanation": "改为保持同一个非零电压，比较不同的正电阻。满足欧姆定律时，电流和电阻的乘积等于这个电压，所以电阻加倍，电流减半。",
+      "question": "同一个公式，为什么固定电阻时得到直线，固定电压时得到曲线？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K67",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1319-227462"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-044"
+      },
+      "type": "工具迁移",
+      "explanation": "同种均匀材料在密度不变时，质量等于密度乘体积。以体积为横坐标、质量为纵坐标，得到正比例关系，比例系数就是密度。",
+      "question": "如果两块材料不同，只知道一块体积是另一块的两倍，能说质量也是两倍吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K68",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1319-227456"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-006"
+      },
+      "type": "工具迁移",
+      "explanation": "用路程除以用时计算平均速度，数学要求分母不能是 0，物理还要求这段用时大于 0。",
+      "question": "一段路程的用时写成了 −5 秒。算式算得出结果，这条记录就合理吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K69",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40170"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-035"
+      },
+      "type": "工具迁移",
+      "explanation": "气温记录上漏了一格。清晨是 −3 ℃，到中午升了 5 ℃。把变化量加到起点上，−3 + 5 = 2，中午应填 2 ℃。",
+      "question": "如果下午又下降了 4 ℃，曲线上的下一个点该画在哪里？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K70",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1539-216538"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-026"
+      },
+      "type": "工具迁移",
+      "explanation": "算海洋面积占地球表面的百分之几，先把整个地球表面积看作 100%，再用海洋面积除以地球表面积。",
+      "question": "如果只研究北半球的海陆比例，分子和分母要分别换成哪两块面积？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K71",
+      "group": "g2",
+      "a": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97211"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-015"
+      },
+      "type": "共同概念",
+      "explanation": "种子萌发时，细胞通过有氧呼吸分解有机物、释放能量。化学课把这样的过程归入缓慢氧化。即使看不到火光，氧气也在被消耗。",
+      "question": "有人说“没有火光就没有氧化”，萌发的种子能怎样帮你解释？",
+      "evidence": "智启举例"
+    },
+    {
+      "id": "K72",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40218"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128253"
+      },
+      "type": "工具迁移",
+      "explanation": "同一段清代人口材料，一处写约 1.5 亿人，另一处写约 3 亿人。写成 1.5 × 10⁸ 和 3 × 10⁸，两边都是以亿为单位，后一数约是前一数的 2 倍。",
+      "question": "有人说“增加了两倍”。从 1.5 亿到 3 亿，增加的那一部分相当于原来的几倍？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K73",
+      "group": "g5",
+      "a": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128253"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-043"
+      },
+      "type": "工具迁移",
+      "explanation": "历史材料说人口增长，人地关系变得紧张。地理课教我们再看面积。假如统计范围和面积都相同，人数变为原来的两倍，平均每平方千米的人数也会翻倍。",
+      "question": "只知道全国的平均密度增加了，能断定每个村子的人口都增加了吗？",
+      "evidence": "教学推断",
+      "toolFrom": "b"
+    },
+    {
+      "id": "K74",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40195"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-043"
+      },
+      "type": "工具迁移",
+      "explanation": "在面积为 20 平方千米的区域里住着 6,000 人。把总人数除以面积，6,000 ÷ 20 = 300，平均每平方千米有 300 人。",
+      "question": "另一片区域有 9,000 人，面积是 60 平方千米。人数更多的地方，人口密度也更大吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K75",
+      "group": "g4",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40219"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "hist-humen"
+      },
+      "type": "工具迁移",
+      "explanation": "虎门销烟的材料里，“1839 年”标明了年份，“110 多万千克”说的是收缴数量的大致范围。抄录时去掉一个“多”字，数字就显得比材料给出的更精确了。",
+      "question": "把“110 多万千克”写成“恰好 1,100,000 千克”，丢掉了什么信息？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K76",
+      "group": "g6",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40223"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-002"
+      },
+      "type": "工具迁移",
+      "explanation": "清点出 3 把尺子，可以得到确切的把数。用尺测出纸条长 12.3 厘米，即使按要求读数，也受刻度和估读限制。近似读数并不说明量错了。",
+      "question": "把 12.3 厘米抄成 12.300 厘米，尺子就能分辨更细的长度了吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K77",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40201"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "phy-density"
+      },
+      "type": "工具迁移",
+      "explanation": "空杯重 20 克，杯和液体合起来重 60 克，液体体积是 50 立方厘米。先减去杯的质量，再除以体积，密度是 (60 − 20) ÷ 50 = 0.8 克/立方厘米。",
+      "question": "忘掉括号写成 60 − 20 ÷ 50，算式里哪一步已不再表示液体的质量？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K78",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1370-116266"
+      },
+      "b": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-006"
+      },
+      "type": "工具迁移",
+      "explanation": "每小时 36 千米，换成每秒多少米？把 36 千米换成 36,000 米，再把 1 小时换成 3,600 秒。36,000 ÷ 3,600 = 10，速度是 10 米/秒。",
+      "question": "如果只把千米换成米，得到的 36,000 后面应该跟什么单位？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K79",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-027"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128223"
+      },
+      "type": "应用情境",
+      "explanation": "在地图上找到中国的泉州和非洲东海岸，两个地点分属亚洲和非洲。再读宋代海外贸易资料，就能看出商船的活动范围有多广。",
+      "question": "《清明上河图》里有商船和店铺。只凭这幅城市画卷，能证明当时的商船到过非洲吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K80",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-029"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7a-128122"
+      },
+      "type": "应用情境",
+      "explanation": "都江堰帮助成都平原防洪、灌溉。读到“平原”，可以在地形图上找出较平坦的耕地和流入这片区域的河流，再想一想，哪里需要分水，哪里需要引水。",
+      "question": "只看地形图能知道哪里地势较平。要说明古人怎样利用河水，还要找什么资料？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K81",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-005"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-030"
+      },
+      "type": "工具迁移",
+      "explanation": "一块岩石上的测量标志，跟岩石上的刻线始终挨在一起。若多年后它相对另一处稳定基准升高了，两个观察结果也能同时成立。判断地面是否抬升，先说清跟谁比。",
+      "question": "只发现两个标志的高度差变了，能立刻判断是哪一侧升高了吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K82",
+      "group": "g5",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-006"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-031"
+      },
+      "type": "工具迁移",
+      "explanation": "假设两个板块上的标志沿同一直线彼此远离，5 年间距离增加了 10 厘米。用增加的距离除以时间，两点之间的距离平均每年增加 2 厘米。",
+      "question": "这个数描述两个标志分开的快慢。能凭它断定每个板块各自每年都移动了 2 厘米吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K83",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-028"
+      },
+      "b": {
+        "subject": "sci",
+        "pointId": "C-sci_api_v1676-186057"
+      },
+      "type": "应用情境",
+      "explanation": "“环太平洋”里的“环”从哪儿看出来？先在世界地图上找到太平洋，再对照火山分布图，看看大洋周围哪些地方有成串的火山。",
+      "question": "一张地图把太平洋分在左右两端，怎样才能看清两边火山的位置关系？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K84",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-031"
+      },
+      "b": {
+        "subject": "sci",
+        "pointId": "C-sci_api_v1676-186057"
+      },
+      "type": "内容支撑",
+      "explanation": "把板块边界图和火山分布图对齐，会发现许多火山接近板块边界。两张图能帮助我们解释火山为什么常成带分布，沿海的地方却未必都有火山。",
+      "question": "如果一段海岸线离板块边界很远，你还会只根据它靠海就预测那里火山密集吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K85",
+      "group": "g4",
+      "a": {
+        "subject": "bio",
+        "pointId": "C-bio_api_v1202-93341"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-032"
+      },
+      "type": "内容支撑",
+      "explanation": "假设在山上的连续岩层里发现一群原地保存的海洋生物化石。知道这些生物生活在哪里，就有了判断这层岩石曾在海洋环境中形成的证据。",
+      "question": "山路上捡到一枚散落的贝壳，和在岩层里发现一群化石，哪一种更能说明这里过去的环境？为什么？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K86",
+      "group": "g5",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40181"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-019"
+      },
+      "type": "工具迁移",
+      "explanation": "从海拔 80 米的营地出发，先爬高 30 米，再下降 45 米。把每段升降记成带符号的数，80 + 30 + (−45) = 65，终点海拔是 65 米。",
+      "question": "全程升降的数值相加得到 −15 米。它表示终点的海拔，还是相对营地的变化？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K87",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40186"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-042"
+      },
+      "type": "工具迁移",
+      "explanation": "假设某地年平均人口为 10 万，出生率为 8‰，死亡率为 10‰。自然增长率为 −2‰，乘上平均人口，得到 100,000 × (−0.002) = −200 人。",
+      "question": "如果这一年迁入的人比迁出的人多 300 人，年末总人数还一定会下降吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K88",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-044"
+      },
+      "b": {
+        "subject": "hist",
+        "pointId": "C-hist_tb_63_7b-128253"
+      },
+      "type": "应用情境",
+      "explanation": "清朝前期的人口材料还提到有人迁往边疆。一个家庭搬迁，会改变两地的人口分布。若只看全国人口总数，这次搬迁就看不出来。",
+      "question": "要知道人口增长主要发生在哪里，除了两个全国总数，还想找哪一组数据？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K89",
+      "group": "g1",
+      "a": {
+        "subject": "math",
+        "pointId": "C-MATH7A-40222"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1244-97569"
+      },
+      "type": "工具迁移",
+      "explanation": "某温度下，100 克水恰好溶解 36 克这种固体，质量分数是 36 ÷ 136 × 100%，约为 26.4706%。保留一位小数看百分位上的 7，结果约为 26.5%。",
+      "question": "同一份溶液，有人写约 26.47%，有人写约 26.5%。这两个记录矛盾吗？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K90",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119406"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-014"
+      },
+      "type": "内容支撑",
+      "explanation": "苹果里的糖含有化学能。果树的绿叶进行光合作用时，把一部分光能转化成化学能，储存在制造的有机物中。",
+      "question": "一棵树结出的苹果里有糖。阳光提供了能量，糖里的碳又是从哪儿来的？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K91",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119412"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97472"
+      },
+      "type": "共同概念",
+      "explanation": "想象一只密封袋，袋内的物质发生放热反应，没有物质进出。袋子连同里面的物质总质量不变，手却感到暖了。要追踪能量的去向，手和周围空气也要算进去。",
+      "question": "只称袋子的质量，能知道有多少能量传给了手吗？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K92",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119412"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97476"
+      },
+      "type": "内容支撑",
+      "explanation": "教室里没人，灯却一直亮着。电能转化成光和热，散到周围的能量很难全部收回来再点灯。能量总量守恒，想再把灯点亮却还得供电。",
+      "question": "既然能量没有消失，离开空教室时关灯，省下的是什么？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K93",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-120189"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97475"
+      },
+      "type": "内容支撑",
+      "explanation": "比较两种取暖方案，有人说用电的那种在屋里不烧煤，排放一定更少。电也要生产。比较相同供暖效果下的排放，需要把发电环节算进去。",
+      "question": "两间屋子用电量相同，发电方式不同。还要查什么数据，才能比较发电时的碳排放？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "K94",
+      "group": "g2",
+      "a": {
+        "subject": "math",
+        "pointId": "C-math_api_v1539-216538"
+      },
+      "b": {
+        "subject": "chem",
+        "pointId": "C-chem_api_v1243-97475"
+      },
+      "type": "工具迁移",
+      "explanation": "假设两套照明方案的亮度和使用时间相同。原方案每天用 10 度电，新方案用 8 度。节电率用原来的 10 度作分母，(10 − 8) ÷ 10 = 20%。",
+      "question": "如果换个问法，原方案比新方案多用百分之几的电，这次要除以几？",
+      "evidence": "教学推断",
+      "toolFrom": "a"
+    },
+    {
+      "id": "K95",
+      "group": "g2",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-phy_api_v1389-119412"
+      },
+      "b": {
+        "subject": "bio",
+        "pointId": "C-BIO7B-015"
+      },
+      "type": "内容支撑",
+      "explanation": "吃下苹果后，细胞可以通过有氧呼吸释放糖中的化学能。一部分能量用于维持生命活动，比如让肌肉收缩，还有一部分以热的形式散到周围。",
+      "question": "跑完步停下来，身体还在发热。只看你跑了多远，能把消耗的能量都算清吗？",
+      "evidence": "教学推断"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>初中知识底库 · 跨学科知识图谱</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="search.js"></script>
+</head>
+<body>
+  <header>
+    <h1><svg viewBox="0 0 40 36" width="38" height="36" fill="none" aria-hidden="true">
+      <path d="M19 32C13 27 7 27 2 27V5c5 0 10 1 17 5v22Z" fill="#91e3cc"/>
+      <path d="M22 32V10c7-4 12-5 16-5v22c-5 0-11 1-16 5Z" fill="white"/>
+      <path d="m8 17 5-3 14 6 6-7" stroke="#095150" stroke-width="1.6"/>
+      <g fill="#095150"><circle cx="8" cy="17" r="2"/><circle cx="13" cy="14" r="2"/>
+      <circle cx="27" cy="20" r="2"/><circle cx="33" cy="13" r="2"/></g>
+    </svg>初中知识底库</h1>
+    <label class="search">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/>
+      </svg>
+      <input type="search" id="query" aria-label="查找知识点" placeholder="搜知识点、课名、说明或编号" disabled>
+      <kbd>/</kbd>
+    </label>
+    <div id="scope">正在读取本地资料…</div>
+  </header>
+  <main>
+    <aside id="filters" aria-label="检索条件">
+      <div class="line"><h2>筛选教材</h2><button id="reset">重置全部</button></div>
+      <div class="fields">
+        <label>学科<select id="subject_name"></select></label>
+        <label>学制<select id="school_system"></select></label>
+        <label>教材版本<select id="edition"></select></label>
+        <label>课标年份<select id="curriculum_standard"></select></label>
+        <label>年级<select id="grade"></select></label>
+        <label>册别<select id="volume"></select></label>
+        <label class="wide">章 / 单元<select id="chapter"></select></label>
+        <label class="wide">课时 / 活动<select id="lesson"></select></label>
+      </div>
+      <p id="hint"></p>
+      <h2>核对资料</h2>
+      <div class="fields">
+        <label class="wide">正式图谱<select id="state"></select></label>
+        <label class="wide">出处类型<select id="mode"></select></label>
+        <label class="wide">核对标记<select id="flag"></select></label>
+      </div>
+      <p>来源为智启 1214 导出包。活动位置仅供回查，教材归属以同版课本为准。</p>
+      <button id="apply">查看结果</button>
+    </aside>
+    <section id="matches">
+      <div class="line results-title">
+        <h2 id="count" aria-live="polite">检索中…</h2>
+        <button id="toggle" aria-expanded="false" aria-controls="filters">筛选</button>
+      </div>
+      <div id="list"></div>
+    </section>
+    <article id="detail" aria-label="知识点详情" tabindex="-1"></article>
+  </main>
+</body>
+</html>

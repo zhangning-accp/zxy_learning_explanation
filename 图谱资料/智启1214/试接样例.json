@@ -1,0 +1,212 @@
+{
+  "books": [
+    {
+      "id": "math7a",
+      "chapters": [
+        {
+          "number": "02",
+          "lessons": [
+            {
+              "id": "math7a-add",
+              "name": "有理数的加法法则",
+              "points": [
+                {
+                  "id": "C-MATH7A-40170",
+                  "platformCode": "C-MATH7A-40170",
+                  "name": "学生能在温度变化、收支等实际情境中列出加法算式并计算",
+                  "source": "智启 math7a · 有理数的加法法则 · 第 00005 段",
+                  "content": "从原来的数出发，加上带符号的变化量，就能求出变化后的数。",
+                  "prerequisite": "C-MATH7A-40146"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "name": null,
+          "coverage": "按智启章码试接列代数式所需的两个点，未核全章。",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-01-01-01",
+              "name": "代数式的概念与书写规范",
+              "points": [
+                {
+                  "id": "C-MATH7A-40241",
+                  "platformCode": "C-MATH7A-40241",
+                  "name": "代数式的定义",
+                  "source": "智启 math7a · 代数式的概念与书写规范 · 第 00001 段",
+                  "content": "用字母表示一个数，就能把很多次相同的计算写在一个式子里。例如，每本书 x 元，买 3 本要 3x 元。"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-01-01-02",
+              "name": "列代数式表示数量关系",
+              "points": [
+                {
+                  "id": "C-MATH7A-40246",
+                  "platformCode": "C-MATH7A-40246",
+                  "name": "根据实际问题中的数量关系列代数式的方法",
+                  "source": "智启 math7a · 列代数式表示数量关系 · 第 00001 段",
+                  "content": "先说清字母代表什么。两部分分别重 100 克和 S 克，合起来就重 (100 + S) 克。",
+                  "prerequisite": "C-MATH7A-40241"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem9b",
+      "chapters": [
+        {
+          "number": "09",
+          "lessons": [
+            {
+              "id": "chem9b-solubility",
+              "name": "溶解度",
+              "points": [
+                {
+                  "id": "C-chem_api_v1244-97550",
+                  "platformCode": "C-chem_api_v1244-97550",
+                  "name": "饱和溶液和不饱和溶液",
+                  "source": "智启 chem_api_v1244 · 第九单元课题 2 · 活动 32800",
+                  "content": "在温度和溶剂的量不变时，如果已经不能再溶解某种溶质，就说溶液对这种溶质达到了饱和。"
+                },
+                {
+                  "id": "C-chem_api_v1244-97557",
+                  "platformCode": "C-chem_api_v1244-97557",
+                  "name": "固体溶解度的概念",
+                  "source": "智启 chem_api_v1244 · 第九单元课题 2 · 活动 32800 · 先修为智启教学推断",
+                  "content": "在一定温度下，100 克溶剂中溶解某种固体，达到饱和时溶解的这种固体的质量就是它在该温度下的溶解度。",
+                  "prerequisite": "C-chem_api_v1244-97550"
+                }
+              ]
+            },
+            {
+              "id": "chem9b-fraction",
+              "name": "溶质的质量分数",
+              "points": [
+                {
+                  "id": "C-chem_api_v1244-97569",
+                  "platformCode": "C-chem_api_v1244-97569",
+                  "name": "饱和溶液的质量分数",
+                  "source": "智启 chem_api_v1244 · 第九单元课题 3 · 活动 32801 · 先修为智启教学推断",
+                  "content": "在这个温度下，100 克水恰好溶解 S 克这种固体。整份溶液重 (100 + S) 克，溶质的质量分数是 S ÷ (100 + S) × 100%。",
+                  "prerequisite": "C-chem_api_v1244-97557"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo7a",
+      "chapters": [
+        {
+          "number": "03",
+          "name": null,
+          "coverage": "按智启章码试接海陆分布，未核全章。",
+          "lessons": [
+            {
+              "id": "geo7a-continents",
+              "name": "大洲和大洋",
+              "points": [
+                {
+                  "id": "C-GEO7A-026",
+                  "platformCode": "C-GEO7A-026",
+                  "name": "海陆分布",
+                  "source": "智启 geo7a · 大洲和大洋 · GEO7A-03-029",
+                  "content": "比较全球的海陆面积，海洋占的面积更大。比较一个半球时，要重新确定比较的范围。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem9a",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "空气和氧气",
+          "coverage": "按智启活动定位到课题 2，待核同版纸书。",
+          "lessons": [
+            {
+              "id": "chem9a-oxygen",
+              "name": "氧气",
+              "points": [
+                {
+                  "id": "C-chem_api_v1243-97211",
+                  "platformCode": "C-chem_api_v1243-97211",
+                  "name": "氧化反应与缓慢氧化",
+                  "source": "智启 chem_api_v1243 · 第二单元课题 2 · 活动 32769",
+                  "content": "有些物质与氧气反应时，变化很缓慢，难以直接看出来。有氧呼吸就是身边的例子。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "K4",
+      "group": "g1",
+      "a": {"subject": "chem", "pointId": "C-chem_api_v1244-97569"},
+      "b": {"subject": "math", "pointId": "C-MATH7A-40246"},
+      "type": "工具迁移",
+      "toolFrom": "b",
+      "explanation": "化学告诉我们，溶解度里的 100 克指的是溶剂。数学帮我们写出整份溶液的质量。某温度下，100 克水恰好溶解 36 克这种固体，固体占整份溶液的 36 ÷ 136，约为 26.5%。",
+      "question": "如果恰好溶解了 20 克，分母应该换成多少？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "trial-temperature",
+      "group": "g5",
+      "a": {"subject": "math", "pointId": "C-MATH7A-40170"},
+      "b": {"subject": "geo", "pointId": "C-GEO7A-035"},
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "气温记录上漏了一格。清晨是 −3 ℃，到中午升了 5 ℃。把变化量加到起点上，−3 + 5 = 2，中午应填 2 ℃。",
+      "question": "如果下午又下降了 4 ℃，曲线上下一个点该画在哪里？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "trial-ocean",
+      "group": "g1",
+      "a": {"subject": "math", "pointId": "C-math_api_v1539-216538"},
+      "b": {"subject": "geo", "pointId": "C-GEO7A-026"},
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "explanation": "算海洋占地球表面的百分之几，先把整个地球表面积看作 100%，再用海洋面积除以地球表面积。",
+      "question": "如果只看北半球，哪一块面积是新的 100%？",
+      "evidence": "教学推断"
+    },
+    {
+      "id": "trial-respiration",
+      "group": "g2",
+      "a": {"subject": "chem", "pointId": "C-chem_api_v1243-97211"},
+      "b": {"subject": "bio", "pointId": "C-BIO7B-015"},
+      "type": "共同概念",
+      "explanation": "种子萌发时，细胞通过有氧呼吸分解有机物、释放能量。化学里，这也是缓慢氧化的一个例子。",
+      "question": "看不到火光，怎样判断萌发的种子有没有消耗氧气？",
+      "evidence": "智启化学举例，项目对照生物有氧呼吸"
+    }
+  ],
+  "walks": [
+    {
+      "relations": ["trial-ocean", "K3"],
+      "idea": "海洋占地球表面的几成，盐占盐水的几成？两题都会用到百分数。第一题的整体是地球表面积，第二题的整体是盐水总质量。"
+    },
+    {
+      "relations": ["trial-temperature", "K57"],
+      "idea": "加法补出气温记录里缺少的读数。要让这些读数能互相比较，还要回到物理课，检查测量条件是否一致。"
+    }
+  ]
+}

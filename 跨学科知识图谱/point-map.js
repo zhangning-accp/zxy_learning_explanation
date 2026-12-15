@@ -29,6 +29,26 @@ class KnowledgeMap extends HTMLElement {
 }
 customElements.define("knowledge-map", KnowledgeMap);
 
+// 同层的连线是直线。把一串相连的节点排在一起，避免箭头穿过无关卡片。
+// 只改变显示顺序，保留从教材起点查到的最短路径。
+function arrangePeers(row) {
+  if (row.length < 3) return row;
+  const remaining = new Set(row);
+  const peers = new Map(row.map(node => [
+    node, node.links.map(link => link.to).filter(other => remaining.has(other))
+  ]));
+  const ordered = [];
+  function appendChain(node) {
+    while (node && remaining.delete(node)) {
+      ordered.push(node);
+      node = peers.get(node).find(other => remaining.has(other));
+    }
+  }
+  for (const node of row) if (peers.get(node).length <= 1) appendChain(node);
+  for (const node of remaining) appendChain(node);
+  return ordered;
+}
+
 export function pointExplorer(network, root, initial, details, walks = []) {
   const host = document.createElement("knowledge-map");
   const figure = el("figure", undefined, "point-figure");
@@ -133,19 +153,26 @@ export function pointExplorer(network, root, initial, details, walks = []) {
       path.unshift(step.node);
     }
     read.hidden = !route.length;
-    const groups = [];
+    const rows = [];
     buttons.clear();
-    for (const n of queue.filter(n => visible.has(n))) {
+    for (const n of queue) {
+      if (!visible.has(n)) continue;
       const depth = distance.get(n);
-      if (!groups[depth]) groups[depth] = el("div", undefined, "point-level");
-      if (n.links.some(l => visible.has(l.to) && distance.get(l.to) === depth)) {
-        groups[depth].classList.add("linked-peers");
-      }
-      const button = nodeButton(n);
-      if (path.includes(n)) button.classList.add("on-path");
-      buttons.set(n, button);
-      groups[depth].append(button);
+      (rows[depth] ??= []).push(n);
     }
+    const groups = rows.map(row => {
+      const group = el("div", undefined, "point-level");
+      let previous;
+      for (const n of arrangePeers(row)) {
+        const button = nodeButton(n);
+        if (n.links.some(link => link.to === previous)) button.classList.add("after-peer");
+        if (path.includes(n)) button.classList.add("on-path");
+        buttons.set(n, button);
+        group.append(button);
+        previous = n;
+      }
+      return group;
+    });
     levels.classList.toggle("long-path", groups.length > 3);
     levels.replaceChildren(...groups);
     // 窄屏上保留完整路径，分支另排，避免连线和文字相互遮挡。

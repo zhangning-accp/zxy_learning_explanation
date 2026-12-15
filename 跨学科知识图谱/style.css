@@ -452,7 +452,8 @@ knowledge-map { display: block; container-type: inline-size; min-width: 0; margi
 .point-lines .lit text { fill: #ffdf9d; }
 .point-levels { display: flex; flex-direction: column; gap: 3.2rem; padding: 1.25rem .6rem; }
 .point-level { display: flex; align-items: center; justify-content: space-evenly; gap: .5rem; min-width: 0; }
-.point-level.linked-peers { gap: 3.75rem; }
+/* 同层连线上要同时容纳关系名称和指向知识点的箭头。 */
+.point-level .after-peer { margin-inline-start: 4.75rem; }
 .map-point {
   position: relative; min-width: 0; max-width: 11rem; flex: 0 1 10rem;
   display: grid; justify-items: center; align-content: center; gap: .22rem;
@@ -467,7 +468,8 @@ knowledge-map { display: block; container-type: inline-size; min-width: 0; margi
 .map-point:hover { background: white; border-color: white; }
 .map-point:focus-visible { outline: 3px dashed white; outline-offset: 5px; }
 .point-branches { display: none; }
-@container (width < 36rem) {
+@container (width < 44rem) {
+  .many-branches .after-peer { margin-inline-start: 0; }
   .many-branches .point-level:not(:has(.on-path)),
   .many-branches .point-level .map-point:not(.on-path) { display: none; }
   .many-branches .point-branches {
@@ -486,9 +488,10 @@ knowledge-map { display: block; container-type: inline-size; min-width: 0; margi
 .point-inspector .path-review { margin-top: .8rem; border-bottom: 1px solid var(--line); padding: .3rem 0 .7rem; }
 .path-review summary { cursor: pointer; color: var(--acc); font-weight: 650; }
 .reading .walk-idea { border-left: 3px solid #398477; padding: .6rem .9rem; background: #ecf6f3; color: #214c46; }
-@container (min-width: 36rem) {
+@container (min-width: 44rem) {
   .point-levels:not(.long-path) { flex-direction: row; gap: 3.65rem; padding: 1.6rem 1.2rem; }
   .point-levels:not(.long-path) .point-level { flex: 1; flex-direction: column; gap: 1.6rem; }
+  .point-levels:not(.long-path) .after-peer { margin-inline-start: 0; margin-top: 1.9rem; }
   .point-levels:not(.long-path) .map-point { width: 100%; flex: none; }
 }
 .book-relation { container-type: inline-size; margin-block: .8rem 1rem; }

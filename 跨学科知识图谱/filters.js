@@ -66,6 +66,7 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
     document.querySelector(".geometry-intro").hidden = query !== "几何" || !!types.value ||
       !!second || (first && first !== "math");
     document.querySelector(".field").hidden = query !== "运动场" || !!types.value || !!first;
+    document.querySelector(".salt").hidden = query !== "盐水" || !!types.value || !!first;
     setSoundVisible(query === "声音" && !types.value && !first);
     let count = 0;
     for (const [row, text] of searchable) {

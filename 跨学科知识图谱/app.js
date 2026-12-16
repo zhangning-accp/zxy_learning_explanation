@@ -2,6 +2,7 @@ import { el, link, icon } from "./dom.js";
 import { buildNetwork, pointExplorer, renderSky } from "./point-map.js";
 import { setupFilters } from "./filters.js";
 import { setupSound } from "./sound.js";
+import { setupSalt } from "./salt.js";
 
 const $ = selector => document.querySelector(selector);
 function cell(tag, className, text) {
@@ -247,9 +248,10 @@ function renderBooks(data, args, points, byPoint, names, explore) {
     compact.append(select);
   }
   section.append(subjects, books, compact);
-  if (book.subject === "math") {
-    const topic = link("几何与坐标", "#topic/geometry", "book-topic");
-    topic.prepend(icon("math"));
+  const salt = book.id === "chem9b" && chapter.number === "09";
+  if (book.subject === "math" || salt) {
+    const topic = salt ? link("盐水", "#topic/salt", "book-topic") : link("几何与坐标", "#topic/geometry", "book-topic");
+    topic.prepend(icon(book.subject));
     topic.append(el("span", "看它和其他学科的联系"), icon("right"));
     section.append(topic);
   }
@@ -350,6 +352,7 @@ function setupField(network) {
 
 function featuredTopics() {
   return [
+    { title: $("#salt-title").textContent, href: "#topic/salt", symbol: "chem" },
     { title: $("#sound-title").textContent, href: "#topic/sound", symbol: "music" },
     { title: $("#field-title").textContent, href: "#topic/track", symbol: "pe" }
   ];
@@ -470,6 +473,7 @@ async function start() {
   }
   renderGraph(graph, curriculum.paths, points, names);
   setupField(network);
+  setupSalt(network, questionChoices);
   setupUpdates();
   function explore(pointId, relationId, inBook = true) {
     const node = network.nodes.get(pointId);

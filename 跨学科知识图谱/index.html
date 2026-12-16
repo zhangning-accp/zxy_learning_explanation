@@ -158,6 +158,7 @@
     <div class="detail-heading">
       <h2 id="details-heading" tabindex="-1" data-icon="stack">关系明细<span id="filter-status" role="status"></span></h2>
       <nav class="topics" aria-label="按主题找关系">
+        <a href="#topic/salt">盐水</a>
         <a href="#topic/sound">声音</a>
         <a href="#topic/geometry">几何</a>
         <a href="#topic/track">运动场</a>
@@ -180,6 +181,63 @@
       <button type="button" class="compare-shortcut">两科对照</button>
       <button type="button" class="clear-results" data-icon="reset">清除筛选</button>
     </div>
+    <section class="salt" aria-labelledby="salt-title" hidden>
+      <div class="salt-desk">
+        <div class="salt-head">
+          <h3 id="salt-title">盐粒不见了，盐去哪儿了？</h3>
+          <button type="button" data-action="reset">重来</button>
+        </div>
+        <div class="salt-scene">
+          <svg viewBox="0 0 170 155" aria-hidden="true">
+            <defs>
+              <linearGradient id="brine" x1="0" y1="0" x2="0.2" y2="1">
+                <stop stop-color="#6bf2da"/><stop offset="1" stop-color="#0e85bb"/>
+              </linearGradient>
+              <pattern id="grains" width="9" height="7" patternUnits="userSpaceOnUse">
+                <path d="M0 0h9v7H0z" fill="#ffca66"/>
+                <path d="M0 3 4 0 7 4 3 7Z" fill="#fff1c5"/>
+              </pattern>
+            </defs>
+            <ellipse cx="85" cy="141" rx="73" ry="10" fill="#04162b" opacity=".45"/>
+            <path d="M26 14v115q0 15 60 15t60-15V14" fill="#96dcff" fill-opacity=".12" stroke="#a3cde1" stroke-width="2"/>
+            <ellipse cx="86" cy="14" rx="60" ry="10" stroke="#c5eafa" stroke-width="2.5" fill="#ffffff0c"/>
+            <g id="salt-water">
+              <path fill="url(#brine)"/>
+              <ellipse cx="86" rx="56" ry="9" fill="#87fbe8" stroke="#c2fff7" stroke-width="1.5"/>
+            </g>
+            <path id="salt-grains" fill="url(#grains)" stroke="#ffe4a3" stroke-width="1.2"/>
+            <path d="M35 26v95q0 8 9 9" fill="none" stroke="white" stroke-opacity=".38" stroke-width="5" stroke-linecap="round"/>
+            <path d="M130 35h13m-8 14h8m-13 14h13m-8 14h8m-13 14h13m-8 14h8m-13 14h13" stroke="#fff" stroke-width="2"/>
+          </svg>
+          <dl>
+            <dt>水</dt><dd id="salt-water-mass"></dd>
+            <dt>已溶的盐</dt><dd id="salt-dissolved"></dd>
+            <dt>杯底的盐</dt><dd id="salt-solid"></dd>
+          </dl>
+        </div>
+        <div class="salt-actions">
+          <button type="button" data-action="salt">加盐 10 克</button>
+          <button type="button" data-action="stir">搅一搅</button>
+          <button type="button" data-action="water">加水 25 克</button>
+          <button type="button" data-action="evaporate">蒸发 25 克水</button>
+        </div>
+        <p>20 ℃ 示意模型 · 每 100 克水最多溶约 36 克食盐。显示充分溶解后的结果。</p>
+      </div>
+      <div class="salt-info">
+        <div role="status" aria-atomic="true">
+          <h3 id="salt-prompt"></h3>
+          <p id="salt-reason"></p>
+          <p id="salt-ratio"></p>
+        </div>
+        <p>任选一个知识点，看看两科怎么连起来</p>
+        <div id="salt-link"></div>
+        <nav aria-label="换个场景看盐水">
+          <a href="#explore/K356">一勺盐有多重？</a>
+          <a href="#explore/K131/b">湖水为什么咸？</a>
+          <a href="#explore/K359/b">去盐田看晒盐</a>
+        </nav>
+      </div>
+    </section>
     <section class="sound" aria-labelledby="sound-title" hidden>
       <div class="sound-desk">
         <div class="sound-toolbar">

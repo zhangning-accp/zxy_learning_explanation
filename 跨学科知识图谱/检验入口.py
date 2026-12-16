@@ -50,6 +50,45 @@ def explore(page, link, relation, side, names):
     fits(page)
 
 
+def check_salt(page, relations, names):
+    desk = page.locator(".salt")
+    expect(desk).to_be_visible()
+    masses = desk.locator("dd")
+    ratio = desk.locator("#salt-ratio")
+    def action(key):
+        desk.locator(f'[data-action="{key}"]').click()
+
+    expect(masses).to_have_text(["100 克", "10 克", "0 克"])
+    expect(ratio).to_contain_text("10 ÷ 110 ≈ 9.1%")
+    for _ in range(3):
+        action("salt")
+    expect(ratio).to_contain_text("36 ÷ 136 ≈ 26.5%")
+    for index, side in enumerate("ab"):
+        explore(page, desk.locator("#salt-link a").nth(index), relations["K371"], side, names)
+        page.go_back()
+        expect(masses).to_have_text(["100 克", "36 克", "4 克"])
+    action("stir")
+    expect(desk.locator('#salt-link a[href="#explore/K362"]')).to_be_visible()
+    expect(masses).to_have_text(["100 克", "36 克", "4 克"])
+    action("water")
+    expect(masses).to_have_text(["125 克", "40 克", "0 克"])
+    expect(ratio).to_contain_text("40 ÷ 165 ≈ 24.2%")
+    action("evaporate")
+    expect(desk.locator("#salt-reason")).to_contain_text("4 克盐")
+    expect(desk.locator('#salt-link a[href="#explore/K367/b"]')).to_be_visible()
+    for _ in range(4):
+        action("evaporate")
+    expect(masses).to_have_text(["0 克", "0 克", "40 克"])
+    expect(ratio).to_contain_text("没有溶液")
+    expect(desk.locator('[data-action="evaporate"]')).to_be_disabled()
+    action("water")
+    expect(masses).to_have_text(["25 克", "9 克", "31 克"])
+    action("reset")
+    expect(masses).to_have_text(["100 克", "10 克", "0 克"])
+    fits(page)
+    explore(page, desk.locator('a[href="#explore/K359/b"]'), relations["K359"], "b", names)
+
+
 def check_sound(page, relations, names):
     desk = page.locator(".sound")
     expect(desk).to_be_visible()
@@ -94,10 +133,20 @@ def check(page, url, graph, curriculum):
     fits(page)
 
     suggestion = page.locator("#suggested a")
+    expect(suggestion).to_have_attribute("href", "#topic/salt")
+    suggestion.click()
+    check_salt(page, relations, names)
+    page.goto(url + "#books/chem9b/09")
+    page.locator('#curriculum a[href="#topic/salt"]').click()
+    expect(page.locator(".salt")).to_be_visible()
+    nav.locator('[href="#graph"]').click()
+    expect(page.locator(".salt")).to_be_hidden()
+    page.locator("#next-question").click()
     expect(suggestion).to_have_attribute("href", "#topic/sound")
     suggestion.click()
     check_sound(page, relations, names)
     nav.locator('[href="#graph"]').click()
+    page.locator("#next-question").click()
     page.locator("#next-question").click()
     expect(suggestion).to_have_attribute("href", "#topic/track")
     suggestion.click()

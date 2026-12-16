@@ -220,11 +220,49 @@ body:has(dialog[open]) { overflow: hidden; }
   display:inline-block; margin-right:1rem; padding-block:.35rem;
   font-size:.94rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em;
 }
-.sound {
+.salt, .sound {
   display:grid; grid-template-columns:minmax(21rem,48%) 1fr; align-items:center;
   gap:clamp(1.2rem,3vw,3rem); padding:1rem; margin-top:.75rem; background:white;
   border:1px solid var(--line); border-radius:var(--radius);
 }
+.salt-desk {
+  padding:.6rem 1.1rem 1rem; border-radius:1rem; color:#fff;
+  background:radial-gradient(ellipse at 22% 40%,#206075,transparent 72%),#112741;
+}
+.salt-head, .salt-scene { display:flex; align-items:center; justify-content:space-between; }
+.salt-head h3 { font-size:1.07rem; }
+.salt-head button { color:#bde6ed; padding:.55rem .2rem; font-size:.87rem; }
+.salt-scene { justify-content:center; gap:5%; margin-bottom:.55rem; }
+.salt-scene svg { width:44%; max-width:11rem; }
+.salt-scene dl {
+  display:grid; grid-template-columns:auto auto; gap:.6rem 1rem; font-size:.93rem;
+  margin:0; color:#d1e5f5; white-space:nowrap;
+}
+.salt-scene dd { font-variant-numeric:tabular-nums; margin:0; font-weight:700; text-align:right; color:white; }
+#salt-dissolved { color:#8af3df; }
+#salt-solid { color:#ffda8f; }
+.salt-actions { display:grid; grid-template-columns:1fr 1fr; gap:.45rem; }
+.salt-actions button {
+  border-radius:.65rem; font-size:.93rem; min-height:2.75rem; color:#edfffd; font-weight:650;
+  background:#ffffff12; border:1px solid #ffffff40;
+}
+.salt-actions [data-action="salt"] { color:#113448; background:#94f4de; }
+.salt-actions button:enabled:hover { background:white; color:#154257; }
+.salt-actions button:disabled { opacity:.42; cursor:default; }
+.salt-desk p { color:#bed8e5; font-size:.8rem; margin:.7rem 0 0; line-height:1.55; }
+.salt-info { max-width:31rem; }
+.salt-info h3 { font-size:1.23rem; line-height:1.5; }
+.salt-info p { color:var(--sub); margin:.5rem 0; font-size:.9rem; line-height:1.65; }
+#salt-reason { color:#3a4b67; font-size:1rem; }
+#salt-ratio { color:#086c70; font-weight:700; margin-block:.55rem 1rem; font-variant-numeric:tabular-nums; }
+#salt-link .question-choices::before { content:none; }
+#salt-link a { flex:1; flex-direction:column; gap:.18rem; padding:.52rem .28rem; text-align:center; }
+#salt-link strong { font-size:.94rem; line-height:1.35; text-wrap:balance; }
+#salt-link span { font-size:.78rem; text-align:center; padding-inline:.4rem; color:var(--sub); }
+#salt-link b { display:block; font-size:1.4rem; line-height:1; }
+.salt-info nav { display:flex; flex-wrap:wrap; gap:.15rem 1rem; margin-top:.6rem; }
+.salt-info nav a { padding:.55rem 0; font-size:.87rem; color:var(--acc); }
+.salt-info nav a:hover { text-decoration:underline; }
 .sound-desk {
   padding:.65rem 1.15rem .8rem; border-radius:1rem; color:#fff;
   background:radial-gradient(ellipse at 100% 110%,#414389,transparent 66%),#172347;
@@ -564,7 +602,17 @@ knowledge-map { display: block; container-type: inline-size; min-width: 0; margi
   .id { justify-self:end; grid-column:3; margin-inline-end:4.5rem; }
 }
 @media (max-width: 48rem) {
-  .sound, .field { grid-template-columns:minmax(0,1fr); padding:.8rem; }
+  .sound, .field, .salt { grid-template-columns:minmax(0,1fr); padding:.8rem; }
+  .salt { gap:.8rem; padding:.65rem; }
+  .salt-desk { padding:.45rem .7rem .7rem; }
+  .salt-head h3, .salt-info h3 { font-size:1rem; }
+  .salt-info { max-width:none; }
+  .salt-scene dl { gap:.4rem .7rem; font-size:.85rem; }
+  .salt-scene svg { max-width:8rem; }
+  .salt-actions button, #salt-link strong { font-size:.85rem; }
+  #salt-reason { font-size:.92rem; }
+  .salt-info nav { column-gap:.5rem; }
+  .salt-info nav a { font-size:.8rem; }
   .sound { gap:1rem; padding-bottom:.35rem; }
   .sound-desk { padding:.5rem .8rem .7rem; }
   .sound-toolbar, .sound-art { font-size:.82rem; }
@@ -609,7 +657,8 @@ knowledge-map { display: block; container-type: inline-size; min-width: 0; margi
   .book-topic span { font-size:.74rem; }
   .geometry-intro { flex-direction:column; gap:.35rem; padding:.9rem 1rem; }
   .geometry-intro svg { width:10rem; }
-  .topics a { flex:1 0 auto; text-align:center; padding:.48rem .3rem; }
+  .topics { gap:.15rem; }
+  .topics a { flex:1 0 auto; text-align:center; padding:.48rem .2rem; font-size:.82rem; }
   :root { --radius: 1.04rem; }
   .wrap { width:calc(100% - 1.6rem); }
   h1 a { font-size:1.17rem; }

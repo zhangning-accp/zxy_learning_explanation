@@ -12,6 +12,7 @@ Windows 安装 Python 3.9 以上后，双击「本地预览.cmd」即可打开�
 
 - 学科图谱用 `#graph`，原 `#view-all` 仍可用。选一科或两科后，在明细中从先选的学科进入关系图。可以按类型和关键词继续查找，空格隔开的词需要同时匹配。
 - 关系明细旁的主题可直达相应结果。「几何」入口 `#topic/geometry` 包含七上第六章、绝对值的几何意义、平面直角坐标系与定位，教材目录可直达 `#books/math7a/06`。「运动场」入口 `#topic/track` 可以从示意图选问题，再从任一端进入知识点关系图。
+- 「盐水」入口 `#topic/salt` 与化学九下第九单元 `#books/chem9b/09` 相连。点加盐、搅拌、加水或蒸发，可从两科的知识点进入原图。演示按 20 ℃、每 100 克水约能溶解 36 克氯化钠计算，图示水量，未模拟体积和溶解时间。水量上限为 200 克，总盐量上限为 80 克，仅为演示范围。
 - 「声音」入口 `#topic/sound` 可听同一段旋律的四种变化，原来的 `#topic/music` 仍指向骨笛。点音块循环换音，可还原，改动只留在本次页面。试听使用浏览器 Web Audio 合成，无需麦克风或外部音频。每次只播一段，离开专题即停。多个方向的最短路径一样长时，沿用刚点过的前一个知识点。
 - 章节、知识点或单条关系可用 `topics` 数组补充搜索词。只在某个例子中涉及的场景标在关系上，例如运动场上的长度测量。主题标签不产生新关系。示意图按钮的 `data-edge` 复用已有关系编号，问题和学科来自关系数据。
 - 按教材找用 `#books`，先显示有教材的学科和册数。已有课时、知识点和关系链接保留。
@@ -23,7 +24,7 @@ Windows 安装 Python 3.9 以上后，双击「本地预览.cmd」即可打开�
 
 ## 导出公开数据
 
-在本目录用 PowerShell 运行 `python preview.py --export "$env:TEMP\图谱发布"`，每次选择一个新的输出目录。脚本校验并在输出目录的 `data/` 下生成 `curriculum.json`、`relations.json` 和 `updates.json`。仅上传这三份导出文件和 `index.html`、`style.css`、`app.js`、`point-map.js`、`filters.js`、`dom.js`、`sound.js`。测试站继续使用 `knowledge-map.html` 作入口，保留 JS 模块与 `data/` 的相对位置。
+在本目录用 PowerShell 运行 `python preview.py --export "$env:TEMP\图谱发布"`，每次选择一个新的输出目录。脚本校验并在输出目录的 `data/` 下生成 `curriculum.json`、`relations.json` 和 `updates.json`。仅上传这三份导出文件和 `index.html`、`style.css`、`app.js`、`point-map.js`、`filters.js`、`dom.js`、`sound.js`、`salt.js`。测试站继续使用 `knowledge-map.html` 作入口，保留 JS 模块与 `data/` 的相对位置。
 
 项目中的原始 `data/` 保留采集和核对记录，不直接发布。公开文件保留书名、课名、待核提示和旧链接依赖的 ID，去掉平台标识、原始段号与采集批次。遇到新来源标记或外部链接时，先在 `public_data.py` 中核实相应字段的展示方式，再导出。
 

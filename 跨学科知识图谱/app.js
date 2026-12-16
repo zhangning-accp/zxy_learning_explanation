@@ -140,7 +140,7 @@ function renderGraph({ subjects, groups, relations }, paths, points, names) {
       row.dataset.topics = [first, second].flatMap(end => {
         const record = points.get(end.pointId);
         return [...(record?.chapter.topics || []), ...(record?.point.topics || [])];
-      }).join(" ");
+      }).concat(r.topics || []).join(" ");
       const type = cell("td", r.toolFrom ? "typ directed" : "typ", r.type);
       row.append(id, endpoint(first, r.id, r.toolFrom && "提供方法"), type, endpoint(second, r.id, r.toolFrom && "使用方法"), why, evidence);
       $("tbody").append(row);
@@ -323,26 +323,46 @@ function renderBooks(data, args, points, byPoint, names, explore) {
   panel.append(contents, article);
   section.append(panel);
 }
+function questionChoices(edge, title, start) {
+  const choices = el("div", undefined, "question-choices");
+  for (const side of [start, start === "a" ? "b" : "a"]) {
+    const node = edge[side];
+    const a = link(node.subject, exploreHref(edge.relation.id, side), "s-" + node.subjectId);
+    a.setAttribute("aria-label", title + " 从" + node.subject + "出发");
+    a.prepend(icon(node.subjectId));
+    choices.append(a);
+  }
+  return choices;
+}
+
+function setupField(network) {
+  const buttons = document.querySelectorAll(".field-plan button");
+  function show(button) {
+    const edge = network.edges.get(button.dataset.edge);
+    const { question } = edge.relation;
+    for (const item of buttons) item.setAttribute("aria-pressed", String(item === button));
+    $("#field-question").replaceChildren(el("strong", question), questionChoices(edge, question, "a"));
+  }
+  for (const item of buttons) item.addEventListener("click", () => show(item));
+  show(buttons[0]);
+}
+
 function renderLearning(paths, id, points, starters, network) {
   const section = $("#learning");
   section.replaceChildren(el("h2", "从问题学"));
   const path = paths.find(p => p.id === id);
   if (!path) {
     section.append(el("p", "挑一个好奇的问题，点任意一门学科出发。", "section-intro"));
+    const fieldLink = link($("#field-title").textContent, "#topic/track", "book-topic");
+    fieldLink.prepend(icon("pe"));
+    fieldLink.append(icon("right"));
+    section.append(fieldLink);
     const list = el("div", undefined, "question-list");
     for (const { title, relation, start } of starters) {
       const edge = network.edges.get(relation);
       const item = el("section", undefined, "question-pair s-" + edge[start].subjectId);
       item.append(el("h3", title));
-      const choices = el("div", undefined, "question-choices");
-      for (const side of [start, start === "a" ? "b" : "a"]) {
-        const node = edge[side];
-        const a = link(node.subject, exploreHref(relation, side), "s-" + node.subjectId);
-        a.setAttribute("aria-label", title + " 从" + node.subject + "出发");
-        a.prepend(icon(node.subjectId));
-        choices.append(a);
-      }
-      item.append(choices);
+      item.append(questionChoices(edge, title, start));
       list.append(item);
     }
     section.append(list, el("h3", "温度专题"));
@@ -376,11 +396,11 @@ function exploreHref(id, side) {
 function setupSuggestion({ starters, relations }) {
   const box = $("#suggested");
   const button = $("#next-question");
-  const first = Math.max(0, starters.findIndex(q => q.relation === "K216"));
-  let choices = starters, current = first;
+  const featured = [{ title: $("#field-title").textContent, href: "#topic/track" }, ...starters];
+  let choices = featured, current = 0;
   function show() {
     const question = choices[current];
-    const a = link("", exploreHref(question.relation, question.start));
+    const a = link("", question.href || exploreHref(question.relation, question.start));
     const action = el("span", "去探索");
     action.append(icon("right"));
     a.append(el("strong", question.title), action);
@@ -400,8 +420,8 @@ function setupSuggestion({ starters, relations }) {
     }
     choices = matching.length ? matching.map(r => ({
       title: r.question, relation: r.id, start: subjects[0] === r.a.subject ? "a" : "b"
-    })) : starters;
-    current = matching.length ? 0 : first;
+    })) : featured;
+    current = 0;
     button.hidden = choices.length < 2;
     show();
   };
@@ -439,6 +459,7 @@ async function start() {
     }
   }
   renderGraph(graph, curriculum.paths, points, names);
+  setupField(network);
   setupUpdates();
   function explore(pointId, relationId, inBook = true) {
     const node = network.nodes.get(pointId);

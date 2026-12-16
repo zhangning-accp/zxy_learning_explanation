@@ -235,7 +235,9 @@
               "points": [
                 {
                   "id": "C-MATH7A-40146",
-                  "topics": ["几何"],
+                  "topics": [
+                    "几何"
+                  ],
                   "name": "绝对值的几何定义",
                   "platformCode": "C-MATH7A-40146",
                   "source": "智启 math7a · 《绝对值》 · 第 00001 段",
@@ -254,7 +256,9 @@
                 },
                 {
                   "id": "C-MATH7A-40148",
-                  "topics": ["几何"],
+                  "topics": [
+                    "几何"
+                  ],
                   "name": "学生能说出绝对值的几何意义",
                   "platformCode": "C-MATH7A-40148",
                   "source": "智启 math7a · 《绝对值》 · 第 00003 段",
@@ -894,6 +898,427 @@
             }
           ],
           "coverage": "先取与化学溶液有关的两个知识点。智启把教材 3.1 拆为多个学习任务。"
+        },
+        {
+          "number": "06",
+          "name": "几何图形初步",
+          "topics": [
+            "几何"
+          ],
+          "coverage": "本章从点、线、面、体走到长度与角度，最后用这些方法画运动场。按学习内容整理为 12 个课时和活动，拆分方式可能与学校用书不同。原资料中的“运动场地设计（一）”对应本册“综合与实践 设计学校田径运动会比赛场地”。",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-01-01-01",
+              "name": "立体图形与平面图形",
+              "points": [
+                {
+                  "id": "C-MATH7A-40389",
+                  "name": "立体图形与平面图形的概念",
+                  "platformCode": "C-MATH7A-40389",
+                  "content": "一只粉笔盒占有空间，可以把它的整体看成长方体。沿盒底在纸上描一圈，围成的长方形只表示一个平面上的形状。",
+                  "source": "智启 · C-MATH7A-40389 · 6.1.1",
+                  "mapName": "立体图形与平面图形"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-01-01-02",
+              "name": "立体图形的展开图",
+              "points": [
+                {
+                  "id": "C-MATH7A-40394",
+                  "name": "展开图的概念",
+                  "platformCode": "C-MATH7A-40394",
+                  "content": "把纸盒沿一些棱剪开，保持各面连在一起，让它们平铺在桌上，得到的一张图就是这个纸盒的一种展开图。展开方式不同，图形也可能不同。",
+                  "source": "智启 · C-MATH7A-40394 · 6.1.1",
+                  "mapName": "立体图形的展开图",
+                  "prerequisite": "C-MATH7A-40389"
+                },
+                {
+                  "id": "C-MATH7A-40395",
+                  "name": "常见立体图形",
+                  "platformCode": "C-MATH7A-40395",
+                  "content": "积木块可以看成长方体或正方体，易拉罐的外形接近圆柱，球的表面是曲面。辨认时要看整个物体的形状。",
+                  "source": "智启 · C-MATH7A-40395 · 6.1.1",
+                  "prerequisite": "C-MATH7A-40389"
+                },
+                {
+                  "id": "C-MATH7A-40397",
+                  "name": "学生能判断给定的平面图形能否折叠成指定的立体图形",
+                  "platformCode": "C-MATH7A-40397",
+                  "content": "在六个相同的正方形里，先选一个作底面，想象相邻的面沿折痕立起来。如果两个面会叠在同一处，就折不成正方体。",
+                  "source": "智启 · C-MATH7A-40397 · 6.1.1",
+                  "mapName": "判断展开图能否折成立体",
+                  "prerequisite": "C-MATH7A-40389"
+                },
+                {
+                  "id": "C-MATH7A-40398",
+                  "name": "学生能根据立体图形的展开图推断折叠后各面的位置关系",
+                  "platformCode": "C-MATH7A-40398",
+                  "content": "给正方体展开图的六个面编上号。折起后，和底面共用一条棱的四个面围在四周，剩下的那个面与底面相对。",
+                  "source": "智启 · C-MATH7A-40398 · 6.1.1",
+                  "mapName": "从展开图找相对的面",
+                  "prerequisite": "C-MATH7A-40389"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-01-02-01",
+              "name": "点、线、面、体",
+              "points": [
+                {
+                  "id": "C-MATH7A-40399",
+                  "name": "几何体的组成元素",
+                  "platformCode": "C-MATH7A-40399",
+                  "content": "看一个长方体，能数出 6 个面。相邻两个面交成一条棱，三条棱相交的地方是顶点。棱可以看成线段，顶点可以看成点。",
+                  "source": "智启 · C-MATH7A-40399 · 6.1.2",
+                  "mapName": "点、线、面、体",
+                  "prerequisite": "C-MATH7A-40389"
+                },
+                {
+                  "id": "C-MATH7A-40400",
+                  "name": "点动成线、线动成面、面动成体的运动观点",
+                  "platformCode": "C-MATH7A-40400",
+                  "content": "笔尖移动，留下的痕迹像一条线。把一条线段沿垂直于它的方向平移，可以扫出一个长方形。再把这个长方形沿垂直于它所在平面的方向平移，就扫出一个长方体。",
+                  "source": "智启 · C-MATH7A-40400 · 6.1.2",
+                  "mapName": "用运动看点、线、面、体",
+                  "prerequisite": "C-MATH7A-40389"
+                },
+                {
+                  "id": "C-MATH7A-40403",
+                  "name": "学生能从复杂图形中分解出基本元素",
+                  "platformCode": "C-MATH7A-40403",
+                  "content": "在运动场示意图上，先找出直道的直线段，再沿着弯道描出圆弧。看清各段怎样接起来，就容易画出整圈。",
+                  "source": "智启 · C-MATH7A-40403 · 6.1.2",
+                  "mapName": "把复杂图形拆成基本图形",
+                  "prerequisite": "C-MATH7A-40389"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-02-01-01",
+              "name": "直线、射线、线段",
+              "points": [
+                {
+                  "id": "C-MATH7A-40404",
+                  "name": "直线、射线、线段的概念与联系区别",
+                  "platformCode": "C-MATH7A-40404",
+                  "content": "在直线上标出 A、B 两点。线段 AB 的两端是 A 和 B，射线 AB 从 A 出发经过 B 一直延伸，直线 AB 则向两边无限延伸。",
+                  "source": "智启 · C-MATH7A-40404 · 6.2.1",
+                  "mapName": "直线、射线与线段"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-02-02-01",
+              "name": "线段的比较与两点间的距离",
+              "points": [
+                {
+                  "id": "C-MATH7A-40409",
+                  "name": "线段大小比较的方法",
+                  "platformCode": "C-MATH7A-40409",
+                  "content": "把两条线段的一端对齐，沿同一方向叠放，看另一端谁伸得更远。也可以用同一长度单位量出两条线段的长，再比较数值。",
+                  "source": "智启 · C-MATH7A-40409 · 6.2.2",
+                  "mapName": "比较两条线段的长度",
+                  "prerequisite": "C-MATH7A-40404"
+                },
+                {
+                  "id": "C-MATH7A-40413",
+                  "name": "学生能用尺规作图画一条线段等于已知线段",
+                  "platformCode": "C-MATH7A-40413",
+                  "content": "在纸上画一条射线，用圆规量取已知线段两端的距离。保持圆规两脚间的距离不变，以射线端点为圆心画弧，弧与射线的交点就确定了新线段的另一端。",
+                  "source": "智启 · C-MATH7A-40413 · 6.2.2",
+                  "mapName": "用尺规复制一条线段",
+                  "prerequisite": "C-MATH7A-40404"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-02-02-02",
+              "name": "线段的和差运算与中点",
+              "points": [
+                {
+                  "id": "C-MATH7A-40414",
+                  "name": "线段的和与差的概念",
+                  "platformCode": "C-MATH7A-40414",
+                  "content": "A、B、C 在同一直线上，B 在 A 和 C 之间。整段 AC 的长等于 AB 与 BC 的长相加。已知 AC 和 AB 的长，相减就能求出 BC 的长。",
+                  "source": "智启 · C-MATH7A-40414 · 6.2.2",
+                  "mapName": "线段的和与差",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40415",
+                  "name": "线段的中点的定义",
+                  "platformCode": "C-MATH7A-40415",
+                  "content": "点 M 在线段 AB 上，并且 AM 和 MB 一样长，M 就是 AB 的中点。画一条 8 厘米长的线段，中点离两端各 4 厘米。",
+                  "source": "智启 · C-MATH7A-40415 · 6.2.2",
+                  "mapName": "线段的中点",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40416",
+                  "name": "学生能正确执行线段的和差运算的作图操作",
+                  "platformCode": "C-MATH7A-40416",
+                  "content": "在同一条射线上把两段首尾相接地截取，得到总长。改成从同一个端点分别截取两种长度，两个落点相距的长度就是两者的差。",
+                  "source": "智启 · C-MATH7A-40416 · 6.2.2",
+                  "mapName": "画出两条线段的和与差",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40418",
+                  "name": "学生能在含多点共线的问题中分析线段之间的数量关系",
+                  "platformCode": "C-MATH7A-40418",
+                  "content": "直道上 A、B、C、D 依次排列，AB 长 4 米，BC 长 3 米，CD 长 5 米。AC 和 BD 都包含 BC，求 AD 时把 AC、BD 相加，还要减去多算的 3 米。",
+                  "source": "智启 · C-MATH7A-40418 · 6.2.2",
+                  "mapName": "读懂共线各点的距离",
+                  "prerequisite": "C-MATH7A-40409"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-03-01-01",
+              "name": "角的概念与度量",
+              "points": [
+                {
+                  "id": "C-MATH7A-40419",
+                  "name": "角的定义",
+                  "platformCode": "C-MATH7A-40419",
+                  "content": "有公共端点的两条射线组成一个角。公共端点叫顶点，两条射线是角的边。记作 ∠AOB 时，中间的字母 O 表示顶点。",
+                  "source": "智启 · C-MATH7A-40419 · 6.3.1",
+                  "mapName": "角的顶点和两条边",
+                  "prerequisite": "C-MATH7A-40404"
+                },
+                {
+                  "id": "C-MATH7A-40420",
+                  "name": "角的度量单位",
+                  "platformCode": "C-MATH7A-40420",
+                  "content": "把一周平均分成 360 份，每份是 1 度。1° 等于 60′，1′ 等于 60″。地图上标出的 30°30′，用度表示是 30.5°。",
+                  "source": "智启 · C-MATH7A-40420 · 6.3.1",
+                  "mapName": "角的度、分、秒",
+                  "prerequisite": "C-MATH7A-40404"
+                },
+                {
+                  "id": "C-MATH7A-40423",
+                  "name": "学生能理解平角和周角的概念",
+                  "platformCode": "C-MATH7A-40423",
+                  "content": "让一条射线绕端点转动。转半圈形成 180° 的平角，转一整圈形成 360° 的周角。射线转完一圈，方向又回到了起始方向。",
+                  "source": "智启 · C-MATH7A-40423 · 6.3.1",
+                  "mapName": "平角与周角",
+                  "prerequisite": "C-MATH7A-40404"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-03-02-01",
+              "name": "角的比较与和差运算",
+              "points": [
+                {
+                  "id": "C-MATH7A-40424",
+                  "name": "角的大小比较方法",
+                  "platformCode": "C-MATH7A-40424",
+                  "content": "把两个角的顶点和一条边分别重合，让另一条边落在公共边同侧，比较张开的程度。也可以用量角器量出度数。把画出的边延长，角的大小不变。",
+                  "source": "智启 · C-MATH7A-40424 · 6.3.2",
+                  "mapName": "比较角的大小",
+                  "prerequisite": "C-MATH7A-40419"
+                },
+                {
+                  "id": "C-MATH7A-40425",
+                  "name": "角的和与差的概念及运算",
+                  "platformCode": "C-MATH7A-40425",
+                  "content": "射线 OB 在 ∠AOC 内部。若 ∠AOB 是 25°，∠BOC 是 40°，那么 ∠AOC 是 65°。已知总角和其中一个角，就能用减法求另一个。",
+                  "source": "智启 · C-MATH7A-40425 · 6.3.2",
+                  "mapName": "角的和与差",
+                  "prerequisite": "C-MATH7A-40419"
+                },
+                {
+                  "id": "C-MATH7A-40428",
+                  "name": "学生能在几何图形中识别角的和差关系",
+                  "platformCode": "C-MATH7A-40428",
+                  "content": "看扇面上的几根扇骨。两块紧挨着的小扇面共用中间一根扇骨，里面没有重叠或空隙，两块的张角相加，正好得到两根外侧扇骨之间的角。",
+                  "source": "智启 · C-MATH7A-40428 · 6.3.2",
+                  "mapName": "从图中找相加的角",
+                  "prerequisite": "C-MATH7A-40419"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-03-02-02",
+              "name": "角的平分线与角度计算",
+              "points": [
+                {
+                  "id": "C-MATH7A-40429",
+                  "name": "角的平分线的定义",
+                  "platformCode": "C-MATH7A-40429",
+                  "content": "从角的顶点出发，在角的内部画一条射线。如果它把这个角分成两个相等的角，这条射线就是这个角的平分线。",
+                  "source": "智启 · C-MATH7A-40429 · 6.3.2",
+                  "mapName": "角的平分线",
+                  "prerequisite": "C-MATH7A-40424"
+                },
+                {
+                  "id": "C-MATH7A-40430",
+                  "name": "利用角的平分线进行角度计算的方法",
+                  "platformCode": "C-MATH7A-40430",
+                  "content": "一条射线平分 86° 的角，分出的每个角都是 43°。反过来，如果知道一半是 32°，整个角就是 64°。",
+                  "source": "智启 · C-MATH7A-40430 · 6.3.2",
+                  "mapName": "用角平分线求角度",
+                  "prerequisite": "C-MATH7A-40424"
+                },
+                {
+                  "id": "C-MATH7A-40432",
+                  "name": "学生能在含角平分线的复合图形中建立角度的等量关系",
+                  "platformCode": "C-MATH7A-40432",
+                  "content": "射线 OB 平分 ∠AOC，就可以在 ∠AOB、∠BOC 上做相同的记号。复杂图形里，遇到这两个角，可以用一个角的度数替换另一个。",
+                  "source": "智启 · C-MATH7A-40432 · 6.3.2",
+                  "mapName": "找出角平分线两侧的等角",
+                  "prerequisite": "C-MATH7A-40424"
+                },
+                {
+                  "id": "C-MATH7A-40433",
+                  "name": "学生能综合运用角的和差运算与角平分线条件解决\"直线上的角\"等综合问题",
+                  "platformCode": "C-MATH7A-40433",
+                  "content": "A、O、B 依次在同一直线上。若 ∠AOC 是 50°，紧挨着它的 ∠COB 就是 130°。再把 ∠COB 平分，每一份都是 65°。",
+                  "source": "智启 · C-MATH7A-40433 · 6.3.2",
+                  "mapName": "直线上的角与平分线",
+                  "prerequisite": "C-MATH7A-40424"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-03-03-01",
+              "name": "余角和补角",
+              "points": [
+                {
+                  "id": "C-MATH7A-40434",
+                  "name": "余角的定义",
+                  "platformCode": "C-MATH7A-40434",
+                  "content": "两个角的度数相加是 90°，这两个角就互为余角。比如在一张上北下南、左西右东的地图上，从正北转向正东共 90°，中间一条方向线把它分成的两个角就互余。",
+                  "source": "智启 · C-MATH7A-40434 · 6.3.3",
+                  "mapName": "余角",
+                  "prerequisite": "C-MATH7A-40429"
+                },
+                {
+                  "id": "C-MATH7A-40435",
+                  "name": "余角与补角的性质",
+                  "platformCode": "C-MATH7A-40435",
+                  "content": "从 90° 中分别减去两个相等的角，剩下的度数相同，所以等角的余角相等。把 90° 换成 180°，同样能说明等角的补角相等。",
+                  "source": "智启 · C-MATH7A-40435 · 6.3.3",
+                  "mapName": "余角和补角的性质",
+                  "prerequisite": "C-MATH7A-40429"
+                },
+                {
+                  "id": "C-MATH7A-40436",
+                  "name": "学生能说出余角和补角的定义",
+                  "platformCode": "C-MATH7A-40436",
+                  "content": "两个角的和为 90° 时互余，和为 180° 时互补。35° 的角与 55° 的角互余，与 145° 的角互补。两个角可以画在纸上不同的位置。",
+                  "source": "智启 · C-MATH7A-40436 · 6.3.3",
+                  "mapName": "辨别余角与补角",
+                  "prerequisite": "C-MATH7A-40429"
+                },
+                {
+                  "id": "C-MATH7A-40438",
+                  "name": "学生能在含角平分线和互补关系的综合图形中运用余角补角性质进行角度推理与计算",
+                  "platformCode": "C-MATH7A-40438",
+                  "content": "一个角是 60°，它的补角就是 120°。把这个补角平分，每份是 60°，每一份的余角都是 30°。",
+                  "source": "智启 · C-MATH7A-40438 · 6.3.3",
+                  "mapName": "用余补角和平分线推理",
+                  "prerequisite": "C-MATH7A-40429"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-04-00-01",
+              "name": "数学活动：纸魔方与五角星",
+              "points": [
+                {
+                  "id": "C-MATH7A-40439",
+                  "name": "立体图形展开与折叠的综合应用",
+                  "platformCode": "C-MATH7A-40439",
+                  "content": "在展开图上用同一种颜色标出折起来后会相遇的两条边。把纸样折回去，看它们能不能正好对齐，再决定接缝应该留在哪儿。",
+                  "source": "智启 · C-MATH7A-40439 · 数学活动",
+                  "mapName": "从展开图还原纸盒",
+                  "prerequisite": "C-MATH7A-40394"
+                },
+                {
+                  "id": "C-MATH7A-40440",
+                  "name": "利用角度等分画正多边形的方法",
+                  "platformCode": "C-MATH7A-40440",
+                  "content": "以圆心为顶点，把周角平均分成若干份，至少分成 3 份。把分界射线和圆的交点沿圆周依次连起来，就能得到正多边形。",
+                  "source": "智启 · C-MATH7A-40440 · 数学活动",
+                  "mapName": "把周角等分画正多边形",
+                  "prerequisite": "C-MATH7A-40394"
+                },
+                {
+                  "id": "C-MATH7A-40441",
+                  "name": "学生能根据展开图的尺寸制作立体图形并组合成纸魔方",
+                  "platformCode": "C-MATH7A-40441",
+                  "content": "读图时先认清每个面的边长，分清折痕和粘贴用的边。把纸样折成立体后，再按设计把各部分连接起来。粘贴边不计入面的尺寸。",
+                  "source": "智启 · C-MATH7A-40441 · 数学活动",
+                  "mapName": "按展开图制作纸魔方",
+                  "prerequisite": "C-MATH7A-40394"
+                },
+                {
+                  "id": "C-MATH7A-40442",
+                  "name": "学生能运用\"将周角等分\"的方法画出正五边形和五角星",
+                  "platformCode": "C-MATH7A-40442",
+                  "content": "把圆心处的周角五等分，每份是 72°。把圆周上的 5 个分点顺次相连能画出正五边形。每次跳过一个分点再连线，直到回到起点，就画出了五角星。",
+                  "source": "智启 · C-MATH7A-40442 · 数学活动",
+                  "mapName": "用五等分画五角星",
+                  "prerequisite": "C-MATH7A-40394"
+                },
+                {
+                  "id": "C-MATH7A-40443",
+                  "name": "学生能通过折纸等多种方法制作五角星",
+                  "platformCode": "C-MATH7A-40443",
+                  "content": "把画好的正五角星沿着一个尖角和中心所在的直线对折，左右两边会重合。展开后，用这条折痕检查星形两侧的轮廓。",
+                  "source": "智启 · C-MATH7A-40443 · 数学活动",
+                  "mapName": "折纸与五角星的对称",
+                  "prerequisite": "C-MATH7A-40394"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-06-06-00-01",
+              "name": "综合与实践 设计学校田径运动会比赛场地",
+              "points": [
+                {
+                  "id": "C-MATH7A-40448",
+                  "name": "径赛跑道设计中的数学原理",
+                  "platformCode": "C-MATH7A-40448",
+                  "content": "在半圆形弯道上，外道转弯的半径较大，绕同样的半圈要多跑一段。分道跑一整圈并共用终点时，外道的起跑线要向前移，才能让各道跑的路程相同。",
+                  "source": "智启 · C-MATH7A-40448 · 综合与实践",
+                  "mapName": "跑道弯道与起跑线",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40449",
+                  "name": "田赛场地设计中的几何图形应用",
+                  "platformCode": "C-MATH7A-40449",
+                  "content": "画跳远场地示意图时，可以把助跑道画成长方形，把起跳线画成横跨跑道的线段。还要标出沙坑的位置，才能看出各部分怎样相接。",
+                  "source": "智启 · C-MATH7A-40449 · 综合与实践",
+                  "mapName": "田赛场地里的几何图形",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40450",
+                  "name": "学生能分析400m标准跑道的结构",
+                  "platformCode": "C-MATH7A-40450",
+                  "content": "标准 400 米跑道有两段平行的直道和两段半径相等的弯道。400 米是沿第一道规定的测量线量出的一圈长度。从同一条线出发，外道绕一圈会更长。",
+                  "source": "智启 · C-MATH7A-40450 · 综合与实践",
+                  "mapName": "400 米跑道的结构",
+                  "prerequisite": "C-MATH7A-40409"
+                },
+                {
+                  "id": "C-MATH7A-40452",
+                  "name": "学生能在小组合作中综合运用角度测量、距离计算、比例绘图等技能完成场地规划方案",
+                  "platformCode": "C-MATH7A-40452",
+                  "content": "先选好方向和比例尺。假设图上 1 厘米代表实地 10 米，那么直道上的 60 米要画成 6 厘米。距离按同一比例缩小，原来互相垂直的两条边仍要画成直角。",
+                  "source": "智启 · C-MATH7A-40452 · 综合与实践",
+                  "mapName": "按比例画运动场平面图",
+                  "prerequisite": "C-MATH7A-40409"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1135,6 +1560,46 @@
                   "platformCode": "C-PHY8A-027",
                   "content": "气态直接变成固态叫凝华。例如水蒸气可以直接在很冷的草叶上形成小冰晶。",
                   "source": "智启 · C-PHY8A-027 · 第 029 段"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "04",
+          "name": "光现象",
+          "coverage": "从光线的表示方法和反射定律，看看画图时怎样选顶点和角的两边。",
+          "lessons": [
+            {
+              "id": "phy8a-light-line",
+              "name": "光的直线传播",
+              "points": [
+                {
+                  "id": "C-PHY8A-029",
+                  "name": "光的直线传播",
+                  "platformCode": "C-PHY8A-029",
+                  "content": "光在同一种均匀介质中沿直线传播。画光路时，用一条带箭头的直线表示光的传播路径和方向。",
+                  "source": "智启 · C-PHY8A-029"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-reflection",
+              "name": "光的反射",
+              "points": [
+                {
+                  "id": "C-PHY8A-030",
+                  "name": "光的反射",
+                  "platformCode": "C-PHY8A-030",
+                  "content": "光照到两种介质的交界面，一部分光会回到原来的介质。画光路时，要标出光到达界面的那个点。",
+                  "source": "智启 · C-PHY8A-030"
+                },
+                {
+                  "id": "C-PHY8A-031",
+                  "name": "光的反射定律",
+                  "platformCode": "C-PHY8A-031",
+                  "content": "在入射点作一条垂直于反射面的直线，叫作法线。入射光线、反射光线与法线在同一平面内，两条光线分居法线两侧。反射角等于入射角，两个角都从法线量起。",
+                  "source": "智启 · C-PHY8A-031"
                 }
               ]
             }
@@ -2548,20 +3013,90 @@
           "label": "第四单元 · 第 2 章"
         },
         {
+          "number": "05",
+          "label": "第四单元 · 第 3 章",
+          "name": "人体的呼吸",
+          "coverage": "智启本册章码 05，对照教材为第四单元第三章。",
+          "lessons": [
+            {
+              "id": "bio7b-gas",
+              "name": "发生在肺内的气体交换",
+              "points": [
+                {
+                  "id": "C-BIO7B-030",
+                  "name": "肺通气",
+                  "platformCode": "C-BIO7B-030",
+                  "content": "吸气时胸廓扩大，空气进入肺。呼气时胸廓缩小，空气从肺里出来。一吸一呼合起来算一次呼吸。",
+                  "source": "智启 · C-BIO7B-030 · BIO7B-05-033"
+                },
+                {
+                  "id": "C-BIO7B-031",
+                  "name": "肺泡气体交换",
+                  "platformCode": "C-BIO7B-031",
+                  "content": "肺泡周围有许多毛细血管。氧气从肺泡进入血液，二氧化碳从血液进入肺泡，再随呼气排出。",
+                  "source": "智启 · C-BIO7B-031 · BIO7B-05-034",
+                  "prerequisite": "C-BIO7B-030"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "number": "06",
           "name": "人体内物质的运输",
           "coverage": "智启本册章码 06，教材按第四单元第四章展示。",
           "lessons": [
             {
+              "id": "bio7b-blood",
+              "name": "流动的组织—血液",
+              "points": [
+                {
+                  "id": "C-BIO7B-032",
+                  "name": "血液",
+                  "platformCode": "C-BIO7B-032",
+                  "content": "血液由血浆和血细胞组成。血液流动时，能把氧和养料送到身体各处，也能带走细胞产生的二氧化碳等物质。",
+                  "source": "智启 · C-BIO7B-032 · BIO7B-06-035"
+                },
+                {
+                  "id": "C-BIO7B-033",
+                  "name": "红细胞",
+                  "platformCode": "C-BIO7B-033",
+                  "content": "红细胞里有血红蛋白。在肺部，血红蛋白能结合氧，随血流到达需要氧的组织后又能释放氧。",
+                  "source": "智启 · C-BIO7B-033 · BIO7B-06-036"
+                }
+              ]
+            },
+            {
               "id": "bio7b-artery",
               "name": "血流的管道—血管",
               "points": [
+                {
+                  "id": "C-BIO7B-036",
+                  "name": "血管",
+                  "platformCode": "C-BIO7B-036",
+                  "content": "血液在血管里流动。动脉把血液送离心脏，静脉把血液送回心脏，毛细血管为物质交换提供场所。",
+                  "source": "智启 · C-BIO7B-036 · BIO7B-06-039"
+                },
                 {
                   "id": "C-BIO7B-037",
                   "name": "动脉",
                   "platformCode": "C-BIO7B-037",
                   "content": "动脉把血液从心脏输送到身体各处。手腕附近的动脉搏动可以被感知。",
                   "source": "智启 · C-BIO7B-037"
+                },
+                {
+                  "id": "C-BIO7B-038",
+                  "name": "静脉",
+                  "platformCode": "C-BIO7B-038",
+                  "content": "静脉把血液从身体各处送回心脏。判断一条血管是不是静脉，要看血流相对心脏的方向。",
+                  "source": "智启 · C-BIO7B-038 · BIO7B-06-041"
+                },
+                {
+                  "id": "C-BIO7B-039",
+                  "name": "毛细血管",
+                  "platformCode": "C-BIO7B-039",
+                  "content": "毛细血管的管壁很薄，血液流得较慢。血液里的氧能穿过管壁进入周围组织，组织产生的二氧化碳也能进入血液。",
+                  "source": "智启 · C-BIO7B-039 · BIO7B-06-042"
                 }
               ]
             },
@@ -2575,6 +3110,19 @@
                   "platformCode": "C-BIO7B-040",
                   "content": "心脏有节律地收缩和舒张，推动血液循环。",
                   "source": "智启 · C-BIO7B-040"
+                },
+                {
+                  "id": "C-BIO7B-041",
+                  "name": "血液循环",
+                  "platformCode": "C-BIO7B-041",
+                  "content": "心脏推动血液沿血管循环流动。血液经过肺时获得氧，再经心脏送往肌肉等组织，随后回到心脏。",
+                  "source": "智启 · C-BIO7B-041 · BIO7B-06-044 · 先修含智启教学推断",
+                  "prerequisites": [
+                    "C-BIO7B-040",
+                    "C-BIO7B-036",
+                    "C-BIO7B-037",
+                    "C-BIO7B-038"
+                  ]
                 }
               ]
             }
@@ -2784,7 +3332,9 @@
         {
           "number": "09",
           "name": "平面直角坐标系",
-          "topics": ["几何"],
+          "topics": [
+            "几何"
+          ],
           "coverage": "智启本册章码为 03。这里按教材第九章展示，已收录从坐标系定义到表示地点的四课。",
           "lessons": [
             {
@@ -4261,6 +4811,269 @@
           "label": "章课待核"
         }
       ]
+    },
+    {
+      "id": "pe7-track",
+      "name": "田径类运动七年级全一册（推荐课程）",
+      "subject": "pe",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "label": "水平四 · 田径类运动",
+          "name": null,
+          "coverage": "推荐课程按活动定位，学校用书和课时待核。",
+          "lessons": [
+            {
+              "id": "pe7-track-100m",
+              "name": "100米跑技术改进与比赛运用",
+              "points": [
+                {
+                  "id": "C-pe_api_v1759-197610",
+                  "name": "100米跑的基本比赛规则",
+                  "platformCode": "C-pe_api_v1759-197610",
+                  "content": "标准百米赛在直道上分道进行。每人从自己的起跑线后出发，沿规定跑道跑到终点。",
+                  "source": "智启 · C-pe_api_v1759-197610 · 活动定位",
+                  "mapName": "百米赛的分道与起终点"
+                },
+                {
+                  "id": "C-pe_api_v1759-197630",
+                  "name": "起跑信号的判断与快速反应",
+                  "platformCode": "C-pe_api_v1759-197630",
+                  "content": "赛跑以统一的起跑信号为准。看到旁边的人动了才跟着跑，每个人实际出发的时刻就可能不同。",
+                  "source": "智启 · C-pe_api_v1759-197630 · 活动定位",
+                  "mapName": "百米赛的起跑信号"
+                },
+                {
+                  "id": "C-pe_api_v1759-197614",
+                  "name": "加速跑的身体姿态与步幅变化",
+                  "platformCode": "C-pe_api_v1759-197614",
+                  "content": "从起跑到加速，身体逐渐抬起，每一步的距离也会变化。把连续几步的脚印标在图上，就能看到步长怎样改变。",
+                  "source": "智启 · C-pe_api_v1759-197614 · 活动定位",
+                  "mapName": "加速跑时的姿态和步长"
+                },
+                {
+                  "id": "C-pe_api_v1759-197626",
+                  "name": "步频与步幅的协调调节",
+                  "platformCode": "C-pe_api_v1759-197626",
+                  "content": "步频说的是一定时间内走了多少步，步幅说的是一步跨了多远。看跑速时，两者都要考虑。",
+                  "source": "智启 · C-pe_api_v1759-197626 · 活动定位",
+                  "mapName": "跑步的步频与步幅"
+                },
+                {
+                  "id": "C-pe_api_v1759-197609",
+                  "name": "100米跑的全程节奏分配",
+                  "platformCode": "C-pe_api_v1759-197609",
+                  "content": "起跑、加速、途中跑和冲刺连成一次百米跑。全程用时相同的两名同学，前后两段的快慢可能不同。",
+                  "source": "智启 · C-pe_api_v1759-197609 · 活动定位",
+                  "mapName": "百米跑的全程节奏"
+                },
+                {
+                  "id": "C-pe_api_v1759-197613",
+                  "name": "冲刺跑与安全过线",
+                  "platformCode": "C-pe_api_v1759-197613",
+                  "content": "判定到达终点，看躯干何时到达终点线靠近起点一侧边沿的竖直面。过线后还要留出减速的空间。",
+                  "source": "智启 · C-pe_api_v1759-197613 · 活动定位",
+                  "mapName": "百米赛怎样判定到达终点"
+                },
+                {
+                  "id": "C-pe_api_v1759-197618",
+                  "name": "变速跑的节奏切换",
+                  "platformCode": "C-pe_api_v1759-197618",
+                  "content": "按计划从快跑换到慢跑，再从慢跑换回快跑，速度随跑段改变。分段记录比一个总用时更能看清节奏。",
+                  "source": "智启 · C-pe_api_v1759-197618 · 活动定位"
+                },
+                {
+                  "id": "C-pe_api_v1759-197642",
+                  "name": "间歇跑的负荷与恢复",
+                  "platformCode": "C-pe_api_v1759-197642",
+                  "content": "间歇跑的记录中既有跑动的时间，也有两段跑之间的恢复时间。两份记录即便跑的距离相同，恢复时间也可能不同。",
+                  "source": "智启 · C-pe_api_v1759-197642 · 活动定位"
+                }
+              ]
+            },
+            {
+              "id": "pe7-track-long-jump",
+              "name": "蹲踞式跳远技术改进与比赛运用",
+              "points": [
+                {
+                  "id": "C-pe_api_v1759-197616",
+                  "name": "助跑步点的确定与校正",
+                  "platformCode": "C-pe_api_v1759-197616",
+                  "content": "跳远的助跑起点可以用标记记下来。对照几次起跳脚落下的位置，才看得出起点是否需要调整。",
+                  "source": "智启 · C-pe_api_v1759-197616 · 活动定位",
+                  "mapName": "跳远助跑的起点标记"
+                },
+                {
+                  "id": "C-pe_api_v1759-197637",
+                  "name": "踏板起跳的有效与犯规判断",
+                  "platformCode": "C-pe_api_v1759-197637",
+                  "content": "标准比赛中，起跳脚离地前，脚或鞋的前端越过起跳线所在的竖直面，就算这次试跳犯规。",
+                  "source": "智启 · C-pe_api_v1759-197637 · 活动定位",
+                  "mapName": "跳远起跳是否越线"
+                },
+                {
+                  "id": "C-pe_api_v1759-197634",
+                  "name": "跳远比赛规则与成绩测量",
+                  "platformCode": "C-pe_api_v1759-197634",
+                  "content": "有效试跳要从沙坑中离起跳线最近的身体落痕，沿垂直方向量到起跳线或它的延长线。",
+                  "source": "智启 · C-pe_api_v1759-197634 · 活动定位",
+                  "mapName": "跳远成绩怎么量"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pe8-rj",
+      "name": "人教版体育与健康八年级全一册（版本对照）",
+      "subject": "pe",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "label": "章课待核",
+          "name": null,
+          "coverage": "与华东师大版分册记录。智启缺少章课定位，暂按主题整理，学校用书待核。",
+          "lessons": [
+            {
+              "id": "pe8-rj-load",
+              "name": "运动负荷监测（主题）",
+              "points": [
+                {
+                  "id": "ZJY-979-041",
+                  "name": "运动负荷管理",
+                  "platformCode": "ZJY-979-041",
+                  "content": "同一段运动，可以记录心率、呼吸的变化，也可以记下自己感觉有多吃力。这些记录各自反映身体反应的一部分。",
+                  "source": "智启 · ZJY-979-041 · 课时待核"
+                },
+                {
+                  "id": "ZJY-979-042",
+                  "name": "心率",
+                  "platformCode": "ZJY-979-042",
+                  "content": "心率指心脏每分钟跳动的次数。运动时心跳通常加快，运动结束后还会逐渐变化。",
+                  "source": "智启 · ZJY-979-042 · 课时待核"
+                },
+                {
+                  "id": "ZJY-979-046",
+                  "name": "主观用力感觉监控",
+                  "platformCode": "ZJY-979-046",
+                  "content": "“轻松”“有点累”“很吃力”描写自己的感受。即使跑了相同的路程，两个人的感受也可能不同。",
+                  "source": "智启 · ZJY-979-046 · 课时待核",
+                  "mapName": "运动时感觉有多吃力"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labor8-sk",
+      "subject": "labor",
+      "name": "苏科版劳动八年级教师用书（推荐课程）",
+      "chapters": [
+        {
+          "number": "unplaced",
+          "name": null,
+          "coverage": "教师用书中的推荐活动，实际开课情况待核。",
+          "lessons": [
+            {
+              "id": "labor8-sk-package",
+              "name": "本土农产品加工 · 特产包装设计",
+              "points": [
+                {
+                  "id": "C-labor_api_v1798-200210",
+                  "name": "包装结构设计与草图绘制",
+                  "platformCode": "C-labor_api_v1798-200210",
+                  "content": "先量好要装的物品，考虑材料厚度和封口所需的余量。画出盒子各面的尺寸，在展开图上安排折线、封口和标签。",
+                  "source": "智启 · C-labor_api_v1798-200210 · 活动定位",
+                  "mapName": "包装盒的展开图与尺寸"
+                }
+              ]
+            }
+          ],
+          "label": "章课待核"
+        }
+      ]
+    },
+    {
+      "id": "art7a-ln",
+      "subject": "art",
+      "name": "岭南版美术七年级上册（版本对照）",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "创意新驿站",
+          "coverage": "与其他版本分列，学校用书待核。",
+          "lessons": [
+            {
+              "id": "art7a-ln-building",
+              "name": "第6课 都市公共建筑",
+              "points": [
+                {
+                  "id": "C-art_api_v1434-127605",
+                  "name": "纸材建筑模型的立体成形",
+                  "platformCode": "C-art_api_v1434-127605",
+                  "content": "一张纸板怎样变成一座小建筑？先认清折线和连接面，再通过折叠、插接或粘合把平面围成立体。",
+                  "source": "智启 · C-art_api_v1434-127605 · 活动定位",
+                  "mapName": "纸材建筑模型的立体成形"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
+    },
+    {
+      "id": "art8a-ln",
+      "subject": "art",
+      "name": "岭南版美术八年级上册（版本对照）",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "才艺创意见真我",
+          "coverage": "观察点、线和面在画面里各有什么作用。学校用书待核。",
+          "lessons": [
+            {
+              "id": "art8a-ln-black-white",
+              "name": "第3课 照变身黑白画",
+              "points": [
+                {
+                  "id": "C-art_api_v1436-127841",
+                  "name": "点线面的黑白表现",
+                  "platformCode": "C-art_api_v1436-127841",
+                  "content": "把一幅画概括成黑白两色，试着用点的疏密、线的走向、面的大小表现不同的物体。",
+                  "source": "智启 · C-art_api_v1436-127841 · 活动定位"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "name": "艺术与科技的交融",
+          "coverage": "从七年级做一座建筑的模型，走到用一组模型表现城市空间。学校用书待核。",
+          "lessons": [
+            {
+              "id": "art8a-ln-model",
+              "name": "第12课 青山绿水智慧城",
+              "points": [
+                {
+                  "id": "C-art_api_v1436-127904",
+                  "name": "纸立体模型的构成方法",
+                  "platformCode": "C-art_api_v1436-127904",
+                  "content": "把平面的纸折成不同的体块，再改变它们的大小、高低和间距，表现一座城市的空间。",
+                  "source": "智启 · C-art_api_v1436-127904 · 活动定位",
+                  "prerequisite": "C-art_api_v1434-127605"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unit": "单元"
     }
   ],
   "paths": [

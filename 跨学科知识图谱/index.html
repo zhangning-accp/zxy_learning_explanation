@@ -159,6 +159,7 @@
       <h2 id="details-heading" tabindex="-1" data-icon="stack">关系明细<span id="filter-status" role="status"></span></h2>
       <nav class="topics" aria-label="按主题找关系">
         <a href="#topic/geometry">几何</a>
+        <a href="#topic/track">运动场</a>
         <a href="#topic/temperature">温度</a>
         <a href="#topic/settlements">聚落</a>
         <a href="#topic/music">骨笛</a>
@@ -195,11 +196,59 @@
         </g>
       </svg>
       <div>
-        <h3>几何与坐标</h3>
-        <p>从数轴上的距离，到用坐标定位。现在收录了七上《绝对值》和七下《平面直角坐标系》里的相关内容。</p>
+        <h3>从几何图形到平面坐标</h3>
+        <p>看一看纸盒怎样展开，量一量两条线段有多长，再用角和方向画出学校的运动场。</p>
+        <a href="#books/math7a/06">七上第六章《几何图形初步》</a>
+        <a href="#topic/track">走进运动场</a>
         <a href="#explore/K64">去劳动课看看，图纸上的 (4, 3) 画在哪儿？</a>
       </div>
     </div>
+    <section class="field" aria-labelledby="field-title" hidden>
+      <div class="field-plan">
+        <svg viewBox="0 0 480 252" role="img" aria-label="运动场示意图，含两段直道、两段弯道、草坪和跳远沙坑，不按实际比例绘制">
+          <defs>
+            <pattern id="field-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+              <path d="M0 18V0H18" fill="none" stroke="#ffffff30"/>
+            </pattern>
+            <pattern id="field-grass" width="50" height="20" patternUnits="userSpaceOnUse">
+              <rect width="50" height="20" fill="#59c8a5"/><rect width="25" height="20" fill="#4dbd99"/>
+            </pattern>
+          </defs>
+          <rect width="480" height="252" fill="url(#field-grid)"/>
+          <g stroke="#fff7ed" stroke-width="1.1">
+            <rect x="45" y="24" width="390" height="184" rx="92" fill="#ec8965"/>
+            <g fill="none">
+              <rect x="52" y="31" width="376" height="170" rx="85"/>
+              <rect x="59" y="38" width="362" height="156" rx="78"/>
+              <rect x="66" y="45" width="348" height="142" rx="71"/>
+              <rect x="73" y="52" width="334" height="128" rx="64"/>
+            </g>
+            <rect x="80" y="59" width="320" height="114" rx="57" fill="url(#field-grass)"/>
+            <path d="M130 24v35m7-35v35m185 114v35m7-35v35"/>
+          </g>
+          <g fill="none" stroke="#edfff5" stroke-width="1.5">
+            <path d="M144 69H336V163H144ZM240 69v94m-96-71h28v48h-28m192 0h-28V92h28"/>
+            <circle cx="240" cy="116" r="17"/>
+            <path d="M26 52V24m-5 8 5-8 5 8"/>
+          </g>
+          <g fill="#def9ff" font-size="12" text-anchor="middle">
+            <text x="26" y="18">北</text><text x="56" y="235">场地示意图</text>
+          </g>
+          <path d="M115 230H330" stroke="#ee9470" stroke-width="10"/>
+          <path d="M288 225v10" stroke="white" stroke-width="4"/>
+          <rect x="330" y="221" width="78" height="18" rx="2" fill="#ffd79a" stroke="white"/>
+        </svg>
+        <button type="button" data-edge="K239">比例尺</button>
+        <button type="button" data-edge="K236">跑一圈</button>
+        <button type="button" data-edge="K280">呼吸</button>
+        <button type="button" data-edge="K238">跳远</button>
+      </div>
+      <div class="field-info">
+        <h3 id="field-title">学校的运动场是怎么设计出来的？</h3>
+        <p>点图上的标签换个问题，选一门学科开始探索。</p>
+        <div id="field-question" aria-live="polite"></div>
+      </div>
+    </section>
     <p class="no-relations" hidden></p>
     <div class="list" role="region" aria-labelledby="details-heading">
       <table role="table">

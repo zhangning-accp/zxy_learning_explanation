@@ -65,6 +65,7 @@ export function setupFilters(exploreHref, suggest) {
     }
     document.querySelector(".geometry-intro").hidden = query !== "几何" || !!types.value ||
       !!second || (first && first !== "math");
+    document.querySelector(".field").hidden = query !== "运动场" || !!types.value || !!first;
     let count = 0;
     for (const [row, text] of searchable) {
       const matches = (!types.value || row.dataset.type === types.value)

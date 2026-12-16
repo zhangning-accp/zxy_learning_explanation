@@ -898,11 +898,175 @@
                   "source": "智启 · C-MATH7A-40246 · 第 00001 段",
                   "prerequisite": "C-MATH7A-40241",
                   "mapName": "列代数式表示数量关系"
+                },
+                {
+                  "id": "C-MATH7A-40247",
+                  "name": "常见数量关系的代数表达",
+                  "platformCode": "C-MATH7A-40247",
+                  "content": "每套材料有 3 张纸，领 n 套就有 3n 张。这里的 3 表示每套的张数，n 表示套数。",
+                  "source": "智启 · C-MATH7A-40247 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "每组多少，一共多少"
+                },
+                {
+                  "id": "C-MATH7A-40248",
+                  "name": "学生能从实际问题中提取数量关系",
+                  "platformCode": "C-MATH7A-40248",
+                  "content": "读到一组数据，先问要求哪一个量。一盒笔有 x 支，拿走 y 支，剩下 x − y 支。每支多少钱用不上。",
+                  "source": "智启 · C-MATH7A-40248 · 第 00003 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "找出真正要用的量"
+                },
+                {
+                  "id": "C-MATH7A-40249",
+                  "name": "学生能处理含多步运算和多个字母的列式问题",
+                  "platformCode": "C-MATH7A-40249",
+                  "content": "把 a 张纸留出 b 张，其余平均分给 n 个小组。先算剩下多少，再除以组数，每组分到 (a − b) ÷ n 张。",
+                  "source": "智启 · C-MATH7A-40249 · 第 00004 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "多步问题怎样列式"
+                },
+                {
+                  "id": "C-MATH7A-40250",
+                  "name": "学生能比较不同代数式的意义差异",
+                  "platformCode": "C-MATH7A-40250",
+                  "content": "两支队伍各有 x 人。如果每队各增加 1 人，总人数是 2(x + 1)。如果两队合起来只增加 1 人，总人数是 2x + 1。",
+                  "source": "智启 · C-MATH7A-40250 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "读出两个式子的区别"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-01-01-03",
+              "name": "反比例关系",
+              "points": [
+                {
+                  "id": "C-MATH7A-40251",
+                  "name": "反比例关系的定义",
+                  "platformCode": "C-MATH7A-40251",
+                  "content": "两个正量一起变化，如果它们的乘积始终相同，就说它们成反比例。比如平分同一块蛋糕，人数变成两倍，每人分到的份额就减半。",
+                  "source": "智启 · C-MATH7A-40251 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40246",
+                  "mapName": "什么量成反比例"
+                },
+                {
+                  "id": "C-MATH7A-40252",
+                  "name": "反比例关系的代数表示",
+                  "platformCode": "C-MATH7A-40252",
+                  "content": "用 x 和 y 表示两个正量，乘积固定为 k，可以写成 xy = k。已知 x 时，就用 k ÷ x 求 y。",
+                  "source": "智启 · C-MATH7A-40252 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40246",
+                  "mapName": "把固定的乘积写出来"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-02-01-01",
+              "name": "代数式的值",
+              "points": [
+                {
+                  "id": "C-MATH7A-40256",
+                  "name": "代数式的值的定义",
+                  "platformCode": "C-MATH7A-40256",
+                  "content": "每张票 8 元，买 n 张要 8n 元。买 3 张时，8n 的值是 24。换成 5 张时，同一个式子的值就变成了 40。",
+                  "source": "智启 · C-MATH7A-40256 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "代数式的值"
+                },
+                {
+                  "id": "C-MATH7A-40257",
+                  "name": "求代数式的值的基本步骤",
+                  "platformCode": "C-MATH7A-40257",
+                  "content": "先把每个字母换成给定的数，再按运算顺序计算。比如当 x = −3 时，x² + 1 要写成 (−3)² + 1，结果是 10。",
+                  "source": "智启 · C-MATH7A-40257 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "把数代进去怎么算"
+                },
+                {
+                  "id": "C-MATH7A-40260",
+                  "name": "学生能在购物、行程等实际问题中先列代数式再代入具体数值求解",
+                  "platformCode": "C-MATH7A-40260",
+                  "content": "骑车每分钟行 v 米，按这个速度骑 t 分钟，路程是 vt 米。每分钟行 200 米，骑 5 分钟，就行了 1000 米。",
+                  "source": "智启 · C-MATH7A-40260 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "先列式，再放进具体的数"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-02-01-02",
+              "name": "利用公式求代数式的值",
+              "points": [
+                {
+                  "id": "C-MATH7A-40261",
+                  "name": "公式作为特殊代数式的认识",
+                  "platformCode": "C-MATH7A-40261",
+                  "content": "在长方形面积公式 S = ab 里，a 和 b 表示长和宽。右边的 ab 是代数式，等号把它和左边的面积 S 联系起来。",
+                  "source": "智启 · C-MATH7A-40261 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40256",
+                  "mapName": "公式里的代数式"
+                },
+                {
+                  "id": "C-MATH7A-40264",
+                  "name": "学生能将给定数值代入含有圆周率π等常量的公式中正确计算",
+                  "platformCode": "C-MATH7A-40264",
+                  "content": "圆的周长 C = 2πr。把半径 r 换成 5 厘米，π 取近似值 3.14，周长约为 31.4 厘米。换一个圆，半径会变，π 不变。",
+                  "source": "智启 · C-MATH7A-40264 · 第 00004 段",
+                  "prerequisite": "C-MATH7A-40256",
+                  "mapName": "公式里的圆周率"
+                },
+                {
+                  "id": "C-MATH7A-40265",
+                  "name": "学生能综合运用多个公式解决复合图形问题",
+                  "platformCode": "C-MATH7A-40265",
+                  "content": "一张长方形纸片长 8 厘米、宽 5 厘米。剪掉一个边长 2 厘米的正方形角，剩下面积是 8 × 5 − 2² = 36 平方厘米。",
+                  "source": "智启 · C-MATH7A-40265 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40256",
+                  "mapName": "把复杂图形拆开算"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-03-03-00-01",
+              "name": "数学活动：拼图规律与密码探究",
+              "points": [
+                {
+                  "id": "C-MATH7A-40266",
+                  "name": "从图形变化规律中归纳代数式",
+                  "platformCode": "C-MATH7A-40266",
+                  "content": "把一样大的正方形排成一行，相邻的两个共用一条边。第一个有 4 条边，以后每添一个只多 3 条。排 n 个，一共要画 4 + 3(n − 1) 条单位线段。",
+                  "source": "智启 · C-MATH7A-40266 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "从图形规律写出式子"
+                },
+                {
+                  "id": "C-MATH7A-40267",
+                  "name": "代数式在编码解码中的应用",
+                  "platformCode": "C-MATH7A-40267",
+                  "content": "给每页 10 个格子，从第 1 页第 1 格开始连续编号。第 p 页第 n 格的号码是 10(p − 1) + n。比如 23 号就在第 3 页第 3 格。",
+                  "source": "智启 · C-MATH7A-40267 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "把编号读回原来的信息"
+                },
+                {
+                  "id": "C-MATH7A-40270",
+                  "name": "学生能在小组合作中设计简单的数学编码规则",
+                  "platformCode": "C-MATH7A-40270",
+                  "content": "小组给座位编号码。先定每排最多几人，再约定怎样从排号和座号算出编号。互换规则试一试，有没有两个人拿到同一个号？",
+                  "source": "智启 · C-MATH7A-40270 · 第 00005 段",
+                  "prerequisite": "C-MATH7A-40241",
+                  "mapName": "设计不重复的编号"
                 }
               ]
             }
           ],
-          "coverage": "先取与化学溶液有关的两个知识点。智启把教材 3.1 拆为多个学习任务。"
+          "coverage": "3.1 学习怎样用字母表示数量关系，包括两个量的乘积固定时怎样列式。3.2 学习把数代入式子和公式。章末还有找规律和编号码的活动。这里按学习任务拆分，具体课次和学校用书待核对。",
+          "directorySources": [
+            "https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/A06/202506/W020250624684887950733.pdf#page=125",
+            "https://www.wulouai.com/courseDetail/53070",
+            "https://zy.21cnjy.com/21176127"
+          ]
         },
         {
           "number": "06",
@@ -1634,6 +1798,108 @@
                   "platformCode": "C-PHY8A-031",
                   "content": "在入射点作一条垂直于反射面的直线，叫作法线。入射光线、反射光线与法线在同一平面内，两条光线分居法线两侧。反射角等于入射角，两个角都从法线量起。",
                   "source": "智启 · C-PHY8A-031"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-refraction",
+              "name": "光的折射",
+              "points": [
+                {
+                  "id": "C-PHY8A-033",
+                  "name": "光的折射",
+                  "platformCode": "C-PHY8A-033",
+                  "content": "光从空气斜着射入水中，进入水后一般会改变方向。把光原来的路线向前延长，就能看出它在水面处偏了多少。",
+                  "source": "智启 · C-PHY8A-033 · PHY8A-04-036"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "05",
+          "name": "透镜及其应用",
+          "coverage": "从平行光经过透镜后的走向，到显微镜里的倒像，再看眼睛怎样把光聚到视网膜上。",
+          "lessons": [
+            {
+              "id": "phy8a-lenses",
+              "name": "透镜",
+              "points": [
+                {
+                  "id": "C-PHY8A-035",
+                  "name": "透镜",
+                  "platformCode": "C-PHY8A-035",
+                  "content": "光穿过透明镜片时会发生折射。透镜利用这种现象改变一束光的走向。显微镜的镜头里也有透镜。",
+                  "source": "智启 · C-PHY8A-035 · PHY8A-05-040",
+                  "prerequisite": "C-PHY8A-033"
+                },
+                {
+                  "id": "C-PHY8A-036",
+                  "name": "凸透镜",
+                  "platformCode": "C-PHY8A-036",
+                  "content": "把常见的玻璃凸透镜放在空气中看，它中间厚、边缘薄，能使平行光束会聚。",
+                  "source": "智启 · C-PHY8A-036 · PHY8A-05-041"
+                },
+                {
+                  "id": "C-PHY8A-037",
+                  "name": "凹透镜",
+                  "platformCode": "C-PHY8A-037",
+                  "content": "常见的玻璃凹透镜中间薄、边缘厚。在空气中，平行光束穿过它后向外散开。",
+                  "source": "智启 · C-PHY8A-037 · PHY8A-05-042"
+                },
+                {
+                  "id": "C-PHY8A-038",
+                  "name": "焦点",
+                  "platformCode": "C-PHY8A-038",
+                  "content": "在凸透镜的光路图上，平行于主光轴的光通过透镜后会聚在焦点。焦点到光心的距离叫焦距，常用字母 f 表示。",
+                  "source": "智启 · C-PHY8A-038 · PHY8A-05-043"
+                }
+              ]
+            },
+            {
+              "id": "phy8a-lens-imaging",
+              "name": "凸透镜成像的规律",
+              "points": [
+                {
+                  "id": "C-PHY8A-039",
+                  "name": "凸透镜成像规律",
+                  "platformCode": "C-PHY8A-039",
+                  "content": "移动物体，观察像的大小、正倒和虚实。物体离凸透镜的距离在一倍和二倍焦距之间时，光屏上能接到倒立、放大的实像。移到一倍焦距以内，透过透镜能看到正立、放大的虚像。",
+                  "source": "智启 · C-PHY8A-039 · PHY8A-05-044",
+                  "prerequisites": [
+                    "C-PHY8A-002",
+                    "C-PHY8A-036",
+                    "C-PHY8A-038"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy8a-eye-glasses",
+              "name": "眼睛和眼镜",
+              "points": [
+                {
+                  "id": "C-PHY8A-040",
+                  "name": "眼睛成像",
+                  "platformCode": "C-PHY8A-040",
+                  "content": "看清一个字时，从字上反射来的光经过角膜和晶状体的共同作用，在视网膜上形成清晰的像。",
+                  "source": "智启 · C-PHY8A-040 · PHY8A-05-045"
+                },
+                {
+                  "id": "C-PHY8A-041",
+                  "name": "近视眼矫正",
+                  "platformCode": "C-PHY8A-041",
+                  "content": "用光路图看近视眼的成像。看远处时，光会聚在视网膜前。图中加入合适的凹透镜，光先发散一些，再经眼睛会聚到视网膜上。",
+                  "source": "智启 · C-PHY8A-041 · PHY8A-05-046",
+                  "prerequisite": "C-PHY8A-040"
+                },
+                {
+                  "id": "C-PHY8A-042",
+                  "name": "远视眼矫正",
+                  "platformCode": "C-PHY8A-042",
+                  "content": "用光路图看远视眼的成像。看近处而调节不足时，光的会聚位置在视网膜后。图中加入合适的凸透镜，可使光提前会聚到视网膜上。",
+                  "source": "智启 · C-PHY8A-042 · PHY8A-05-047",
+                  "prerequisite": "C-PHY8A-040"
                 }
               ]
             }
@@ -2486,9 +2752,88 @@
           "coverage": "从社会变革、不同学派的主张和出土实物看夏商周时期。第 7 课选录孔子与百家争鸣。",
           "lessons": [
             {
+              "id": "hist7a-dynasties",
+              "name": "第4课 夏商西周王朝的更替",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7a-128114",
+                  "name": "夏朝的建立",
+                  "platformCode": "C-hist_tb_63_7a-128114",
+                  "content": "古代文献记述禹建立夏，后来由儿子启继位。和传说中推举首领的禅让相比，王位开始在家族中传承。河南偃师二里头遗址发现了宫殿建筑、居住区和手工业作坊，为研究夏时期的社会提供了线索。",
+                  "source": "智启 · C-hist_tb_63_7a-128114 · 活动定位",
+                  "mapName": "夏的建立与二里头遗址",
+                  "prerequisite": "C-hist_tb_63_7a-128113"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128115",
+                  "name": "商朝的统治",
+                  "platformCode": "C-hist_tb_63_7a-128115",
+                  "content": "约公元前 1600 年，汤灭夏，建立商朝。商朝发展农业、手工业和商业。后来，商王盘庚把都城迁到殷。商朝建立和迁都发生在不同的时间。",
+                  "source": "智启 · C-hist_tb_63_7a-128115 · 活动定位",
+                  "mapName": "商朝建立与盘庚迁殷"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128116",
+                  "name": "西周的兴衰",
+                  "platformCode": "C-hist_tb_63_7a-128116",
+                  "content": "周武王灭商，建立周朝，定都镐京，史称西周。周王把宗亲、功臣等分封到各地，诸侯管理当地的土地和人民，也要服从周王的命令、缴纳贡品。公元前 771 年，西周灭亡。",
+                  "source": "智启 · C-hist_tb_63_7a-128116 · 活动定位",
+                  "mapName": "西周的建立与分封制"
+                }
+              ]
+            },
+            {
+              "id": "hist7a-spring-autumn",
+              "name": "第5课 动荡变化中的春秋时期",
+              "points": [
+                {
+                  "id": "C-hist_tb_63_7a-128117",
+                  "name": "政治变化",
+                  "platformCode": "C-hist_tb_63_7a-128117",
+                  "content": "周平王把都城从镐京东迁到洛邑，东周开始。东周前期称为春秋时期。周王室直接管辖的地区缩小，一些诸侯不再按时朝见、纳贡。强大的诸侯国竞相争夺霸主地位。",
+                  "source": "智启 · C-hist_tb_63_7a-128117 · 活动定位",
+                  "mapName": "平王东迁与诸侯争霸",
+                  "prerequisite": "C-hist_tb_63_7a-128116"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128118",
+                  "name": "民族交流",
+                  "platformCode": "C-hist_tb_63_7a-128118",
+                  "content": "春秋时期，各族之间的贸易、人才往来和通婚日渐频繁。人们在交往中增进了解，为华夏认同的形成创造了条件。",
+                  "source": "智启 · C-hist_tb_63_7a-128118 · 活动定位",
+                  "mapName": "春秋时期各族的往来"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128119",
+                  "name": "经济发展",
+                  "platformCode": "C-hist_tb_63_7a-128119",
+                  "content": "春秋时期，人们开始使用铁制农具和牛耕，能更细致地耕作。手工业分工逐渐细化，冶铁、纺织、煮盐等行业有了发展，商品交易也日渐活跃。",
+                  "source": "智启 · C-hist_tb_63_7a-128119 · 活动定位",
+                  "mapName": "春秋时期的耕作与手工业"
+                }
+              ]
+            },
+            {
               "id": "hist7a-reform",
               "name": "第6课 战国时期的社会变革",
               "points": [
+                {
+                  "id": "C-hist_tb_63_7a-128120",
+                  "name": "政治变化",
+                  "platformCode": "C-hist_tb_63_7a-128120",
+                  "content": "东周后期称为战国时期。齐、楚、秦、燕、赵、魏、韩是其中七个强国，合称战国七雄。各国的争夺从春秋时期的争霸逐渐转向兼并，疆域也随之变化。",
+                  "source": "智启 · C-hist_tb_63_7a-128120 · 活动定位",
+                  "mapName": "战国七雄与诸侯兼并"
+                },
+                {
+                  "id": "C-hist_tb_63_7a-128121",
+                  "name": "社会变革",
+                  "platformCode": "C-hist_tb_63_7a-128121",
+                  "content": "战国时期，铁制农具和牛耕进一步推广。各国纷纷变法，谋求富强。秦孝公支持商鞅变法，推行县制、奖励耕织，在秦国统一度量衡。后来秦朝在全国推行统一标准，范围更大。",
+                  "source": "智启 · C-hist_tb_63_7a-128121 · 活动定位",
+                  "mapName": "商鞅变法与秦国的度量衡",
+                  "prerequisite": "C-hist_tb_63_7a-128119"
+                },
                 {
                   "id": "C-hist_tb_63_7a-128122",
                   "name": "经济发展",
@@ -2564,14 +2909,16 @@
                   "name": "秦朝的建立",
                   "platformCode": "C-hist_tb_63_7a-128130",
                   "content": "公元前 221 年，嬴政完成统一，建立秦朝，定都咸阳。",
-                  "source": "智启 · C-hist_tb_63_7a-128130"
+                  "source": "智启 · C-hist_tb_63_7a-128130",
+                  "prerequisite": "C-hist_tb_63_7a-128121"
                 },
                 {
                   "id": "hist-standards",
                   "name": "秦始皇巩固统一的措施",
                   "platformCode": "C-hist_tb_63_7a-128131",
                   "content": "秦朝统一文字、货币和度量衡等。度量衡分别涉及长度、容量和重量的标准。",
-                  "source": "智启 · C-hist_tb_63_7a-128131"
+                  "source": "智启 · C-hist_tb_63_7a-128131",
+                  "prerequisite": "C-hist_tb_63_7a-128116"
                 }
               ]
             },

@@ -1069,6 +1069,214 @@
           ]
         },
         {
+          "number": "04",
+          "name": "整式的加减",
+          "coverage": "先看 4.1 单项式、多项式，再试 4.2 的一部分，看看哪些项能合并。后面的去括号、整式加减等内容还没收全。",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-04-01-01-01",
+              "name": "单项式",
+              "points": [
+                {
+                  "id": "C-MATH7A-40275",
+                  "name": "单项式的定义",
+                  "platformCode": "C-MATH7A-40275",
+                  "content": "一个数或一个字母，或把数和字母相乘得到的式子，都可以是单项式。比如 7、a、3ab 和 −x²。把 3ab 写成 3a + b，结构就变了。",
+                  "source": "智启 · C-MATH7A-40275 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40241"
+                },
+                {
+                  "id": "C-MATH7A-40276",
+                  "name": "单项式的系数与次数",
+                  "platformCode": "C-MATH7A-40276",
+                  "content": "单项式里的数字因数是系数，所有字母的指数之和是次数。在 −3ab² 中，系数是 −3，次数是 1 + 2 = 3。",
+                  "source": "智启 · C-MATH7A-40276 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40241"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-04-01-01-02",
+              "name": "多项式与整式",
+              "points": [
+                {
+                  "id": "C-MATH7A-40280",
+                  "name": "多项式的定义",
+                  "platformCode": "C-MATH7A-40280",
+                  "content": "几个单项式的和叫作多项式。例如 3x² − 2x + 1 有三项，分别是 3x²、−2x 和 1。分项时，减号跟着后面那项走。单项式与多项式统称整式。",
+                  "source": "智启 · C-MATH7A-40280 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40275"
+                },
+                {
+                  "id": "C-MATH7A-40281",
+                  "name": "多项式的次数",
+                  "platformCode": "C-MATH7A-40281",
+                  "content": "各项中最高的次数，就是多项式的次数。多项式 2a²b + 5a − 1 的第一项次数是 3，整个多项式就是三次的。",
+                  "source": "智启 · C-MATH7A-40281 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40275"
+                },
+                {
+                  "id": "C-MATH7A-40284",
+                  "name": "学生能从实际问题中列出多项式",
+                  "platformCode": "C-MATH7A-40284",
+                  "content": "每面小旗用 2 张纸，每张卡片用 1 张纸。做 x 面小旗和 y 张卡片，共要 (2x + y) 张纸。先弄清每一项分别数什么。",
+                  "source": "智启 · C-MATH7A-40284 · 第 00005 段",
+                  "mapName": "把几部分写成一个式子",
+                  "prerequisite": "C-MATH7A-40275"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-04-02-01-01",
+              "name": "同类项与合并同类项",
+              "points": [
+                {
+                  "id": "C-MATH7A-40285",
+                  "name": "同类项的定义",
+                  "platformCode": "C-MATH7A-40285",
+                  "content": "所含字母相同、相同字母的指数也分别相同的项，叫作同类项。3ab 和 −2ba 是同类项，3ab 和 3a²b 则不能直接合并。",
+                  "source": "智启 · C-MATH7A-40285 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40280"
+                },
+                {
+                  "id": "C-MATH7A-40286",
+                  "name": "合并同类项的法则",
+                  "platformCode": "C-MATH7A-40286",
+                  "content": "3x + 2x = (3 + 2)x = 5x。合并同类项时，把系数相加，字母和相应的指数保持不变。",
+                  "source": "智启 · C-MATH7A-40286 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40280"
+                }
+              ]
+            }
+          ],
+          "directorySources": [
+            "https://www.wulouai.com/courseDetail/53070"
+          ]
+        },
+        {
+          "number": "05",
+          "name": "一元一次方程",
+          "coverage": "先看 5.1 的方程、方程的解和等式的性质。这里按学习任务拆开，后面解方程的其他方法和专题应用还待补。",
+          "lessons": [
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-05-01-01-01",
+              "name": "方程的概念与列方程",
+              "points": [
+                {
+                  "id": "C-MATH7A-40317",
+                  "name": "方程的定义",
+                  "platformCode": "C-MATH7A-40317",
+                  "content": "含有未知数的等式叫作方程。3x 只是一个式子，3 × 4 = 12 是一个没有未知数的等式。把每盒未知的支数记作 x，写成 3x = 12，就有了方程。",
+                  "source": "智启 · C-MATH7A-40317 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40241"
+                },
+                {
+                  "id": "C-MATH7A-40318",
+                  "name": "根据实际问题中的相等关系列方程的方法",
+                  "platformCode": "C-MATH7A-40318",
+                  "content": "同样的 4 盒铅笔，另有 3 支散装的，合起来 31 支。设每盒 x 支。4x + 3 和 31 数的都是全部铅笔，所以可以写 4x + 3 = 31。",
+                  "source": "智启 · C-MATH7A-40318 · 第 00002 段",
+                  "mapName": "按相等关系列方程",
+                  "prerequisite": "C-MATH7A-40241"
+                },
+                {
+                  "id": "C-MATH7A-40320",
+                  "name": "学生能从实际问题中找出相等关系",
+                  "platformCode": "C-MATH7A-40320",
+                  "content": "准备给一袋糖称重，先把袋子和糖一起称，再把空袋称一遍。装着糖的袋子总质量，等于空袋质量加糖的质量。两次称量要用同一个袋子。",
+                  "source": "智启 · C-MATH7A-40320 · 第 00004 段",
+                  "mapName": "找出哪两个量相等",
+                  "prerequisite": "C-MATH7A-40241"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-05-01-01-02",
+              "name": "方程的解与一元一次方程",
+              "points": [
+                {
+                  "id": "C-MATH7A-40322",
+                  "name": "方程的解的定义",
+                  "platformCode": "C-MATH7A-40322",
+                  "content": "能使方程左右两边相等的未知数的值，叫作方程的解。例如把 5 代入 2x + 1 = 11，左边正好是 11，所以 5 是这个方程的解。",
+                  "source": "智启 · C-MATH7A-40322 · 第 00001 段",
+                  "prerequisite": "C-MATH7A-40317"
+                },
+                {
+                  "id": "C-MATH7A-40323",
+                  "name": "一元一次方程的定义",
+                  "platformCode": "C-MATH7A-40323",
+                  "content": "只含一个未知数，等号两边都是整式，整理后可写成 ax = b（a、b 是已知数，a ≠ 0），这样的方程叫作一元一次方程。3x + 2 = 8 符合，x² = 8 不符合。",
+                  "source": "智启 · C-MATH7A-40323 · 第 00002 段",
+                  "prerequisites": [
+                    "C-MATH7A-40281",
+                    "C-MATH7A-40317"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-05-01-02-01",
+              "name": "等式的性质",
+              "points": [
+                {
+                  "id": "C-MATH7A-40327",
+                  "name": "等式的性质1",
+                  "platformCode": "C-MATH7A-40327",
+                  "content": "等式的两边加上或减去同一个数或同一个式子，结果仍相等。比如 x + 4 = 9，两边都减去 4，就得到 x = 5。",
+                  "source": "智启 · C-MATH7A-40327 · 第 00001 段",
+                  "mapName": "等式两边同加或同减",
+                  "prerequisite": "C-MATH7A-40322"
+                },
+                {
+                  "id": "C-MATH7A-40328",
+                  "name": "等式的性质2",
+                  "platformCode": "C-MATH7A-40328",
+                  "content": "等式两边乘同一个数，或除以同一个非零的数，结果仍相等。5x = 20，两边都除以 5，得到 x = 4。不能除以 0。",
+                  "source": "智启 · C-MATH7A-40328 · 第 00002 段",
+                  "mapName": "等式两边同乘或同除",
+                  "prerequisite": "C-MATH7A-40322"
+                }
+              ]
+            },
+            {
+              "id": "RJ-SX-NJ13-SC-2024-AA-05-01-02-02",
+              "name": "利用等式的性质解方程",
+              "points": [
+                {
+                  "id": "C-MATH7A-40332",
+                  "name": "利用等式性质将方程转化为x=m形式的方法",
+                  "platformCode": "C-MATH7A-40332",
+                  "content": "从 3x + 2 = 14 开始，两边同减 2，得到 3x = 12。再同除以 3，得到 x = 4。每一步都对等式两边做了同样的运算。",
+                  "source": "智启 · C-MATH7A-40332 · 第 00001 段",
+                  "mapName": "让等号一边只剩 x",
+                  "prerequisite": "C-MATH7A-40327"
+                },
+                {
+                  "id": "C-MATH7A-40333",
+                  "name": "解方程后的检验方法",
+                  "platformCode": "C-MATH7A-40333",
+                  "content": "验算得到的 x 时，放回原方程，分别算左边和右边。还要回到题目检查单位和范围，比如装满一袋的铅笔支数不能是小数。",
+                  "source": "智启 · C-MATH7A-40333 · 第 00002 段",
+                  "prerequisite": "C-MATH7A-40327"
+                },
+                {
+                  "id": "C-MATH7A-40335",
+                  "name": "学生能对含有分数系数或常数的简单方程运用等式性质求解",
+                  "platformCode": "C-MATH7A-40335",
+                  "content": "如果 x 的一半再加 1 等于 4，先把等式两边同时减去 1，得到 x/2 = 3。再同乘 2，得到 x = 6。",
+                  "source": "智启 · C-MATH7A-40335 · 第 00004 段",
+                  "mapName": "遇到分数系数怎么办",
+                  "prerequisite": "C-MATH7A-40327"
+                }
+              ]
+            }
+          ],
+          "directorySources": [
+            "https://www.wulouai.com/courseDetail/53070"
+          ]
+        },
+        {
           "number": "06",
           "name": "几何图形初步",
           "topics": [

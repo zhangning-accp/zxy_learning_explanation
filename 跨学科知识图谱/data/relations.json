@@ -3816,6 +3816,104 @@
         "K361"
       ],
       "idea": "两份材料各拿走 5 克，质量还相等。把盐放进水里再也看不见盐粒，能不能也在秤上的读数里减去盐的质量？"
+    },
+    {
+      "relations": [
+        "K675",
+        "K676"
+      ],
+      "idea": "这次一月的连线，两地钟表相差 8 小时，通话却只持续了 20 分钟。把接通和挂断都换成同一座城市的时间，再算相隔多久。"
+    },
+    {
+      "relations": [
+        "K675",
+        "K474"
+      ],
+      "idea": "先看经度，能估计两地太阳先后到达当地正午位置要隔多久。想约一次通话，还得查当天两地的钟怎么拨。"
+    },
+    {
+      "relations": [
+        "K677",
+        "K515"
+      ],
+      "idea": "给两个故事人物各画一条时间线，选同一个起点，每格都表示相同的时长。把通话接通的那一刻上下对齐，就能看清两边同时在做什么。"
+    },
+    {
+      "relations": [
+        "K678",
+        "K275"
+      ],
+      "idea": "给跳远助跑示意图配英文。从起跳线往助跑起点的方向量出距离，再画出起点标记。哪一步用 measure，哪一步用 draw？"
+    },
+    {
+      "relations": [
+        "K679",
+        "K482"
+      ],
+      "idea": "从一句熟悉的英语出发，换掉人物和动作，试着说出新画面。回头看原来的句子，你发现哪些地方要跟着变？"
+    },
+    {
+      "relations": [
+        "K681",
+        "K511"
+      ],
+      "idea": "一句“我来摆碗筷吧”，把关心变成动作。读故事也可以从人物做了哪些小事，看见他怎样关心家人。"
+    },
+    {
+      "relations": [
+        "K682",
+        "K467"
+      ],
+      "idea": "两组同学用英文做校园开花实况报道。先约好都写清地点、时间和看的是哪棵树，才分得清两份消息是不是在说同一棵。"
+    },
+    {
+      "relations": [
+        "K683",
+        "K151"
+      ],
+      "idea": "给外地朋友介绍家乡，从自家的餐桌和房屋说起。多去几家看看，你会发现同一座城里也有不同的生活方式。"
+    },
+    {
+      "relations": [
+        "K684",
+        "K99"
+      ],
+      "idea": "读到 often 先想想“经常”要靠什么来证明。眼下的一场雨有照片，许多年六月常不常下雨，要去找历年记录。"
+    },
+    {
+      "relations": [
+        "K685",
+        "K633"
+      ],
+      "idea": "一段英文视频能告诉你谷雨这天茶园里有阳光。想知道你家花盆里的豆种能不能发芽，还得看看土里的水分、温度和空气。"
+    },
+    {
+      "relations": [
+        "K685",
+        "K634"
+      ],
+      "idea": "用英语介绍谷雨，别把节气名说成当天在下雨。把农谚写进班级通知，也要留住“前后”这两个字。"
+    },
+    {
+      "relations": [
+        "K686",
+        "K687"
+      ],
+      "idea": "英文消息里，Great 能读出盼雨的心情。要看雨下了多少，就得换个线索，去找标着毫米的降水记录。"
+    },
+    {
+      "relations": [
+        "K687",
+        "K104"
+      ],
+      "idea": "给英文天气短文配一张图。写的是雨量，柱子就标毫米。想改成雨天数，要另找按天数统计的数据。"
+    },
+    {
+      "relations": [
+        "K680",
+        "K688"
+      ],
+      "idea": "小组说“大家在忙”，你还想知道谁在画地图。把追问改成 “Who is drawing the map?” 听完回答，既能补上小报里的细节，也能核对眼前的分工。"
     }
   ],
   "groups": [
@@ -16027,6 +16125,323 @@
         "盐水",
         "配料",
         "方程"
+      ]
+    },
+    {
+      "id": "K675",
+      "group": "g5",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-011"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58071"
+      },
+      "type": "工具迁移",
+      "question": "一月的一次连线，香港同学说 “It’s four in the afternoon.” 伦敦同学却说 “It’s eight in the morning.” 谁的钟慢了？",
+      "explanation": "两只钟都可能走得准。一月，伦敦用格林尼治时间，香港的钟比它快 8 小时。香港的下午 4 点减去 8 小时，正是伦敦的早上 8 点。两人说的 now 是同一刻。到了英国夏令时，得重新查时差。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "时差",
+        "时区",
+        "香港",
+        "伦敦"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K676",
+      "group": "g4",
+      "a": {
+        "subject": "phy",
+        "pointId": "C-PHY8A-003"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58071"
+      },
+      "type": "工具迁移",
+      "question": "一月，香港的钟显示下午 4 点时接通，伦敦的钟显示早上 8 点 20 分时挂断。这通电话聊了多久？",
+      "explanation": "先把接通和挂断都记在伦敦的钟上。香港下午 4 点接通，相当于伦敦同一天早上 8 点。到早上 8 点 20 分挂断，过了 20 分钟。通话时长要用同一套时间来算。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "时间",
+        "时差",
+        "计时"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K677",
+      "group": "g4",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1617-169706"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58072"
+      },
+      "type": "工具迁移",
+      "question": "英文连线小报先写伦敦同学在吃早饭，再写香港同学在下棋。下棋就一定发生得晚一些吗？",
+      "explanation": "假如读到 “At the same time”，可以在两行记录上画一条竖线。一行写 “Tom is having breakfast.” 另一行写 “Lin is playing chess.” 两件事可以同时发生，文章却只能一句一句写。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "时间线",
+        "阅读",
+        "现在进行时"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K678",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58066"
+      },
+      "b": {
+        "subject": "labor",
+        "pointId": "C-labor_api_v1784-193046"
+      },
+      "type": "内容支撑",
+      "question": "同桌拿着尺子给卡纸做记号。只看到尺子，能确定他在量宽度吗？",
+      "explanation": "看尺子怎么用。把刻度对准卡纸的边，读出宽度，可以说 “He’s measuring the width.” 沿着尺边用铅笔画直线，可以说 “He’s drawing a line.” 同一把尺子能帮人做两件事。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "动作",
+        "测量",
+        "划线"
+      ]
+    },
+    {
+      "id": "K679",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58067"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "C-mor_rj_63_7a-75231"
+      },
+      "type": "应用情境",
+      "question": "会背 “I am drawing.” 了。镜头里换成两位同学在唱歌，怎么试试自己能不能用？",
+      "explanation": "原句说的是我正在画画。换成两位同学，主语可以用 they，am 也要跟着换成 are。再把画画换成唱歌，说 “They are singing.” 人和事都换了，还能说清眼前的事，就是一次运用。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "现在进行时",
+        "理解",
+        "运用"
+      ]
+    },
+    {
+      "id": "K680",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58068"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1617-169579"
+      },
+      "type": "应用情境",
+      "question": "小报上只写 “They’re making something.” 同伴没猜到他们在做什么，用哪句话追问更好？",
+      "explanation": "“Are they making a kite?” 能确认你已有的猜想。要是还没头绪，问 “What are they making?” 就能让对方补上物件的名字。听到回答后，把初稿里的 something 换成更具体的词。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "追问",
+        "交流",
+        "写作"
+      ]
+    },
+    {
+      "id": "K681",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58070"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "C-mor_rj_63_7a-75241"
+      },
+      "type": "应用情境",
+      "question": "听到家人说 “I’m making dinner.” 你想搭把手，接下来可以怎么问？",
+      "explanation": "“What are you making?” 能聊聊菜名。想一起分担，再问 “Can I help?” 或 “Shall I set the table?” 听听对方需要什么，就能把一句关心变成摆碗筷这样的小事。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "家务",
+        "家庭",
+        "对话"
+      ]
+    },
+    {
+      "id": "K682",
+      "group": "g6",
+      "a": {
+        "subject": "it",
+        "pointId": "it-std-write"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58073"
+      },
+      "type": "工具迁移",
+      "question": "两地同学合写“此刻”的英文小报，都写 “We’re playing here now.” 合起来还能分清谁在哪儿吗？",
+      "explanation": "先约好每组填城市、当地日期和时间、人物、活动。把其中一条改成 “In Hong Kong, Lin and Mei are playing chess.” 再在旁边写上当地日期和时间，另一组也照同样的栏目填，读者就能分清两地的消息。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "协作",
+        "报道",
+        "时间"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K683",
+      "group": "g5",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58073"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-047"
+      },
+      "type": "内容支撑",
+      "question": "香港同学发来包饺子的视频。英文小报把主语写成 “My family and I” 还是 “Everyone in Hong Kong”？",
+      "explanation": "一段家庭视频能告诉你这一家人在做什么。可以写 “My family and I are making dumplings.” 再问另一位同学家里正在做什么，看看同一座城市里，大家的餐桌有什么相同和不同。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "家庭",
+        "文化",
+        "饮食"
+      ]
+    },
+    {
+      "id": "K684",
+      "group": "g4",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-039"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58078"
+      },
+      "type": "工具迁移",
+      "question": "同学说 “It often rains here in June.” 你看窗外却是晴天。这两件事能同时成立吗？",
+      "explanation": "often 说经常，六月常下雨的地方也会有晴天。若眼下正下雨，可以说 “It’s raining now.” 要判断这里的六月通常怎样，得看多年的六月记录。一个晴天不能推翻长期的特点。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "天气",
+        "气候",
+        "时态"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K685",
+      "group": "g4",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58079"
+      },
+      "b": {
+        "subject": "geo",
+        "pointId": "C-geo_api_v1578-172662"
+      },
+      "type": "内容支撑",
+      "question": "谷雨这天，茶园里阳光灿烂。给采茶视频配英文，一定要说 “It’s raining.” 吗？",
+      "explanation": "“谷雨”是日历上的节气。看画面里的天和人，可以说 “It’s sunny here. We’re picking tea leaves.” 一句告诉朋友当地的天气，一句告诉他大家正在做什么。别让节气名字里的“雨”替你报天气。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "谷雨",
+        "采茶",
+        "天气",
+        "节气"
+      ]
+    },
+    {
+      "id": "K686",
+      "group": "g6",
+      "a": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1617-169568"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58080"
+      },
+      "type": "工具迁移",
+      "question": "两条消息都写 “It’s raining again.” 一个同学接着写 “Great! My flowers need water.” 另一个写 “Oh no! Our picnic!” 谁更盼这场雨？",
+      "explanation": "把雨和旁边的事一起读。一个人想到缺水的花，另一个想到野餐可能泡汤。再读 Great 和 Oh no，就能听出两个人对同一场雨的不同心情。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "天气",
+        "阅读",
+        "情感"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K687",
+      "group": "g6",
+      "a": {
+        "subject": "geo",
+        "pointId": "C-GEO7A-037"
+      },
+      "b": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58080"
+      },
+      "type": "工具迁移",
+      "question": "小报说 “It rained more in May than in April.” 四月和五月的降水柱分别是 60 毫米和 80 毫米。能读成五月下雨的天数更多吗？",
+      "explanation": "假定这两个月的降水都是雨，柱高说的是雨量。小报可以写 “We had more rain in May.” 要比下雨的天数，还得查有多少天记录到了降雨。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "降水",
+        "天气",
+        "阅读"
+      ],
+      "toolFrom": "a"
+    },
+    {
+      "id": "K688",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7B-58068"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "C-mor_rj_63_7a-75262"
+      },
+      "type": "应用情境",
+      "question": "班里正在做海报。想查有没有人画地图，问 “What is Lin drawing?” 能问出全组的分工吗？",
+      "explanation": "这句问的是小林一个人。要查地图这一项有没有人正在做，可以问全组 “Is anyone drawing the map?” 有人回答 yes，再问 “Who is drawing it?” 要是这会儿没人画，别忘了再查查分工表，可能有人打算晚点做。",
+      "evidence": "教学推断",
+      "topics": [
+        "英语",
+        "疑问句",
+        "分工",
+        "合作"
       ]
     }
   ],

@@ -8064,6 +8064,114 @@
       "name": "人教版英语七年级下册",
       "chapters": [
         {
+          "number": "05",
+          "name": "Here and Now",
+          "coverage": "跟着两地同学的连线，读一读同一时刻大家正在做什么。课时按平台记录，英文例句由项目编写。",
+          "lessons": [
+            {
+              "id": "eng7b-u05-01",
+              "name": "U5 Section A 第1课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58066",
+                  "name": "当前活动动作词汇",
+                  "platformCode": "C-ENG7B-58066",
+                  "content": "桌上有把尺子。量卡纸的宽度，可以说 measure the width。用笔画线，可以说 draw a line。选哪个动词，先看手上在做什么。",
+                  "source": "智启 · C-ENG7B-58066 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "说清正在做的动作"
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u05-02",
+              "name": "U5 Section A 第2课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58070",
+                  "name": "现在进行时的沟通闲聊",
+                  "platformCode": "C-ENG7B-58070",
+                  "content": "“What are you doing?” “I’m making dinner.” 听到对方在做晚饭，可以接着问 “What are you cooking?”",
+                  "source": "智启 · C-ENG7B-58070 · 第 00002 段 · 仅定位，项目例句",
+                  "mapName": "从眼前的事聊起来",
+                  "prerequisites": [
+                    "C-ENG7B-58067",
+                    "C-ENG7B-58068"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u05-03",
+              "name": "U5 Section A 第3课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58067",
+                  "name": "现在进行时概念与构成",
+                  "platformCode": "C-ENG7B-58067",
+                  "content": "“I am drawing.” 我正在画画。换成两个人一起画，可以说 “We are drawing.” 说眼下正在做的事，先选和主语搭配的 am、is 或 are，再接动词的 -ing 形式。",
+                  "source": "智启 · C-ENG7B-58067 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "谁正在做什么",
+                  "prerequisite": "C-ENG7A-57861"
+                },
+                {
+                  "id": "C-ENG7B-58068",
+                  "name": "现在进行时疑问句深化",
+                  "platformCode": "C-ENG7B-58068",
+                  "content": "从 “They are making a kite.” 出发。想确认他们在做风筝，问 “Are they making a kite?” 想知道他们在做什么，问 “What are they making?”",
+                  "source": "智启 · C-ENG7B-58068 · 第 00002 段 · 仅定位，项目例句",
+                  "mapName": "提问时把 be 放在哪里",
+                  "prerequisite": "C-ENG7B-58067"
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u05-04",
+              "name": "U5 Section B 第4课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58071",
+                  "name": "时区概念与全球活动",
+                  "platformCode": "C-ENG7B-58071",
+                  "content": "连线时，两边都可以说 now。比较钟表时间，先看两个城市在哪一天各用什么时间，再把两地的读数换到同一个标准下。",
+                  "source": "智启 · C-ENG7B-58071 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "同一刻，两地几点",
+                  "prerequisite": "C-ENG7B-58070"
+                },
+                {
+                  "id": "C-ENG7B-58072",
+                  "name": "主题文章阅读",
+                  "platformCode": "C-ENG7B-58072",
+                  "content": "“I’m having breakfast in London. What are you doing in Hong Kong?” “I’m playing chess.” 把地点和正在做的事配成两对，两人可以在同一刻做不同的事。",
+                  "source": "智启 · C-ENG7B-58072 · 第 00002 段 · 仅定位，项目例句",
+                  "mapName": "读懂两地的连线",
+                  "prerequisites": [
+                    "C-ENG7B-58066",
+                    "C-ENG7B-58067"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u05-05",
+              "name": "U5 Section B 第5课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58073",
+                  "name": "当前活动主题综合运用",
+                  "platformCode": "C-ENG7B-58073",
+                  "content": "“Here in Hong Kong, we’re making dumplings. What are you doing in London?” 写一份连线报道，交代地点、人物和活动，让对方也有机会说说自己那边的情形。",
+                  "source": "智启 · C-ENG7B-58073 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "做一份此刻的报道",
+                  "prerequisites": [
+                    "C-ENG7B-58066",
+                    "C-ENG7B-58070"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "number": "06",
           "name": "Rain or Shine",
           "coverage": "按智启第六单元的天气主题整理。英文例句由项目编写，留意表示地点、时间和可能性的词。",
@@ -8086,6 +8194,60 @@
                   "content": "询问和描述天气时可以说 “What’s the weather like now?” “It’s cloudy.” 这里问的是此刻。",
                   "source": "智启 · C-ENG7B-58076 · 第 00003 段 · 项目例句",
                   "prerequisite": "C-ENG7B-58074"
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u06-02",
+              "name": "U6 Section A 第2课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58079",
+                  "name": "天气与活动描述",
+                  "platformCode": "C-ENG7B-58079",
+                  "content": "“It’s sunny here. We’re picking tea leaves.” 前一句报这里的天气，后一句说我们正在摘茶叶。换个地方，两句都可能要改。",
+                  "source": "智启 · C-ENG7B-58079 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "天气怎样，人在做什么",
+                  "prerequisites": [
+                    "C-ENG7B-58076",
+                    "C-ENG7B-58078"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u06-03",
+              "name": "U6 Section A 第3课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58078",
+                  "name": "一般现在时和现在进行时的场景应用",
+                  "platformCode": "C-ENG7B-58078",
+                  "content": "“It often rains here in June.” 说这里六月常下雨。“It’s raining here now.” 说这里眼下正在下雨。一个说常见情况，一个说正在发生的事。",
+                  "source": "智启 · C-ENG7B-58078 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "平常怎样，此刻怎样",
+                  "prerequisites": [
+                    "C-ENG7B-58067",
+                    "C-ENG7A-57882"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eng7b-u06-04",
+              "name": "U6 Section B 第4课时",
+              "points": [
+                {
+                  "id": "C-ENG7B-58080",
+                  "name": "天气主题阅读",
+                  "platformCode": "C-ENG7B-58080",
+                  "content": "“It’s raining again. Great! Our little trees need water.” 读到下雨，再往下找，哪句话能告诉你写信的人为什么高兴？",
+                  "source": "智启 · C-ENG7B-58080 · 第 00001 段 · 仅定位，项目例句",
+                  "mapName": "读懂天气短文",
+                  "prerequisites": [
+                    "C-ENG7B-58074",
+                    "C-ENG7B-58079"
+                  ]
                 }
               ]
             },

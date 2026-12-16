@@ -12,7 +12,7 @@ from public_data import export_data
 def prepare_site(source, target):
     """预览和浏览器测试共用同一组公开文件。"""
     export_data(source / "data", target)
-    for name in ("index.html", "style.css", "app.js", "point-map.js", "filters.js", "dom.js"):
+    for name in ("index.html", "style.css", "app.js", "point-map.js", "filters.js", "dom.js", "sound.js"):
         copyfile(source / name, Path(target) / name)
 
 

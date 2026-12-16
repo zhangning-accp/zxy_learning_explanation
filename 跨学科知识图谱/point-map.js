@@ -144,6 +144,11 @@ export function pointExplorer(network, root, initial, details, walks = []) {
   }
 
   function show(node, focus = false) {
+      // 两条路同样短时，沿用孩子刚点过的那一条。
+      if (distance.get(node) === distance.get(selected) + 1) {
+        const next = selected.links.find(link => link.to === node);
+        if (next) parent.set(node, { node: selected, relation: next.relation });
+      }
     selected = node;
     for (const edge of node.links) visible.add(edge.to);
     const path = [node];

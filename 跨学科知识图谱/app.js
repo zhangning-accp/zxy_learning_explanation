@@ -1,6 +1,7 @@
 import { el, link, icon } from "./dom.js";
 import { buildNetwork, pointExplorer, renderSky } from "./point-map.js";
 import { setupFilters } from "./filters.js";
+import { setupSound } from "./sound.js";
 
 const $ = selector => document.querySelector(selector);
 function cell(tag, className, text) {
@@ -347,16 +348,25 @@ function setupField(network) {
   show(buttons[0]);
 }
 
+function featuredTopics() {
+  return [
+    { title: $("#sound-title").textContent, href: "#topic/sound", symbol: "music" },
+    { title: $("#field-title").textContent, href: "#topic/track", symbol: "pe" }
+  ];
+}
+
 function renderLearning(paths, id, points, starters, network) {
   const section = $("#learning");
   section.replaceChildren(el("h2", "从问题学"));
   const path = paths.find(p => p.id === id);
   if (!path) {
     section.append(el("p", "挑一个好奇的问题，点任意一门学科出发。", "section-intro"));
-    const fieldLink = link($("#field-title").textContent, "#topic/track", "book-topic");
-    fieldLink.prepend(icon("pe"));
-    fieldLink.append(icon("right"));
-    section.append(fieldLink);
+    for (const { title, href, symbol } of featuredTopics()) {
+      const topic = link(title, href, "book-topic");
+      topic.prepend(icon(symbol));
+      topic.append(icon("right"));
+      section.append(topic);
+    }
     const list = el("div", undefined, "question-list");
     for (const { title, relation, start } of starters) {
       const edge = network.edges.get(relation);
@@ -396,7 +406,7 @@ function exploreHref(id, side) {
 function setupSuggestion({ starters, relations }) {
   const box = $("#suggested");
   const button = $("#next-question");
-  const featured = [{ title: $("#field-title").textContent, href: "#topic/track" }, ...starters];
+  const featured = [...featuredTopics(), ...starters];
   let choices = featured, current = 0;
   function show() {
     const question = choices[current];
@@ -468,7 +478,8 @@ async function start() {
     return pointExplorer(network, node, network.edges.get(preferred.relation.id),
       relation => bookRelation(relation, inBook ? pointId : null, points, names, curriculum.paths), graph.walks);
   }
-  const updateFilters = setupFilters(exploreHref, setupSuggestion(graph));
+  const setSoundVisible = setupSound(network, questionChoices);
+  const updateFilters = setupFilters(exploreHref, setupSuggestion(graph), setSoundVisible);
   const nav = $(".sections");
   function route() {
     const [view, ...args] = location.hash.slice(1).split("/");
@@ -477,6 +488,7 @@ async function start() {
     if (view && !["compare", "view"].includes(view.split("-")[0])) $(".sky-view").close();
     const edge = view === "explore" && network.edges.get(args[0]);
     $("#graph").hidden = Boolean(books || learning || edge);
+    if ($("#graph").hidden) setSoundVisible(false);
     $("#exploration").hidden = !edge;
     $("#curriculum").hidden = !books;
     $("#learning").hidden = !learning;

@@ -145,7 +145,8 @@
                   "source": "智启 math7a · 1.2.2 · 第 00002 段",
                   "mastery": "有理数与数轴上的点的对应关系",
                   "prerequisite": "math-rational-1",
-                  "content": "学习提示（项目编写） · 每个有理数都能在数轴上找到对应的点。例如每格是 1 时，−1.5 在 −1 与 −2 两点的正中间。"
+                  "content": "学习提示（项目编写） · 每个有理数都能在数轴上找到对应的点。例如每格是 1 时，−1.5 在 −1 与 −2 两点的正中间。",
+                  "mapName": "在数轴上找数"
                 },
                 {
                   "id": "C-MATH7A-40138",
@@ -350,7 +351,8 @@
                   "source": "智启 math7a · 《数学活动：体重调查与猜数游戏》 · 第 00001 段",
                   "content": "学习提示（项目编写） · 两袋米的质量比标签分别多 0.2 kg、少 0.1 kg。把两次偏差用同一种约定记下来，别人能还原实测值吗？",
                   "prerequisite": "math-sign",
-                  "masteryNote": "平台掌握要求与知识点名称同义。"
+                  "masteryNote": "平台掌握要求与知识点名称同义。",
+                  "mapName": "用正负数记录偏差"
                 },
                 {
                   "id": "C-MATH7A-40157",
@@ -670,7 +672,8 @@
                   "platformCode": "C-MATH7A-40199",
                   "content": "有理数都能写成两个整数的比 p/q，其中 q ≠ 0。例如 −0.75 = −3/4。",
                   "source": "智启 · C-MATH7A-40199 · 第 00005 段",
-                  "prerequisite": "C-MATH7A-40186"
+                  "prerequisite": "C-MATH7A-40186",
+                  "mapName": "把有理数写成分数"
                 }
               ]
             },
@@ -684,7 +687,8 @@
                   "platformCode": "C-MATH7A-40200",
                   "content": "同一级的乘除从左往右算。12 ÷ 3 × 2 等于 8，把除法换成乘倒数后，算式是 12 × (1/3) × 2。",
                   "source": "智启 · C-MATH7A-40200 · 第 00001 段",
-                  "prerequisite": "C-MATH7A-40195"
+                  "prerequisite": "C-MATH7A-40195",
+                  "mapName": "连乘带除怎么算"
                 },
                 {
                   "id": "C-MATH7A-40201",
@@ -740,7 +744,8 @@
                   "platformCode": "C-MATH7A-40213",
                   "content": "从 1 开始，每轮翻一倍，得到 1、2、4、8、16。第 n 轮结束时是 2 的 n 次方，前提是每轮都按同一规则变化。",
                   "source": "智启 · C-MATH7A-40213 · 第 00005 段",
-                  "prerequisite": "math-powers"
+                  "prerequisite": "math-powers",
+                  "mapName": "翻倍里的乘方规律"
                 }
               ]
             },
@@ -1407,6 +1412,21 @@
                   "platformCode": "C-PHY8A-009",
                   "content": "发声的物体在振动。拉动琴弦后能看见弦在振动，吹笛时振动的空气却不容易直接看见。",
                   "source": "智启 · C-PHY8A-009 · 第 010 段"
+                },
+                {
+                  "id": "C-PHY8A-010",
+                  "name": "声音的传播",
+                  "platformCode": "C-PHY8A-010",
+                  "content": "琴弦振动，带着琴身和周围的空气一起振动。声音能通过空气、水和固体传播。真空中没有能传声的介质。",
+                  "source": "智启 · C-PHY8A-010 · PHY8A-02-011"
+                },
+                {
+                  "id": "C-PHY8A-011",
+                  "name": "声速",
+                  "platformCode": "C-PHY8A-011",
+                  "content": "声音从扬声器传到你耳边也要花时间。它在不同介质里传播的速度不同。在约 20 ℃ 的空气中，声音每秒大约能传 343 米。",
+                  "source": "智启 · C-PHY8A-011 · PHY8A-02-012 · 先修含智启教学推断",
+                  "prerequisite": "C-PHY8A-006"
                 }
               ]
             },
@@ -1440,6 +1460,20 @@
                     "C-PHY8A-012",
                     "C-PHY8A-013"
                   ]
+                }
+              ]
+            },
+            {
+              "id": "phy8a-noise",
+              "name": "噪声的危害和控制",
+              "points": [
+                {
+                  "id": "C-PHY8A-016",
+                  "name": "噪声控制",
+                  "platformCode": "C-PHY8A-016",
+                  "content": "一段练习曲可能让隔壁班听不清讲课声。把音箱调轻些是在声源处减弱声音，关上隔音门是在传播途中减弱声音。还可以在人耳处减少传入的声音。",
+                  "source": "智启 · C-PHY8A-016 · PHY8A-02-017 · 先修含智启教学推断",
+                  "prerequisite": "C-PHY8A-009"
                 }
               ]
             }
@@ -3243,7 +3277,7 @@
         {
           "number": "unplaced",
           "name": null,
-          "coverage": "智启未提供章课位置。下方按主题整理，名称由项目拟定，待核教材。",
+          "coverage": "按主题保留原入口。进行曲对应第一单元《走向复兴》，配器对应第二单元《第二圆舞曲》，学校用书待核。",
           "lessons": [
             {
               "id": "music7a-topic",
@@ -3272,7 +3306,147 @@
               ]
             }
           ],
-          "label": "章课待核"
+          "label": "配器与节奏"
+        },
+        {
+          "number": "02",
+          "label": "第 2 单元",
+          "name": "缤纷舞曲",
+          "coverage": "听听三拍子里哪一拍更重，再找找这组轻重怎么一圈一圈地回来。",
+          "lessons": [
+            {
+              "id": "music7a-skaters",
+              "name": "溜冰圆舞曲",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86272",
+                  "name": "圆舞曲典型节奏",
+                  "platformCode": "C-music_api_v1157-86272",
+                  "content": "把圆舞曲的伴奏想成一组脚印。第一步踩得重，接下来两步轻一些。三个拍子一组，下一组又从重拍开始。",
+                  "source": "智启 · C-music_api_v1157-86272 · 活动定位"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "label": "第 3 单元",
+          "name": "行进之歌",
+          "coverage": "一双手可以弹响不同的琴。管风琴里的空气和钢琴里的琴弦，哪一个在振动？",
+          "lessons": [
+            {
+              "id": "music7a-wedding",
+              "name": "婚礼进行曲",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86291",
+                  "name": "管风琴音色与发声",
+                  "platformCode": "C-music_api_v1157-86291",
+                  "content": "管风琴有许多琴管。按键让气流进入相应的琴管，演奏者还可以选择不同的音栓，把几种声音搭配在一起。",
+                  "source": "智启 · C-music_api_v1157-86291 · 活动定位"
+                }
+              ]
+            },
+            {
+              "id": "music7a-march",
+              "name": "军队进行曲",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86294",
+                  "name": "钢琴四手联弹与管弦乐改编",
+                  "platformCode": "C-music_api_v1157-86294",
+                  "content": "舒伯特的这首进行曲原来由两个人在一架钢琴上弹。换成管弦乐队，熟悉的主旋律还在，发出声音的乐器却多了起来。",
+                  "source": "智启 · C-music_api_v1157-86294 · 活动定位",
+                  "mapName": "钢琴曲变成管弦乐"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "04",
+          "label": "第 4 单元",
+          "name": "亚洲弦歌",
+          "coverage": "从鼓点里找拍子，听弦声是一下下弹出来的，还是用弓慢慢拉出来的。",
+          "lessons": [
+            {
+              "id": "music7a-arirang",
+              "name": "阿里郎",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86300",
+                  "name": "长鼓伴奏节奏型",
+                  "platformCode": "C-music_api_v1157-86300",
+                  "content": "为歌声配一组反复出现的鼓点，听听它能不能托住拍子。鼓点太响时，歌词反倒不容易听清。",
+                  "source": "智启 · C-music_api_v1157-86300 · 活动定位"
+                }
+              ]
+            },
+            {
+              "id": "music7a-emotion",
+              "name": "深情",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86305",
+                  "name": "西塔尔与小提琴重奏",
+                  "platformCode": "C-music_api_v1157-86305",
+                  "content": "听这两件乐器对话。西塔尔琴拨一下，声音像一颗珠子落下来。小提琴把弓慢慢拉开，一个音就能延续好一会儿。",
+                  "source": "智启 · C-music_api_v1157-86305 · 活动定位"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "05",
+          "label": "第 5 单元",
+          "name": "草原牧歌",
+          "coverage": "舞台上只有乐手，为什么耳边仿佛跑过了一群马？",
+          "lessons": [
+            {
+              "id": "music7a-horses",
+              "name": "万马奔腾",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-86327",
+                  "name": "马头琴",
+                  "platformCode": "C-music_api_v1157-86327",
+                  "content": "马头琴有两根弦，演奏者用弓拉响琴弦。听这首曲子时，可以找找像马蹄声的短音和像马嘶的长音。",
+                  "source": "智启 · C-music_api_v1157-86327 · 活动定位"
+                },
+                {
+                  "id": "C-music_api_v1157-86329",
+                  "name": "节奏疏密与力度变化",
+                  "platformCode": "C-music_api_v1157-86329",
+                  "content": "同样长的一段时间里，马蹄般的声音可以越来越密，也可以越来越响。数一数有几下，再听每一下有多重，就能把这两种变化分开。",
+                  "source": "智启 · C-music_api_v1157-86329 · 活动定位"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "06",
+          "label": "第 6 单元",
+          "name": "美丽家乡",
+          "coverage": "同一个音升高半音再回到原处，听听曲调哪儿有变化。学校用书谱例待核。",
+          "lessons": [
+            {
+              "id": "music7a-moon",
+              "name": "月之故乡",
+              "points": [
+                {
+                  "id": "C-music_api_v1157-179835",
+                  "name": "升4与还原4的音高及表现差异",
+                  "platformCode": "C-music_api_v1157-179835",
+                  "content": "同一个调、同一个八度里，把简谱中的 4 升高半音，得到升 4。唱回原来的 4 时，音就低了半音。",
+                  "source": "智启 · C-music_api_v1157-179835 · 活动定位",
+                  "mapName": "升 4 与还原 4"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4253,6 +4427,34 @@
                   "content": "开闭笛孔会改变振动空气柱的有效长度。对同一支笛子，在同一音区内，有效长度越短，音调通常越高。",
                   "source": "智启 · C-phy_api_v1475-134406 · 活动定位",
                   "mapName": "空气柱长度与音调"
+                },
+                {
+                  "id": "C-phy_api_v1475-134390",
+                  "name": "拉弦乐器",
+                  "platformCode": "C-phy_api_v1475-134390",
+                  "content": "给琴弦拉上一弓，弓毛和琴弦之间的摩擦让弦振动起来。马头琴、二胡都是拉弦乐器。",
+                  "source": "智启 · C-phy_api_v1475-134390 · 活动定位"
+                },
+                {
+                  "id": "C-phy_api_v1475-134394",
+                  "name": "膜鸣乐器",
+                  "platformCode": "C-phy_api_v1475-134394",
+                  "content": "按发声的部位给乐器分类，靠绷紧的膜振动发声的叫膜鸣乐器。鼓面就是这样一张膜。",
+                  "source": "智启 · C-phy_api_v1475-134394 · 活动定位"
+                },
+                {
+                  "id": "C-phy_api_v1475-134401",
+                  "name": "民族乐器调查",
+                  "platformCode": "C-phy_api_v1475-134401",
+                  "content": "想给学校的民族乐器做一套图鉴，可以先定好要查哪一批，再给每件乐器记下名称、演奏方式和主要振动部位。",
+                  "source": "智启 · C-phy_api_v1475-134401 · 活动定位"
+                },
+                {
+                  "id": "C-phy_api_v1475-134403",
+                  "name": "乐器分类",
+                  "platformCode": "C-phy_api_v1475-134403",
+                  "content": "分乐器时，问“怎么演奏”和问“哪里在振动”会得到不同分组。二胡和琵琶一拉一拨，振动发声的却都是弦。",
+                  "source": "智启 · C-phy_api_v1475-134403 · 活动定位"
                 }
               ]
             }
@@ -5048,6 +5250,37 @@
                   "source": "智启 · C-art_api_v1436-127841 · 活动定位"
                 }
               ]
+            },
+            {
+              "id": "art8a-ln-melody",
+              "name": "第8课 画出音乐的旋律",
+              "points": [
+                {
+                  "id": "C-art_api_v1436-127872",
+                  "name": "音乐与抽象画的通感关系",
+                  "platformCode": "C-art_api_v1436-127872",
+                  "content": "把轻柔的一段画成细线，响亮的一段画成色块。和同伴交换画作，说说自己听到的哪一处让你这样画。",
+                  "source": "智启 · C-art_api_v1436-127872 · 活动定位",
+                  "mapName": "把音乐画出来"
+                },
+                {
+                  "id": "C-art_api_v1436-127875",
+                  "name": "点线面与音乐节奏",
+                  "platformCode": "C-art_api_v1436-127875",
+                  "content": "用小圆点标出每个音开始的时刻，先约好纸上等长的一段表示同样长的时间。再让点的位置随音高上下移动，就能看出旋律的起伏。",
+                  "source": "智启 · C-art_api_v1436-127875 · 活动定位",
+                  "mapName": "点线面与音乐节奏",
+                  "prerequisite": "C-art_api_v1436-127872"
+                },
+                {
+                  "id": "C-art_api_v1436-127876",
+                  "name": "色彩与音乐情绪",
+                  "platformCode": "C-art_api_v1436-127876",
+                  "content": "同一段旋律，有人听出暖洋洋的橙色，有人想到清凉的蓝色。把你选的颜色和听到的细节一起讲给同伴听。",
+                  "source": "智启 · C-art_api_v1436-127876 · 活动定位",
+                  "mapName": "给音乐选颜色"
+                }
+              ]
             }
           ]
         },
@@ -5074,6 +5307,157 @@
         }
       ],
       "unit": "单元"
+    },
+    {
+      "id": "music7a-rj",
+      "name": "人教版音乐七年级上册（版本对照）",
+      "subject": "music",
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "生活中的音乐",
+          "coverage": "按活动整理部分知识点，具体版次和课时以学校用书为准。",
+          "lessons": [
+            {
+              "id": "music7a-rj-score",
+              "name": "学习项目三 学习乐谱，记录你的音乐生活",
+              "points": [
+                {
+                  "id": "C-music_api_v1634-180481",
+                  "name": "音符与休止符的时值对应",
+                  "platformCode": "C-music_api_v1634-180481",
+                  "content": "把四分音符当作一拍，八分音符就占半拍。换成八分休止符，嘴巴停半拍，心里还要接着数。",
+                  "source": "智启 · C-music_api_v1634-180481 · 活动定位",
+                  "mapName": "音符和休止符占几拍"
+                },
+                {
+                  "id": "C-music_api_v1634-180482",
+                  "name": "简谱与五线谱的音高记录",
+                  "platformCode": "C-music_api_v1634-180482",
+                  "content": "简谱里，同一个数字的上方加一个高音点，表示升高一个八度。五线谱用线和间的位置表示音高，读谱时要先看谱号。",
+                  "source": "智启 · C-music_api_v1634-180482 · 活动定位",
+                  "mapName": "音高怎样写进乐谱"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music7b-rj",
+      "name": "人教版音乐七年级下册（版本对照）",
+      "subject": "music",
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "声·音·乐",
+          "coverage": "按活动整理部分知识点，具体版次和课时以学校用书为准。",
+          "lessons": [
+            {
+              "id": "music7b-rj-vibration",
+              "name": "学习项目一 音乐从振动开始",
+              "points": [
+                {
+                  "id": "C-music_api_v1635-180551",
+                  "name": "声音从振动到听觉的过程",
+                  "platformCode": "C-music_api_v1635-180551",
+                  "content": "轻拨琴弦，琴弦和琴身会振动，带动周围空气振动。声波传到耳朵，经过一连串变化，大脑才让我们听见琴声。",
+                  "source": "智启 · C-music_api_v1635-180551 · 活动定位",
+                  "mapName": "从振动到听见"
+                },
+                {
+                  "id": "C-music_api_v1635-180552",
+                  "name": "振动频率与音高",
+                  "platformCode": "C-music_api_v1635-180552",
+                  "content": "同一根琴弦，按住不同的位置再拨响。振动得越快，听到的音通常就越高。把同一段旋律升高一个八度，各音的基频就变成原来的两倍。",
+                  "source": "智启 · C-music_api_v1635-180552 · 活动定位",
+                  "mapName": "振动频率与音高",
+                  "prerequisite": "C-music_api_v1635-180551"
+                },
+                {
+                  "id": "C-music_api_v1635-180553",
+                  "name": "振动幅度与音强",
+                  "platformCode": "C-music_api_v1635-180553",
+                  "content": "在同一位置听同一件乐器奏同一个音，振动幅度变大时，声音通常也会更强。想比较两段录音，还得留意播放音量。",
+                  "source": "智启 · C-music_api_v1635-180553 · 活动定位",
+                  "mapName": "振动幅度与声音强弱"
+                },
+                {
+                  "id": "C-music_api_v1635-180554",
+                  "name": "振动时间与音长",
+                  "platformCode": "C-music_api_v1635-180554",
+                  "content": "唱一声短短的“啦”，再把它拉长。变化的是这个音持续的时间。只拉长尾音，不能说明整首曲子的拍子都慢了。",
+                  "source": "智启 · C-music_api_v1635-180554 · 活动定位",
+                  "mapName": "一个音能响多久"
+                },
+                {
+                  "id": "C-music_api_v1635-180555",
+                  "name": "波形与音色",
+                  "platformCode": "C-music_api_v1635-180555",
+                  "content": "琴弦振动时，常常有许多不同频率的声音一起响。各部分的强弱搭配不同，声音的波形和听起来的音色也会不同。",
+                  "source": "智启 · C-music_api_v1635-180555 · 活动定位",
+                  "mapName": "波形与音色",
+                  "prerequisite": "C-music_api_v1635-180551"
+                },
+                {
+                  "id": "C-music_api_v1635-180556",
+                  "name": "声音的ADSR过程",
+                  "platformCode": "C-music_api_v1635-180556",
+                  "content": "按下琴键，声音很快冒出来，随后慢慢变弱。拉小提琴时，可以让声音逐渐变强，再稳稳地保持一会儿。起音和消退的方式也能帮我们分辨乐器。",
+                  "source": "智启 · C-music_api_v1635-180556 · 活动定位",
+                  "mapName": "从音头听到音尾"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio8a",
+      "subject": "bio",
+      "name": "人教版生物学八年级上册",
+      "chapters": [
+        {
+          "number": "06",
+          "name": "人体生命活动的调节",
+          "coverage": "第四单元第六章。先从耳和听觉开始，看看一声鼓响怎样传到大脑。",
+          "lessons": [
+            {
+              "id": "bio8a-hearing",
+              "name": "人体对外界环境的感知",
+              "points": [
+                {
+                  "id": "C-bio_api_v1200-93013",
+                  "name": "耳的基本结构",
+                  "platformCode": "C-bio_api_v1200-93013",
+                  "content": "对着耳朵的结构图，从外耳的耳郭顺着外耳道往里找。中耳里能找到鼓膜和听小骨，内耳里有个形状像蜗牛壳的耳蜗。",
+                  "source": "智启 · C-bio_api_v1200-93013 · 活动定位"
+                },
+                {
+                  "id": "C-bio_api_v1200-93014",
+                  "name": "听觉形成的基本过程",
+                  "platformCode": "C-bio_api_v1200-93014",
+                  "content": "琴声传进外耳道，鼓膜跟着振动。听小骨把振动传进内耳。耳蜗里的感觉细胞受到刺激，听神经把信号送到大脑，我们就听到了琴声。",
+                  "source": "智启 · C-bio_api_v1200-93014 · 活动定位",
+                  "mapName": "听觉是怎样形成的"
+                },
+                {
+                  "id": "C-bio_api_v1200-93015",
+                  "name": "噪声对听力和身心健康的影响",
+                  "platformCode": "C-bio_api_v1200-93015",
+                  "content": "同一首歌，有人听着正开心，有人读书却被打扰了。声音干扰学习或休息时，就可能成为噪声。长时间接触很强的声音还可能损伤听力。",
+                  "source": "智启 · C-bio_api_v1200-93015 · 活动定位",
+                  "mapName": "噪声对人的影响"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "paths": [

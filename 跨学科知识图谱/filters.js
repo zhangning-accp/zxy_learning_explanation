@@ -1,4 +1,4 @@
-export function setupFilters(exploreHref, suggest) {
+export function setupFilters(exploreHref, suggest, setSoundVisible) {
   const nodes = [...document.querySelectorAll(".node")];
   const edges = [...document.querySelectorAll(".edges path")];
   const filters = [...document.querySelectorAll(".filters a")];
@@ -66,6 +66,7 @@ export function setupFilters(exploreHref, suggest) {
     document.querySelector(".geometry-intro").hidden = query !== "几何" || !!types.value ||
       !!second || (first && first !== "math");
     document.querySelector(".field").hidden = query !== "运动场" || !!types.value || !!first;
+    setSoundVisible(query === "声音" && !types.value && !first);
     let count = 0;
     for (const [row, text] of searchable) {
       const matches = (!types.value || row.dataset.type === types.value)

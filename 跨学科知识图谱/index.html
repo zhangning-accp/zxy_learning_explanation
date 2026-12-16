@@ -158,6 +158,7 @@
     <div class="detail-heading">
       <h2 id="details-heading" tabindex="-1" data-icon="stack">关系明细<span id="filter-status" role="status"></span></h2>
       <nav class="topics" aria-label="按主题找关系">
+        <a href="#topic/sound">声音</a>
         <a href="#topic/geometry">几何</a>
         <a href="#topic/track">运动场</a>
         <a href="#topic/temperature">温度</a>
@@ -179,6 +180,32 @@
       <button type="button" class="compare-shortcut">两科对照</button>
       <button type="button" class="clear-results" data-icon="reset">清除筛选</button>
     </div>
+    <section class="sound" aria-labelledby="sound-title" hidden>
+      <div class="sound-desk">
+        <div class="sound-toolbar">
+          <span data-icon="music" id="sound-now">钢琴 · 6 拍</span>
+          <button type="button" id="sound-reset" hidden>还原</button>
+          <button type="button" id="sound-pair">连着听 A、B</button>
+        </div>
+        <div class="sound-roll" role="group" aria-label="点音块改音高。音块越高，音越高，越长，占的拍数越多。"></div>
+        <div class="sound-play">
+          <button type="button" id="sound-a"><b>A</b>钢琴</button>
+          <button type="button" id="sound-b"><b>B</b><span>小提琴</span></button>
+        </div>
+        <p class="sound-status" role="status">点音块改旋律 · 点 A 或 B 听合成音色</p>
+      </div>
+      <div class="sound-info">
+        <h3 id="sound-title">钢琴换成小提琴，你听得出来吗？</h3>
+        <div class="sound-modes" role="group" aria-label="选一种变化">
+          <button type="button" data-mode="tone">换乐器</button>
+          <button type="button" data-mode="pitch">高八度</button>
+          <button type="button" data-mode="quiet">轻一点</button>
+          <button type="button" data-mode="slow">慢一点</button>
+        </div>
+        <div id="sound-clue" aria-live="polite"></div>
+        <a class="sound-art" data-icon="art">这串彩色音块，美术课上也能画</a>
+      </div>
+    </section>
     <div class="geometry-intro" hidden>
       <svg viewBox="0 0 192 118" role="img" aria-label="在长方形纸板上，从左下角原点向右四格、向上三格，到达点（4，3）">
         <defs>

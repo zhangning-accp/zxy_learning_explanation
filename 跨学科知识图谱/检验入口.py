@@ -50,6 +50,41 @@ def explore(page, link, relation, side, names):
     fits(page)
 
 
+def check_sound(page, relations, names):
+    desk = page.locator(".sound")
+    expect(desk).to_be_visible()
+    notes = desk.locator(".sound-roll button")
+    expect(notes).to_have_count(8)
+    notes.first.click()
+    expect(notes.first).to_have_text("2")
+    notes.last.focus()
+    page.keyboard.press("Enter")
+    expect(notes.last).to_have_text("2")
+    desk.locator("#sound-reset").click()
+    expect(notes).to_have_text(list("13564321"))
+    expect(desk.locator("#sound-reset")).to_be_hidden()
+    # 同一段六拍旋律从音乐出发，也能从另一科反向探索。
+    for mode, key in (("tone", "K329"), ("pitch", "K322"), ("quiet", "K324"), ("slow", "K327")):
+        tab = desk.locator(f'button[data-mode="{mode}"]')
+        tab.click()
+        expect(tab).to_have_attribute("aria-pressed", "true")
+        desk.locator("#sound-b").click()
+        expect(desk.locator(".sound-roll")).to_have_attribute("data-voice", mode)
+        expect(desk.locator("#sound-now")).to_contain_text("75 拍/分" if mode == "slow" else "150 拍/分")
+        fits(page)
+        for index, side in enumerate("ba"):
+            explore(page, desk.locator("#sound-clue a").nth(index), relations[key], side, names)
+            expect(desk.locator(".playing")).to_have_count(0)
+            page.go_back()
+            expect(desk).to_be_visible()
+    pair = desk.locator("#sound-pair")
+    pair.click()
+    expect(pair).to_have_text("停止播放")
+    pair.click()
+    expect(desk.locator(".sound-roll i")).to_be_hidden()
+    explore(page, desk.locator(".sound-art"), relations["K339"], "a", names)
+
+
 def check(page, url, graph, curriculum):
     names = {s["id"]: s["name"] for s in graph["subjects"]}
     relations = {r["id"]: r for r in graph["relations"]}
@@ -59,6 +94,11 @@ def check(page, url, graph, curriculum):
     fits(page)
 
     suggestion = page.locator("#suggested a")
+    expect(suggestion).to_have_attribute("href", "#topic/sound")
+    suggestion.click()
+    check_sound(page, relations, names)
+    nav.locator('[href="#graph"]').click()
+    page.locator("#next-question").click()
     expect(suggestion).to_have_attribute("href", "#topic/track")
     suggestion.click()
     field = page.locator(".field")

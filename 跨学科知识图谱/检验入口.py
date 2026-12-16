@@ -124,6 +124,103 @@ def check_sound(page, relations, names):
     explore(page, desk.locator(".sound-art"), relations["K339"], "a", names)
 
 
+def check_spring(page, url):
+    lesson = "#books/chn7a/01/chn7a-01-169538"
+    spring = lesson + "/C-chn_api_v1617-169544"
+    weather = "#books/geo7a/04/geo7a-air/C-GEO7A-035"
+    share = "#books/it-standard/02/it-weather/it-std-share"
+    question = "#questions/spring-weather"
+    topic = "#topic/temperature"
+    nav = page.locator(".sections")
+    books = page.locator("#curriculum")
+    host = page.locator("#exploration")
+    row = page.locator('tr[id="relation/K377"]')
+
+    def click_link(scope, target):
+        scope.locator(f'a[href="{target}"]').click()
+        expect(page).to_have_url(url + target)
+
+    def label(key, point):
+        # 由图谱表中的教材链接读取节点显示名，避免写死文案或靠第几个分支猜节点。
+        link = page.locator(f'tr[id="relation/{key}"] a.kp[href="{point}/{key}"]')
+        expect(link).to_have_count(1)
+        return link.text_content().strip()
+
+    def pick(scope, subject, name):
+        # 窄屏的未选节点放在分支栏，宽屏在主图，两处可能同时存在于 DOM。
+        scope.locator(f"button.map-point.s-{subject}:visible").get_by_text(name, exact=True).click()
+
+    def selected(scope, key, names):
+        expect(scope.locator(".relation-actions a").first).to_have_attribute("href", "#relation/" + key)
+        expect(scope.locator(".point-board .on-path strong")).to_have_text(names)
+        expect(scope.locator('.point-board [aria-pressed="true"] strong')).to_have_text(names[-1])
+        expect(scope.locator(".point-lines g.lit")).to_have_count(len(names) - 1)
+        fits(page)
+
+    page.goto(url)
+    expect(nav.locator('a[href="#graph"]')).to_have_attribute("aria-current", "page")
+    chinese = label("K377", spring)
+    geo = label("K377", weather)
+    data = label("K464", share)
+
+    # 从教材课时进入，选中同一课众多知识点中的春风描写，再选地理。
+    click_link(nav, "#books")
+    click_link(books.locator(".bookshelf"), "#books/chn7a")
+    click_link(books.locator(".contents"), lesson)
+    point = books.locator(".point").filter(
+        has=page.locator(".point-level:first-child .map-point.s-chn").get_by_text(chinese, exact=True))
+    pick(point, "geo", geo)
+    selected(point, "K377", [chinese, geo])
+    expect(point.locator(f'.relation-actions a[href="{question}"]')).to_be_visible()
+    click_link(point.locator(".relation-actions"), "#relation/K377")
+    expect(row).to_be_visible()
+
+    # 从兴趣进入。检查标签本身，避免正文碰巧匹配搜索词而漏测。
+    click_link(nav, "#graph")
+    topics = page.locator(".topics")
+    click_link(topics, topic)
+    current = topics.locator(f'a[href="{topic}"]')
+    expect(current).to_have_attribute("aria-current", "true")
+    tag = current.text_content().strip()
+    for key in ("K377", "K464", "K460"):
+        hit = page.locator(f'tr[id="relation/{key}"]')
+        expect(hit).to_be_visible()
+        assert tag in hit.get_attribute("data-topics").split(), key
+    click_link(row.locator(".why"), "#explore/K377")
+    selected(host, "K377", [chinese, geo])
+    expect(host.locator(".point-lines g.lit polygon")).to_have_count(0)
+
+    # 从问题进入，三个教材链接的顺序和图上节点一致。
+    click_link(nav, "#questions")
+    click_link(page.locator("#learning .question-entry"), question)
+    path = page.locator("#learning .path")
+    expect(path.locator(".steps li").first).to_be_visible()
+    links = path.locator('a[href^="#books/"]')
+    expect(links).to_have_count(3)
+    for index, target in enumerate((spring, weather, share)):
+        expect(links.nth(index)).to_have_attribute("href", target)
+    fits(page)
+    click_link(path, "#explore/K377")
+    selected(host, "K377", [chinese, geo])
+
+    # 图内点选分支只切换面板，不改变地址。K464 的方法由信息科技提供。
+    pick(host, "it", data)
+    selected(host, "K464", [chinese, geo, data])
+    expect(host.locator(".point-lines g.lit polygon")).to_have_count(1)
+    expect(host.locator(".book-relation a.kp")).to_have_text([data, geo])
+    expect(host.locator(".walk-idea")).to_be_visible()
+    review = host.locator(".point-inspector > .path-review")
+    review.locator("summary").click()
+    expect(review.locator("li strong")).to_have_text([chinese + " ↔ " + geo, geo + " ← " + data])
+    fits(page)
+    pick(host, "geo", geo)
+    selected(host, "K377", [chinese, geo])
+    click_link(host.locator(".book-relation"), spring + "/K377")
+    returned = books.locator('.point[aria-current="location"]')
+    selected(returned, "K377", [chinese, geo])
+    expect(returned.locator(".point-context")).to_have_attribute("href", lesson)
+
+
 def check(page, url, graph, curriculum):
     names = {s["id"]: s["name"] for s in graph["subjects"]}
     relations = {r["id"]: r for r in graph["relations"]}
@@ -295,6 +392,7 @@ def check_site(directory):
                 errors = []
                 page.on("pageerror", lambda exc: errors.append(str(exc)))
                 check(page, url, graph, curriculum)
+                check_spring(page, url)
                 assert not errors, errors
                 page.close()
                 print(width, "像素，学科、教材、问题与双向箭头检查通过", flush=True)

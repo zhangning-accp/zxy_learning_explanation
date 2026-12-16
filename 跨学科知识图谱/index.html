@@ -38,7 +38,7 @@
 </dialog>
 
 <nav class="sections" aria-label="浏览图谱" hidden>
-  <a href="#view-all">学科关系</a><a href="#books">按教材找</a><a href="#questions">从问题学</a>
+  <a href="#graph">按学科找</a><a href="#books">按教材找</a><a href="#questions">从问题学</a>
 </nav>
 <p id="loading" role="status">正在读取图谱资料…</p>
 <script>
@@ -55,7 +55,8 @@
     <figure class="map">
       <figcaption class="map-heading">
         <h2 id="overview-heading">关系总览</h2>
-        <p>点一个学科看联系，选「两科对照」只看它们之间的关系。</p>
+        <p>点一科看它和哪些学科相连，选「两科对照」只看它们之间的关系。</p>
+        <a class="map-questions" href="#questions">带着问题逛图谱</a>
       </figcaption>
       <div class="map-canvas">
         <svg viewBox="35 10 730 493" role="group" aria-label="跨学科关系图">

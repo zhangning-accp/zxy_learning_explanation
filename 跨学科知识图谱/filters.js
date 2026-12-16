@@ -1,4 +1,4 @@
-export function setupFilters() {
+export function setupFilters(exploreHref) {
   const nodes = [...document.querySelectorAll(".node")];
   const edges = [...document.querySelectorAll(".edges line")];
   const filters = [...document.querySelectorAll(".filters a")];
@@ -61,7 +61,13 @@ export function setupFilters() {
     for (const row of rows) {
       const matches = !row.classList.contains("ghead") && subjects.every(key => row.classList.contains("s-" + key));
       row.hidden = Boolean(first) && !matches;
-      if (matches) count++;
+      if (matches) {
+        count++;
+        const explore = row.querySelector("[data-second-subject]");
+        const side = first === explore.dataset.secondSubject ? "b" : "a";
+        explore.href = exploreHref(row.id.split("/")[1], side);
+        explore.textContent = first ? "从" + names.get(first) + "出发" : "在图上探索";
+      }
     }
 
     const empty = Boolean(second) && count === 0;

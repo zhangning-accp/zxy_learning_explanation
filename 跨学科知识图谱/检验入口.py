@@ -1,0 +1,136 @@
+"""在本地用 Playwright 检查学科、教材、问题入口和双向探索。"""
+import json
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+
+from playwright.sync_api import expect, sync_playwright
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def fits(page):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), page.url
+
+
+def explore(page, link, relation, side, names):
+    key = relation["id"]
+    other = "a" if side == "b" else "b"
+    expect(link).to_have_attribute("href", "#explore/" + key + ("/b" if side == "b" else ""))
+    link.click()
+    host = page.locator("#exploration")
+    expect(host.locator(".on-path small")).to_have_text(
+        [names[relation[s]["subject"]] for s in (side, other)])
+    expect(host.locator(".relation-actions a").first).to_have_attribute("href", "#relation/" + key)
+    arrow = host.locator(".point-lines g.lit polygon")
+    if relation["type"] == "工具迁移":
+        # 箭头尖端应在使用方卡片边界，翻转起点后也要指向同一科。
+        target = relation["b" if relation["toolFrom"] == "a" else "a"]["subject"]
+        expect(arrow).to_have_count(1)
+        assert arrow.evaluate("""(tip, subject) => {
+            const box = tip.closest('.point-board').querySelector('.on-path.s-' + subject).getBoundingClientRect();
+            const {a, b, e:x, f:y} = tip.getScreenCTM();
+            const near = (v, edge) => Math.abs(v - edge) < 2;
+            return x >= box.left - 2 && x <= box.right + 2 && y >= box.top - 2 && y <= box.bottom + 2 &&
+                (a > .9 && near(x, box.left) || a < -.9 && near(x, box.right) ||
+                 b > .9 && near(y, box.top) || b < -.9 && near(y, box.bottom));
+        }""", target), (key, side, target)
+    else:
+        expect(arrow).to_have_count(0)
+    fits(page)
+
+
+def check(page, url, graph, curriculum):
+    names = {s["id"]: s["name"] for s in graph["subjects"]}
+    relations = {r["id"]: r for r in graph["relations"]}
+    page.goto(url)
+    nav = page.locator(".sections")
+    expect(nav.locator('[href="#graph"]')).to_have_attribute("aria-current", "page")
+    fits(page)
+
+    nav.locator('[href="#books"]').click()
+    shelf = page.locator("#curriculum .bookshelf")
+    expect(shelf.locator("a")).to_have_count(len({b["subject"] for b in curriculum["books"]}))
+    expect(page.locator("#curriculum [aria-current], #curriculum .book-layout")).to_have_count(0)
+    fits(page)
+    shelf.locator("a").last.click()
+    expect(page.locator("#curriculum .book-layout")).to_be_visible()
+    nav.locator('[href="#books"]').click()
+    expect(shelf).to_be_visible()
+
+    questions = nav.locator('[href="#questions"]')
+    questions.click()
+    cards = page.locator("#learning .question-pair")
+    expect(cards).to_have_count(len(graph["starters"]))
+    expected_starts = {names[r[side]["subject"]] for r in relations.values() for side in "ab"}
+    actual_starts = set(cards.locator(".question-choices a:first-child").all_text_contents())
+    assert actual_starts == expected_starts, f"缺少起步问题的学科 {expected_starts - actual_starts}"
+    fits(page)
+    for index, item in enumerate(graph["starters"]):
+        card = cards.nth(index)
+        expect(card.locator("h3")).to_have_text(item["title"])
+        relation = relations[item["relation"]]
+        first = item["start"]
+        for i, side in enumerate((first, "b" if first == "a" else "a")):
+            choice = card.locator("a").nth(i)
+            expect(choice).to_have_text(names[relation[side]["subject"]])
+            explore(page, choice, relation, side, names)
+            questions.click()
+
+    for path in curriculum["paths"]:
+        page.locator(f'#learning a[href="#questions/{path["id"]}"]').click()
+        expect(page.locator("#learning .path h3")).to_have_text(path["title"])
+        expect(page.locator("#learning .steps li")).to_have_count(len(path["steps"]))
+        expect(page.locator(f'#learning a[href="#explore/{path["relation"]}"]')).to_be_visible()
+        fits(page)
+        questions.click()
+
+    # 先选 B 科，再加 A 科。两科筛选应保持第一个选择为探索起点。
+    sample = next(r for r in relations.values() if r.get("toolFrom") == "b")
+    a, b = (sample[s]["subject"] for s in "ab")
+    nav.locator('[href="#graph"]').click()
+    page.locator(f'.filters .s-{b}').click()
+    row = page.locator(f'tr[id="relation/{sample["id"]}"] .why a').first
+    explore(page, row, sample, "b", names)
+    explore(page, page.locator("#exploration .explore-heading a"), sample, "a", names)
+    nav.locator('[href="#graph"]').click()
+    page.locator(f'.filters .s-{b}').click()
+    page.locator("#compare-toggle").check()
+    expect(page.locator(f".filters .s-{b}.is-compared")).to_be_visible()
+    page.locator(f'.filters .s-{a}').click()
+    expected = {r["id"] for r in relations.values() if {r["a"]["subject"], r["b"]["subject"]} == {a, b}}
+    visible = page.locator("tbody tr:visible .id")
+    expect(visible).to_have_count(len(expected))
+    assert set(visible.all_text_contents()) == expected
+    fits(page)
+    explore(page, row, sample, "b", names)
+
+
+if __name__ == "__main__":
+    graph, curriculum = [json.loads((ROOT / "data" / name).read_text("utf-8"))
+                         for name in ("relations.json", "curriculum.json")]
+    handler = partial(Handler, directory=str(ROOT))
+    with sync_playwright() as pw, ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
+        browser = pw.chromium.launch(channel="chrome")
+        Thread(target=server.serve_forever, daemon=True).start()
+        url = f"http://127.0.0.1:{server.server_port}/"
+        try:
+            for width in (375, 768, 1280):
+                page = browser.new_page(viewport={"width": width, "height": 900}, has_touch=width < 1000)
+                page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(url) else r.abort())
+                errors = []
+                page.on("pageerror", lambda exc: errors.append(str(exc)))
+                check(page, url, graph, curriculum)
+                assert not errors, errors
+                page.close()
+                print(width, "像素，学科、教材、问题与双向箭头检查通过", flush=True)
+        finally:
+            server.shutdown()
+            browser.close()

@@ -74,6 +74,12 @@ def validate(curriculum, graph):
                 check(pid not in points and nodes.setdefault(pid, identity) == identity, f"{key} 节点冲突 {pid}")
             pair.append(pid)
         ends[key] = pair
+    starts = set()
+    for item in graph["starters"]:
+        key = item["relation"]
+        check(key in relations and key not in starts, f"探索问题引用失效或重复 {key}")
+        check(item["title"].strip() and item["start"] in ("a", "b"), f"探索问题缺题目或起点 {key}")
+        starts.add(key)
     for key, path in paths.items():
         check(path["relation"] in relations and set(path["points"]) <= points.keys(), f"{key} 路径引用失效")
     for walk in graph["walks"]:

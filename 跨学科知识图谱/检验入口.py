@@ -1,11 +1,14 @@
 """在本地用 Playwright 检查学科、教材、问题入口和双向探索。"""
 import json
+import re
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
+from preview import prepare_site
 
 
 ROOT = Path(__file__).resolve().parent
@@ -55,6 +58,51 @@ def check(page, url, graph, curriculum):
     expect(nav.locator('[href="#graph"]')).to_have_attribute("aria-current", "page")
     fits(page)
 
+    frame = page.locator(".map-frame")
+    expect(frame).to_have_attribute("open", "")
+    expect(frame.locator(".node")).to_have_count(len(names))
+    page.locator(".enlarge").click()
+    expect(page.locator(".sky-view")).to_be_visible()
+    page.locator(".map-canvas .s-math.node").click()
+    expect(page.locator(".node.s-math")).to_have_attribute("aria-current", "true")
+    page.keyboard.press("Escape")
+    expect(page.locator(".overview .map-frame")).to_be_visible()
+    page.locator("#compare-toggle").check()
+    page.locator(".node.s-hist").click()
+    pair = {k for k,r in relations.items() if {r[s]["subject"] for s in "ab"} == {"hist", "math"}}
+    shown = page.locator("tbody tr:visible .id")
+    expect(shown).to_have_count(len(pair))
+    assert set(shown.all_text_contents()) == pair
+    expect(page.locator(".edges .is-related")).to_have_count(1)
+    suggestion = page.locator("#suggested a")
+    first = suggestion.get_attribute("href")
+    page.locator("#next-question").click()
+    assert first != suggestion.get_attribute("href")
+    assert suggestion.get_attribute("href").split("/")[1] in pair
+    page.locator(".type-picker select").select_option("工具迁移")
+    expect(shown).to_have_count(sum(relations[k]["type"] == "工具迁移" for k in pair))
+    search = page.locator(".search input")
+    search.fill("没有匹配的搜索词")
+    expect(page.locator(".no-relations")).to_be_visible()
+    page.locator(".clear-results").click()
+    expect(shown).to_have_count(len(relations))
+    search.fill("山顶洞 穿孔")
+    expect(page.locator('tr[id="relation/K208"]')).to_be_visible()
+    page.locator(".clear-filter").click()
+    expect(search).to_have_value("")
+    page.locator('.topics a[href="#topic/geometry"]').click()
+    expect(page.locator(".geometry-intro")).to_be_visible()
+    expect(page.locator('tr[id="relation/K64"]')).to_be_visible()
+    expect(page.locator('tr[id="relation/K35"]')).to_be_visible()
+    expect(page.locator('tr[id="relation/K2"]')).to_be_visible()
+    page.locator(".geometry-intro a").click()
+    expect(page.locator("#exploration .on-path small")).to_have_text(["数学", "劳动"])
+    nav.locator('[href="#graph"]').click()
+    page.locator("#open-updates").click()
+    expect(page.locator("#updates li").first).to_be_visible()
+    page.keyboard.press("Escape")
+    fits(page)
+
     nav.locator('[href="#books"]').click()
     shelf = page.locator("#curriculum .bookshelf")
     expect(shelf.locator("a")).to_have_count(len({b["subject"] for b in curriculum["books"]}))
@@ -62,6 +110,11 @@ def check(page, url, graph, curriculum):
     fits(page)
     shelf.locator("a").last.click()
     expect(page.locator("#curriculum .book-layout")).to_be_visible()
+    if page.locator(".book-switch").is_visible():
+        page.locator(".book-switch select").first.select_option("#books/math7a")
+        expect(page.locator(".contents .chapter-link").first).to_contain_text("有理数")
+        page.locator(".book-switch select").last.select_option("#books/math7b")
+        expect(page).to_have_url(url + "#books/math7b")
     nav.locator('[href="#books"]').click()
     expect(shelf).to_be_visible()
 
@@ -113,10 +166,13 @@ def check(page, url, graph, curriculum):
     explore(page, row, sample, "b", names)
 
 
-if __name__ == "__main__":
+def check_site(directory):
+    for f in Path(directory).rglob("*"):
+        if f.is_file():
+            assert not re.search(r"智[启啟]|zhiqi|zq\.aiec|platformCode|platformPrerequisite", f.read_text("utf-8"), re.I), f
     graph, curriculum = [json.loads((ROOT / "data" / name).read_text("utf-8"))
                          for name in ("relations.json", "curriculum.json")]
-    handler = partial(Handler, directory=str(ROOT))
+    handler = partial(Handler, directory=directory)
     with sync_playwright() as pw, ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
         browser = pw.chromium.launch(channel="chrome")
         Thread(target=server.serve_forever, daemon=True).start()
@@ -134,3 +190,9 @@ if __name__ == "__main__":
         finally:
             server.shutdown()
             browser.close()
+
+
+if __name__ == "__main__":
+    with TemporaryDirectory() as directory:
+        prepare_site(ROOT, directory)
+        check_site(directory)

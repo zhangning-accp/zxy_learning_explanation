@@ -1,5 +1,5 @@
-import { el, link, svg } from "./dom.js";
-import { buildNetwork, pointExplorer } from "./point-map.js";
+import { el, link, icon } from "./dom.js";
+import { buildNetwork, pointExplorer, renderSky } from "./point-map.js";
 import { setupFilters } from "./filters.js";
 
 const $ = selector => document.querySelector(selector);
@@ -55,12 +55,18 @@ function setupUpdates() {
   });
 }
 
+function subjectBadge(subject) {
+  const badge = el("span", subject.subject, subject.color);
+  badge.prepend(icon(subject.subjectId));
+  return badge;
+}
+
 function endpointDetails(endpoint, points, names, relationId) {
   const record = points.get(endpoint.pointId);
   return {
-    subject: names.get(endpoint.subject), color: "subject-tag s-" + endpoint.subject,
+    subject: names.get(endpoint.subject), subjectId: endpoint.subject, color: "subject-tag s-" + endpoint.subject,
     name: record?.point.mapName ?? record?.point.name ?? endpoint.point,
-    source: record ? [record.book.name, record.lesson.name, record.point.source].filter(Boolean).join(" · ") : endpoint.source,
+    source: record ? [record.book.name, record.lesson.name].filter(Boolean).join(" · ") : endpoint.source,
     href: record && relationId ? record.href + "/" + relationId : record?.href
   };
 }
@@ -70,48 +76,33 @@ function orderedEnds(relation) {
 }
 
 function renderGraph({ subjects, groups, relations }, paths, points, names) {
-  const positions = new Map();
+  const counts = new Map();
   const pairs = new Map();
   for (const r of relations) {
     const pair = [r.a.subject, r.b.subject].sort().join(" ");
     pairs.set(pair, (pairs.get(pair) || 0) + 1);
   }
   for (const [amount, label] of [[subjects.length, "个学科"], [relations.length, "条关系"]]) {
-    const item = el("p");
+    const item = el("span");
     item.append(el("strong", amount), label);
     $(".summary").append(item);
   }
-  function filter(id, name, count) {
-    const a = link("", "#view-" + id, id === "all" ? "all-filter" : "s-" + id);
-    if (id !== "all") a.append(el("span", "", "dot"));
-    a.append(el("span", name), el("span", count, "count"));
-    $(".filters").append(a);
-    const anchor = el("span", "", "anchor");
-    anchor.id = "view-" + id;
-    $("#anchors").append(anchor);
-  }
-  filter("all", "全部学科", relations.length);
-  // 沿椭圆按弧长等距排列，避免两侧学科挤在一起。起点设在正上方。
-  const orbit = $(".map-canvas .orbit");
-  const perimeter = orbit.getTotalLength();
-  subjects.forEach(({ id, name }, i) => {
-    const { x, y } = orbit.getPointAtLength(((i / subjects.length + 0.75) % 1) * perimeter);
-    positions.set(id, { x, y });
+  for (const { id, name } of subjects) {
     const count = relations.filter(r => r.a.subject === id || r.b.subject === id).length;
-    filter(id, name, count);
-    const node = svg("a", { class: "node s-" + id, href: "#view-" + id, transform: "translate(" + x + " " + y + ")", "aria-label": name + "，" + count + " 条关系" });
-    node.append(svg("circle", { class: "node-ring", r: 46 }), svg("circle", { class: "node-disc", r: 39 }),
-      svg("text", { class: "node-name", y: -2 }, name), svg("text", { class: "node-count", y: 19 }, count + " 条"));
-    $(".map-canvas svg").append(node);
-  });
-  for (const [pair, count] of pairs) {
-    const [a, b] = pair.split(" ").map(id => positions.get(id));
-    $(".edges").append(svg("line", { "data-subjects": pair, x1: a.x, y1: a.y, x2: b.x, y2: b.y, "stroke-width": 0.8 + 0.65 * count }));
+    counts.set(id, count);
+    const a = link("", "#view-" + id, "s-" + id);
+    a.setAttribute("aria-label", name + "，" + count + " 条关系");
+    a.append(icon(id), el("span", name), el("span", count, "count"));
+    $(".filters").append(a);
   }
+  renderSky(subjects, pairs, counts);
+  const picker = $(".type-picker select");
+  for (const type of new Set(relations.map(r => r.type))) picker.add(new Option(type, type));
+
   function endpoint(point, relationId, role) {
-    const td = cell("td");
+    const td = cell("td", "end");
     const info = endpointDetails(point, points, names, relationId);
-    td.append(el("span", info.subject, info.color));
+    td.append(subjectBadge(info));
     if (role) td.append(el("small", role, "tool-role"));
     td.append(info.href ? link(info.name, info.href, "kp") : el("span", info.name, "kp"),
       el("span", info.source, "src"));
@@ -120,9 +111,9 @@ function renderGraph({ subjects, groups, relations }, paths, points, names) {
   for (const group of groups) {
     const heading = el("tr", undefined, "ghead");
     heading.setAttribute("role", "row");
-    const label = cell("td", "", group.name);
+    const label = cell("td", "", group.name.replace(/^[①-⑥]\s*/, ""));
     label.colSpan = 6;
-    label.append(el("small", group.description));
+
     heading.append(label);
     $("tbody").append(heading);
     for (const r of relations.filter(r => r.group === group.id)) {
@@ -132,20 +123,26 @@ function renderGraph({ subjects, groups, relations }, paths, points, names) {
       row.setAttribute("role", "row");
       const id = cell("th", "id", r.id);
       id.scope = "row";
-      const why = cell("td", "why", r.explanation);
+      const why = cell("td", "why");
       const ask = el("span", "", "ask");
-      ask.append(el("b", "问："), r.question);
-      why.append(ask);
+      ask.append(r.question);
+      why.append(ask, el("p", r.explanation));
       const exploreLink = link("在图上探索", "#explore/" + r.id, "resource-link");
       exploreLink.dataset.secondSubject = r.b.subject;
       why.append(exploreLink);
       for (const path of paths.filter(p => p.relation === r.id)) {
         why.append(link("一起探究 · " + path.title, "#questions/" + path.id, "resource-link"));
       }
-      const evidence = cell("td");
+      const evidence = cell("td", "evidence");
       evidence.append(el("span", r.evidence, "ev " + (r.evidence === "原文支撑" ? "ok" : "inf")));
       const [first, second] = orderedEnds(r);
-      row.append(id, endpoint(first, r.id, r.toolFrom && "提供方法"), cell("td", "typ", r.type), endpoint(second, r.id, r.toolFrom && "使用方法"), why, evidence);
+      row.dataset.type = r.type;
+      row.dataset.topics = [first, second].flatMap(end => {
+        const record = points.get(end.pointId);
+        return [...(record?.chapter.topics || []), ...(record?.point.topics || [])];
+      }).join(" ");
+      const type = cell("td", r.toolFrom ? "typ directed" : "typ", r.type);
+      row.append(id, endpoint(first, r.id, r.toolFrom && "提供方法"), type, endpoint(second, r.id, r.toolFrom && "使用方法"), why, evidence);
       $("tbody").append(row);
     }
   }
@@ -174,7 +171,7 @@ function bookRelation(relation, currentPoint, points, names, paths) {
     }
     const info = endpointDetails(end, points, names, relation.id);
     const node = el("div", undefined, "book-node");
-    node.append(el("span", info.subject, info.color));
+    node.append(subjectBadge(info));
     if (relation.toolFrom) node.append(el("small", i === 0 ? "提供方法" : "使用方法", "tool-role"));
     node.append(info.href && end.pointId !== currentPoint ? link(info.name, info.href, "kp") : el("strong", info.name, "kp"),
       el("small", info.source, "src"));
@@ -215,14 +212,17 @@ function renderBooks(data, args, points, byPoint, names, explore) {
     const first = editions[0];
     if (!first) continue;
     const a = link(name, "#books/" + first.id, "s-" + id);
-    a.prepend(el("span", "", "dot"));
-    if (!book) a.append(el("small", editions.length + " 册"));
+    a.prepend(icon(id));
+    if (!book) {
+      const lessons = editions.flatMap(b => b.chapters.flatMap(c => c.lessons));
+      a.append(el("small", editions.length + " 册教材，" + lessons.length + " 个课时或主题"), icon("right"));
+    }
     if (id === book?.subject) a.setAttribute("aria-current", "true");
     subjects.append(a);
   }
   if (!book) {
     subjects.classList.add("bookshelf");
-    section.append(el("p", "先选学科，再按册别和课时找知识点。学科按拼音排列。", "section-intro"), subjects);
+    section.append(el("p", "选一门学科，沿着课本的目录，看看这一课还和哪些学科有关。", "section-intro"), subjects);
     return;
   }
   const chapter = book.chapters.find(c => c.number === args[1]) || book.chapters[0];
@@ -235,7 +235,23 @@ function renderBooks(data, args, points, byPoint, names, explore) {
     if (b === book) a.setAttribute("aria-current", "true");
     books.append(a);
   }
-  section.append(subjects, books);
+  const compact = el("div", undefined, "book-switch");
+  for (const picker of [subjects, books]) {
+    const select = el("select");
+    select.setAttribute("aria-label", picker.getAttribute("aria-label"));
+    for (const a of picker.children) {
+      select.add(new Option(a.textContent, a.hash, false, a.hasAttribute("aria-current")));
+    }
+    select.addEventListener("change", () => { location.hash = select.value; });
+    compact.append(select);
+  }
+  section.append(subjects, books, compact);
+  if (book.subject === "math") {
+    const topic = link("几何与坐标", "#topic/geometry", "book-topic");
+    topic.prepend(icon("math"));
+    topic.append(el("span", "看它和其他学科的联系"), icon("right"));
+    section.append(topic);
+  }
   const panel = el("div", undefined, "book-layout");
   const contents = el("nav", undefined, "contents");
   contents.setAttribute("aria-label", "章与课时目录");
@@ -274,7 +290,7 @@ function renderBooks(data, args, points, byPoint, names, explore) {
       }
       entry.append(el("h4", p.name));
       if (p.content) entry.append(el("p", p.content));
-      if (p.source) entry.append(el("small", p.source));
+      if (p.source && p.source !== "按课时整理") entry.append(el("small", p.source, "note"));
       const prerequisites = p.prerequisites ?? (p.prerequisite ? [p.prerequisite] : []);
       for (const id of prerequisites) {
         const pre = points.get(id);
@@ -295,17 +311,15 @@ function renderBooks(data, args, points, byPoint, names, explore) {
     }
     if (lesson.pendingRecords?.length) {
       const sources = el("details", undefined, "path-review");
-      sources.append(el("summary", "查看待核对的智启记录（" + lesson.pendingRecords.length + " 条）"));
+      sources.append(el("summary", "待核对的内容（" + lesson.pendingRecords.length + " 条）"));
       const list = el("ul");
       for (const record of lesson.pendingRecords) {
-        const pre = record.platformPrerequisite;
-        list.append(el("li", record.name + " · " + record.platformCode + " · 智启所列前置为第 " + Number(pre.chapter) + " 章《" + pre.name + "》"));
+        list.append(el("li", record.name));
       }
       sources.append(list);
       article.append(sources);
     }
   }
-  article.append(el("p", data.source["核对范围"], "note"));
   panel.append(contents, article);
   section.append(panel);
 }
@@ -314,18 +328,18 @@ function renderLearning(paths, id, points, starters, network) {
   section.replaceChildren(el("h2", "从问题学"));
   const path = paths.find(p => p.id === id);
   if (!path) {
-    section.append(el("p", "选一个你想弄明白的问题。点左边或右边的学科，都能开始探索。", "section-intro"));
+    section.append(el("p", "挑一个好奇的问题，点任意一门学科出发。", "section-intro"));
     const list = el("div", undefined, "question-list");
     for (const { title, relation, start } of starters) {
       const edge = network.edges.get(relation);
-      const item = el("section", undefined, "question-pair");
+      const item = el("section", undefined, "question-pair s-" + edge[start].subjectId);
       item.append(el("h3", title));
       const choices = el("div", undefined, "question-choices");
       for (const side of [start, start === "a" ? "b" : "a"]) {
         const node = edge[side];
         const a = link(node.subject, exploreHref(relation, side), "s-" + node.subjectId);
         a.setAttribute("aria-label", title + " 从" + node.subject + "出发");
-        a.prepend(el("span", "", "dot"));
+        a.prepend(icon(node.subjectId));
         choices.append(a);
       }
       item.append(choices);
@@ -359,8 +373,59 @@ function renderLearning(paths, id, points, starters, network) {
 function exploreHref(id, side) {
   return "#explore/" + id + (side === "b" ? "/b" : "");
 }
+function setupSuggestion({ starters, relations }) {
+  const box = $("#suggested");
+  const button = $("#next-question");
+  const first = Math.max(0, starters.findIndex(q => q.relation === "K216"));
+  let choices = starters, current = first;
+  function show() {
+    const question = choices[current];
+    const a = link("", exploreHref(question.relation, question.start));
+    const action = el("span", "去探索");
+    action.append(icon("right"));
+    a.append(el("strong", question.title), action);
+    box.replaceChildren(a);
+  }
+  button.addEventListener("click", () => {
+    current = (current + 1) % choices.length;
+    show();
+  });
+  return subjects => {
+    const matching = subjects.length ? relations.filter(r =>
+      subjects.every(id => r.a.subject === id || r.b.subject === id)) : [];
+    if (subjects.length && !matching.length) {
+      button.hidden = true;
+      box.replaceChildren(link("这两科还没有直接联系，去看看其他问题吧。", "#questions"));
+      return;
+    }
+    choices = matching.length ? matching.map(r => ({
+      title: r.question, relation: r.id, start: subjects[0] === r.a.subject ? "a" : "b"
+    })) : starters;
+    current = matching.length ? 0 : first;
+    button.hidden = choices.length < 2;
+    show();
+  };
+}
+
+// 兼容直接使用静态服务器预览尚未导出的内部资料。正式发布只使用公开数据。
+function useReaderText(curriculum, graph) {
+  if (!curriculum.source?.["查询日期"]) return;
+  for (const book of curriculum.books) book.name = book.name.replace(/（\d{4} 标记）/, "（版次待核）");
+  for (const book of curriculum.books) for (const chapter of book.chapters) {
+    chapter.coverage = /待核|待查|未核/.test(chapter.coverage) ? "部分课时与版次待核对，请以学校教材为准。" : "";
+    for (const lesson of chapter.lessons) {
+      delete lesson.note;
+      for (const p of lesson.points) delete p.source;
+    }
+  }
+  for (const r of graph.relations) if (r.evidence.endsWith("举例")) r.evidence = "示例";
+  for (const path of curriculum.paths) path.basis = "问题和提示由图谱根据相关知识点编写。";
+}
+
 async function start() {
   const [graph, curriculum] = await Promise.all([load("relations"), load("curriculum")]);
+  useReaderText(curriculum, graph);
+  for (const node of document.querySelectorAll("[data-icon]")) node.prepend(icon(node.dataset.icon));
   const points = indexPoints(curriculum.books);
   graph.subjects.sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
   const names = new Map(graph.subjects.map(s => [s.id, s.name]));
@@ -382,11 +447,13 @@ async function start() {
     return pointExplorer(network, node, network.edges.get(preferred.relation.id),
       relation => bookRelation(relation, inBook ? pointId : null, points, names, curriculum.paths), graph.walks);
   }
-  const updateFilters = setupFilters(exploreHref);
+  const updateFilters = setupFilters(exploreHref, setupSuggestion(graph));
   const nav = $(".sections");
   function route() {
     const [view, ...args] = location.hash.slice(1).split("/");
     const books = view === "books", learning = view === "questions";
+    const graphWasHidden = $("#graph").hidden;
+    if (view && !["compare", "view"].includes(view.split("-")[0])) $(".sky-view").close();
     const edge = view === "explore" && network.edges.get(args[0]);
     $("#graph").hidden = Boolean(books || learning || edge);
     $("#exploration").hidden = !edge;
@@ -406,13 +473,20 @@ async function start() {
       heading.append(el("h2", prompt?.title || "从「" + edge[side].name + "」出发"),
         link("改从" + edge[other].subject + "出发", exploreHref(edge.relation.id, other), "resource-link"));
       $("#exploration").replaceChildren(heading, explore(edge[side].id, edge.relation.id, false));
-    } else updateFilters();
+    } else updateFilters(graphWasHidden);
     const point = books && $('#curriculum .point[aria-current="location"]');
     const target = books ? point || $("#curriculum article") : learning ? $("#learning") : edge ? $("#exploration") : document.getElementById(location.hash.slice(1));
     if (point) point.focus({ preventScroll: true });
-    if (target && (books ? args.length >= 3 : args.length || view.startsWith("view-"))) target.scrollIntoView({ block: "start" });
-    $("#notes").textContent = books || learning ? ["智启网页记录 " + curriculum.source["智启报告的记录版本"], curriculum.source["智启离线资料"]].filter(Boolean).join("。") :
-      "点带下划线的知识点可回到教材。教材情境取自课本中的例子，教学推断是我们根据两科知识设计的联系。部分内容涉及小学和高中。";
+
+    if (view === "topic") {
+      $(".detail-heading").scrollIntoView({ block: "start" });
+    } else if (target && (books ? args.length >= 3 : view === "relation" || (learning && args.length))) {
+      target.scrollIntoView({ block: "start" });
+    } else if (books || learning || edge || view === "graph" || !view) {
+      window.scrollTo(0, 0);
+    }
+    $("#notes").textContent = books || learning ? "课名和章节请以学校教材为准。跨学科例子由图谱编写。" :
+      "点知识点名称可查看教材。标有「教学推断」的联系由图谱根据两科内容整理，部分例子涉及小学或高中知识。";
   }
   $("main").hidden = false;
   nav.hidden = false;

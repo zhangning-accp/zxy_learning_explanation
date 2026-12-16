@@ -4,27 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>跨学科知识关系图谱</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23183543'/%3E%3Cpath d='M8 22 16 9 24 22Z' fill='none' stroke='%23d7edf5' stroke-width='2'/%3E%3Ccircle cx='16' cy='9' r='4' fill='%23ffce62'/%3E%3Ccircle cx='8' cy='22' r='4' fill='%236aebcf'/%3E%3Ccircle cx='24' cy='22' r='4' fill='%23a4c5ff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="./style.css">
 <script type="module" src="./app.js"></script>
 </head>
 <body>
-<div class="wrap">
-<header class="masthead">
-  <div>
-    <h1>跨学科知识关系图谱</h1>
-    <p class="lead">以初中 7–9 年级为主，探索各学科的知识关联。</p>
-  </div>
-  <div class="map-info">
-    <div class="summary"></div>
-    <button id="open-updates" type="button" aria-haspopup="dialog" aria-controls="updates" hidden>
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M3 11a9 9 0 1 1 2.5 7.3M3 5v6h6M12 7v5l3 2"/>
+<header class="topbar">
+  <div class="wrap masthead">
+    <h1><a href="#graph">
+      <svg class="brand" viewBox="0 0 42 42" aria-hidden="true">
+        <g fill="none" stroke="#5654e5" stroke-width="3.4" transform="rotate(-32 21 21)">
+          <ellipse cx="21" cy="21" rx="20" ry="8.8"/>
+          <ellipse cx="21" cy="21" rx="8.8" ry="20"/>
+        </g>
+        <circle cx="21" cy="21" r="5" fill="#6861ec"/>
+        <circle cx="35.5" cy="10.5" r="5.2" stroke="white" stroke-width="2" fill="#ffa640"/>
       </svg>
-      更新历史
-    </button>
+      跨学科知识图谱
+    </a></h1>
+    <nav class="sections" aria-label="浏览图谱" hidden>
+      <a href="#graph" data-icon="network">学科图谱</a>
+      <a href="#books" data-icon="book">按教材找</a>
+      <a href="#questions" data-icon="bulb">从问题学</a>
+    </nav>
+    <button id="open-updates" type="button" data-icon="history" aria-haspopup="dialog" aria-controls="updates" hidden>更新历史</button>
   </div>
 </header>
-
+<div class="wrap">
 <dialog id="updates" aria-labelledby="updates-heading" closedby="any">
   <header>
     <h2 id="updates-heading">更新历史</h2>
@@ -36,10 +42,6 @@
   <p role="status">正在读取更新记录…</p>
   <ol></ol>
 </dialog>
-
-<nav class="sections" aria-label="浏览图谱" hidden>
-  <a href="#graph">按学科找</a><a href="#books">按教材找</a><a href="#questions">从问题学</a>
-</nav>
 <p id="loading" role="status">正在读取图谱资料…</p>
 <script>
   if (location.protocol === "file:") {
@@ -49,79 +51,175 @@
 <noscript>请启用 JavaScript 以浏览图谱。</noscript>
 <main hidden>
 <div id="graph">
-  <section class="overview" aria-labelledby="overview-heading">
+  <section class="overview" aria-label="学科关系总览">
     <details class="map-frame" open>
-      <summary class="map-disclosure">关系总览</summary>
-    <figure class="map">
-      <figcaption class="map-heading">
-        <h2 id="overview-heading">关系总览</h2>
-        <p>点一科看它和哪些学科相连，选「两科对照」只看它们之间的关系。</p>
-        <a class="map-questions" href="#questions">带着问题逛图谱</a>
-      </figcaption>
-      <div class="map-canvas">
-        <svg viewBox="35 10 730 493" role="group" aria-label="跨学科关系图">
-          <ellipse class="orbit" cx="400" cy="256" rx="320" ry="192" aria-hidden="true"/>
-          <g class="edges" aria-hidden="true"></g>
-        </svg>
-      </div>
-    </figure>
+      <summary class="map-disclosure">
+        <span id="overview-heading">关系总览</span>
+        <span class="summary"></span>
+      </summary>
+      <button type="button" class="enlarge" aria-label="放大图谱" title="放大图谱" data-icon="expand"></button>
+      <figure class="map" aria-labelledby="overview-heading">
+        <div class="map-canvas">
+          <svg class="universe" role="group" aria-label="选择学科查看相连的知识点">
+            <g class="edges" aria-hidden="true"></g>
+          </svg>
+        </div>
+        <figcaption class="map-key">
+          <span id="map-hint" data-icon="pointer"><span>点击学科，看看它和谁有联系</span></span>
+          <span class="line-key">连线越粗，关系越多</span>
+          <a class="show-results" href="#details-heading" hidden></a>
+        </figcaption>
+      </figure>
     </details>
-
-    <aside class="sidebar">
-      <div>
-        <h3 id="filter-heading">按学科筛选</h3>
-        <p>筛选会同步更新下方明细。</p>
-      </div>
-      <div class="compare-controls" hidden>
-        <label for="compare-toggle">
-          <input id="compare-toggle" type="checkbox" aria-describedby="compare-hint">
-          两科对照
-        </label>
-        <p id="compare-hint" aria-live="polite">开启后可点选两个学科。</p>
-      </div>
-      <nav class="filters" aria-labelledby="filter-heading"></nav>
-      <div class="legend">
-        <p><svg width="28" height="16" viewBox="0 0 28 16" aria-hidden="true"><circle cx="14" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>节点数字为该科关系条数</p>
-        <p><svg width="28" height="16" viewBox="0 0 28 16" aria-hidden="true"><path d="M3 5h22" stroke="currentColor" stroke-linecap="round"/><path d="M3 11h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>线越粗，两科的关系越多</p>
-      </div>
+    <aside class="sidebar" aria-label="探索工具">
+      <section class="chooser">
+        <div class="toolbar">
+          <h2 id="filter-heading" data-icon="filter">学科筛选</h2>
+          <a href="#view-all" class="clear-filter" data-icon="reset">重置</a>
+        </div>
+        <div class="compare-controls" hidden>
+          <label><input type="radio" name="mode" id="single-toggle" checked aria-describedby="compare-hint"><span data-icon="one">单科探索</span></label>
+          <label><input type="radio" name="mode" id="compare-toggle" aria-describedby="compare-hint"><span data-icon="compare">两科对照</span></label>
+        </div>
+        <p id="compare-hint" aria-live="polite"></p>
+        <nav class="filters" aria-labelledby="filter-heading"></nav>
+      </section>
+      <section class="suggestion">
+        <div class="toolbar">
+          <h2 data-icon="spark">灵感一问</h2>
+          <button type="button" data-icon="shuffle" id="next-question">换一题</button>
+        </div>
+        <div id="suggested" aria-live="polite"></div>
+        <svg class="telescope" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="scope-metal" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#a8beff"/><stop offset=".35" stop-color="#7d92ff"/>
+      <stop offset=".75" stop-color="#635bee"/><stop offset="1" stop-color="#4743b3"/>
+    </linearGradient>
+    <linearGradient id="scope-cuff" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#6c6ada"/><stop offset=".6" stop-color="#42369e"/><stop offset="1" stop-color="#302578"/>
+    </linearGradient>
+    <linearGradient id="scope-glass" x1="0" x2="1" y1="0" y2=".9">
+      <stop stop-color="#211e68"/><stop offset=".55" stop-color="#3536a4"/><stop offset="1" stop-color="#50cdff"/>
+    </linearGradient>
+    <linearGradient id="scope-sun" x1=".2" x2=".6" y1="0" y2="1">
+      <stop stop-color="#fff590"/><stop offset=".5" stop-color="#ffd34f"/><stop offset="1" stop-color="#ff993c"/>
+    </linearGradient>
+    <radialGradient id="scope-shadow">
+      <stop stop-color="#6555d0" stop-opacity=".27"/><stop offset="1" stop-color="#6555d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="65" cy="114" rx="53" ry="11" fill="url(#scope-shadow)"/>
+  <g transform="translate(29 23) rotate(-23)">
+    <ellipse rx="20" ry="4.6" fill="none" stroke="#afa2ff" stroke-width="2.5"/>
+    <circle r="11.4" fill="url(#scope-sun)"/>
+    <path d="M-7-5q2-3 6-3" stroke="#fffcca" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M-20 0a20 4.6 0 0 0 40 0" fill="none" stroke="#8977ee" stroke-width="2.6"/>
+  </g>
+  <path fill="#ffc236" d="M103 74q1.3 7.3 8 9-6.8 1.6-8 9-1.4-7.4-8-9 6.6-1.7 8-9ZM60 10q1 5 5.7 6.2Q61 17.4 60 23q-1-5.6-5.7-6.8Q59 15 60 10Z"/>
+  <path fill="#9184ef" d="M17 87q.8 4.6 5 6-4.2 1-5 5.8-1-4.8-5-5.8 4-1.4 5-6ZM115 58q.6 4 4.8 5-4.2.9-4.8 5-.9-4.1-4.8-5 3.9-1 4.8-5Z"/>
+  <circle cx="85" cy="9" r="2" fill="#a5a4ff"/>
+  <circle cx="38" cy="43" r="2" fill="#9285ef"/>
+  <circle cx="10" cy="54" r="2.4" fill="#ffc95d"/>
+  <circle cx="114" cy="102" r="2.2" fill="#9b90ff"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M64 79l-5 28" stroke="#4540a0" stroke-width="6.5"/>
+    <path d="M61 78 35 113M68 78l23 37" stroke="#332a79" stroke-width="8"/>
+    <path d="M61 77 38 109M68 77l21 34" stroke="#736fe7" stroke-width="6.6"/>
+    <path d="M60 77 38 107M66 77l20 33" stroke="#b8c6ff" stroke-width="2"/>
+    <path d="M46 96l-2 3M80 97l2 3" stroke="#ffc35e" stroke-width="7.4" stroke-linecap="butt"/>
+  </g>
+  <path d="M55 62h18v14q0 8-9 8t-9-8z" fill="url(#scope-cuff)"/>
+  <circle cx="64" cy="75" r="6.2" fill="url(#scope-sun)"/>
+  <circle cx="64" cy="75" r="2.6" fill="#f9f6ff"/>
+  <g transform="translate(62 52) rotate(-27)">
+    <path d="M-52-6h21V6h-21Z" fill="url(#scope-metal)"/>
+    <rect x="-55" y="-9" width="8" height="18" rx="3" fill="url(#scope-cuff)"/>
+    <rect x="-43" y="-6" width="4" height="12" fill="url(#scope-sun)"/>
+    <path d="M-32-12 34-19v38l-66-7q-6-1-6-12t6-12Z" fill="url(#scope-metal)"/>
+    <path d="M-28-8 14-12.5" stroke="#d5e4ff" stroke-width="3.3" stroke-linecap="round" opacity=".8"/>
+    <path d="M-28-12q-7 12 0 24l-6-.7q-8-11.3 0-22.6Z" fill="url(#scope-cuff)"/>
+    <path d="M-19-12.7q-7 12.7 0 25.4l-4-.4q-7-12.3 0-24.6Z" fill="#ffd156"/>
+    <path d="M0-8Q1-1 8 0 1 1 0 8-1 1-8 0-1-1 0-8Z" fill="#fff"/>
+    <path d="M39-22H24q-9 0-9 22t9 22h15Z" fill="url(#scope-cuff)"/>
+    <path d="M31-22q-10 0-10 22t10 22h5q-10 0-10-22t10-22Z" fill="url(#scope-sun)"/>
+    <ellipse cx="40" rx="12" ry="22" fill="#989bff"/>
+    <ellipse cx="40" rx="9.6" ry="19.6" fill="#29216e"/>
+    <ellipse cx="41" rx="8.3" ry="17.3" fill="url(#scope-glass)"/>
+    <path d="M42-12q4 3.5 4 10" fill="none" stroke="#bff9ff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="38" cy="-7" r="1.6" fill="#fff"/>
+    <path d="M36 8q2 6 5 6" stroke="#899aff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
+      </section>
     </aside>
   </section>
-
   <section class="details" aria-labelledby="details-heading">
-    <div id="anchors"></div>
     <div class="detail-heading">
-      <div>
-        <h2 id="details-heading" tabindex="-1">关系明细</h2>
-        <p id="filter-status" aria-live="polite"></p>
-      </div>
+      <h2 id="details-heading" tabindex="-1" data-icon="stack">关系明细<span id="filter-status" role="status"></span></h2>
+      <nav class="topics" aria-label="按主题找关系">
+        <a href="#topic/geometry">几何</a>
+        <a href="#topic/temperature">温度</a>
+        <a href="#topic/settlements">聚落</a>
+        <a href="#topic/music">骨笛</a>
+      </nav>
       <div class="detail-actions">
-        <button class="compare-shortcut" type="button" aria-controls="compare-toggle" hidden>两科对照</button>
-        <a class="clear-filter" href="#view-all" hidden>查看全部关系</a>
+        <label class="search" data-icon="search">
+          <input type="search" placeholder="搜索学科、知识点或问题" aria-label="搜索学科、知识点或问题">
+        </label>
+        <label class="type-picker">
+          <select aria-label="筛选关系类型"><option value="">全部类型</option></select>
+          <span data-icon="chevron"></span>
+        </label>
       </div>
     </div>
-    <p class="no-relations" hidden>这两科暂无直接关系。</p>
-    <div class="list" role="region" aria-labelledby="details-heading" tabindex="0">
-<table role="table">
-  <thead role="rowgroup">
-    <tr role="row">
-      <th role="columnheader" scope="col">编号</th>
-      <th role="columnheader" scope="col" style="width:21%">学科 A · 知识点（出处）</th>
-      <th role="columnheader" scope="col" style="width:8%">类型</th>
-      <th role="columnheader" scope="col" style="width:21%">学科 B · 知识点（出处）</th>
-      <th role="columnheader" scope="col">关联说明与可直接问的话</th>
-      <th role="columnheader" scope="col" style="width:8%">依据</th>
-    </tr>
-  </thead>
-  <tbody role="rowgroup"></tbody>
-</table>
+    <div class="selection-bar" hidden>
+      <span></span>
+      <button type="button" class="compare-shortcut">两科对照</button>
+      <button type="button" class="clear-results" data-icon="reset">清除筛选</button>
+    </div>
+    <div class="geometry-intro" hidden>
+      <svg viewBox="0 0 192 118" role="img" aria-label="在长方形纸板上，从左下角原点向右四格、向上三格，到达点（4，3）">
+        <defs>
+          <pattern id="squares" x="21" y="11" width="16" height="16" patternUnits="userSpaceOnUse">
+            <path d="M0 16V0H16" fill="none" stroke="#bdc7fa" stroke-width="1.5"/>
+          </pattern>
+        </defs>
+        <rect x="21" y="11" width="144" height="80" fill="url(#squares)" stroke="#a8b7ea"/>
+        <path stroke="#5055ad" stroke-width="1.7" d="M21 3V91H179M17 8l4-5 4 5m149 79 5 4-5 4" fill="none"/>
+        <path d="M21 43H85V91" stroke="#7062e7" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+        <circle cx="85" cy="43" r="5" fill="#ff913d" stroke="#fff" stroke-width="1.5"/>
+        <g fill="#383a82" font-size="13" font-weight="600">
+          <text x="91" y="36">(4, 3)</text><text x="7" y="106">O</text><text x="81" y="107">4</text><text x="7" y="47">3</text>
+          <text x="5" y="12">y</text><text x="183" y="95">x</text>
+        </g>
+      </svg>
+      <div>
+        <h3>几何与坐标</h3>
+        <p>从数轴上的距离，到用坐标定位。现在收录了七上《绝对值》和七下《平面直角坐标系》里的相关内容。</p>
+        <a href="#explore/K64">去劳动课看看，图纸上的 (4, 3) 画在哪儿？</a>
+      </div>
+    </div>
+    <p class="no-relations" hidden></p>
+    <div class="list" role="region" aria-labelledby="details-heading">
+      <table role="table">
+        <thead role="rowgroup" class="sr-only">
+          <tr role="row">
+            <th scope="col">编号</th><th scope="col">知识点</th><th scope="col">关系类型</th>
+            <th scope="col">关联的知识点</th><th scope="col">这些知识有什么联系</th><th scope="col">依据</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup"></tbody>
+      </table>
     </div>
   </section>
+  <dialog class="sky-view" aria-label="放大学科图谱"></dialog>
 </div>
 <section id="curriculum" class="reading" hidden></section>
 <section id="exploration" class="reading" hidden></section>
 <section id="learning" class="reading" hidden></section>
 </main>
-
 <footer id="notes"></footer>
 </div>
-</body></html>
+</body>
+</html>

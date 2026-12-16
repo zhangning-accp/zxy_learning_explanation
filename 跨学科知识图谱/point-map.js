@@ -1,4 +1,4 @@
-import { el, svg } from "./dom.js";
+import { el, svg, icon } from "./dom.js";
 
 // 只有共用教材知识点 ID 或已经核对的图谱节点 ID，才跨记录连线。
 export function buildNetwork(relations, describe) {
@@ -217,4 +217,123 @@ export function pointExplorer(network, root, initial, details, walks = []) {
   }
   show(selected);
   return host;
+}
+
+// 把关联密集的学科排在相邻位置。窄屏改用四排，给手指留出足够空间。
+const constellation = {
+  art:   [9, 32, 12, 11], labor: [25, 12, 36, 9], bio: [49, 11, 62, 11],
+  chem:  [71, 15, 88, 10], pe: [91, 25, 89, 36], hist: [33, 40, 24, 31],
+  phy:   [62, 43, 66, 38], music: [85, 54, 87, 59], chn: [18, 59, 10, 56],
+  geo:   [45, 62, 40, 53], math: [73, 75, 64, 65], it: [92, 85, 88, 83],
+  mor:   [8, 83, 15, 81], eng: [30, 86, 38, 85], sci: [55, 87, 62, 88]
+};
+
+export function renderSky(subjects, pairs, counts) {
+  const canvas = document.querySelector(".map-canvas");
+  const sky = canvas.querySelector(".universe");
+  const defs = svg("defs");
+  sky.prepend(defs);
+  const stars = svg("g", { class: "stars", "aria-hidden": true });
+  sky.querySelector(".edges").before(stars);
+  // 固定星点位置，学科切换或窗口缩放时不会闪烁。
+  for (let i = 1; i <= 195; i++) {
+    const x = (i * .75487767 % 1) * 100 + "%";
+    const y = (i * .56984029 % 1) * 100 + "%";
+    const r = i % 17 ? .45 + (i % 6) * .12 : 1.35;
+    stars.append(svg("circle", { cx: x, cy: y, r, opacity: .23 + (i % 5) * .13 }));
+  }
+
+  const planets = subjects.map(({ id, name }) => {
+    const count = counts.get(id);
+    const label = name + "，" + count + " 条关系";
+    const node = svg("a", { class: "node s-" + id, href: "#view-" + id, "aria-label": label });
+    const light = svg("linearGradient", { id: "light-" + id, x2: ".35", y2: "1", class: "s-" + id });
+    light.append(svg("stop", { offset: "0" }), svg("stop", { offset: "1" }));
+    defs.append(light);
+    const disc = svg("g", { class: "planet" });
+    const mark = icon(id);
+    for (const [key, v] of Object.entries({ x: -13, y: -13, width: 26, height: 26 })) mark.setAttribute(key, v);
+    disc.append(svg("circle", { class: "aura", r: 28 }), svg("circle", { class: "node-ring", r: 24 }),
+      svg("circle", { r: 22, fill: "url(#light-" + id + ")" }), mark);
+    const text = svg("text", { class: "node-name" }, name);
+    node.append(svg("title", {}, label), svg("circle", { class: "hit", r: 23, fill: "transparent" }), disc, text);
+    sky.append(node);
+    return { id, node, disc, text, count };
+  });
+  const edges = [...pairs].map(([pair, count]) => {
+    const [a, b] = pair.split(" ");
+    const line = svg("path", { "data-subjects": pair, "stroke-width": .55 + .54 * Math.sqrt(count) });
+    sky.querySelector(".edges").append(line);
+    return { a, b, line };
+  });
+
+  const resize = new ResizeObserver(([{ contentRect: { width, height } }]) => {
+    if (!width || !height) return;
+    const narrow = width < 530, positions = new Map();
+    const unit = Math.min(1.34, Math.max(.72, Math.min(width / 790, height / 410)));
+    planets.forEach(({ id, node, disc, text, count }, i) => {
+      const coords = constellation[id];
+      const angle = i / planets.length * 2 * Math.PI;
+      const [u, v] = coords ? coords.slice(narrow ? 2 : 0) : [50 + 40 * Math.cos(angle), 50 + 38 * Math.sin(angle)];
+      const x = width * u / 100, y = (height - 12) * v / 100;
+      const scale = (narrow ? .79 : unit) * (.89 + Math.sqrt(count) * .049);
+      positions.set(id, { x, y, radius: 24 * scale });
+      node.setAttribute("transform", "translate(" + x + " " + y + ")");
+      disc.setAttribute("transform", "scale(" + scale + ")");
+      text.setAttribute("y", 24 * scale + (narrow ? 16 : 20));
+    });
+    for (const { a, b, line } of edges) {
+      const from = positions.get(a), to = positions.get(b);
+      const dx = to.x - from.x, dy = to.y - from.y;
+      const length = Math.hypot(dx, dy);
+      // 直线经过第三个学科时绕开它，避免看起来像是多了一条关系。
+      let bend = 0;
+      for (const [key, p] of positions) {
+        if (key === a || key === b) continue;
+        const t = ((p.x - from.x) * dx + (p.y - from.y) * dy) / (length * length);
+        if (t <= .08 || t >= .92) continue;
+        const d = ((p.x - from.x) * dy - (p.y - from.y) * dx) / length;
+        const gap = p.radius + 6 - Math.abs(d);
+        if (gap > 0 && gap > Math.abs(bend)) bend = d < 0 ? -gap : gap;
+      }
+      const mx = from.x + dx / 2 - 2.6 * bend * dy / length;
+      const my = from.y + dy / 2 + 2.6 * bend * dx / length;
+      line.setAttribute("d", "M" + from.x + " " + from.y + " Q" + mx + " " + my + " " + to.x + " " + to.y);
+    }
+  });
+  resize.observe(canvas);
+
+  const frame = document.querySelector(".map-frame");
+  const dialog = document.querySelector(".sky-view");
+  const expand = frame.querySelector(".enlarge");
+  frame.querySelector("summary").addEventListener("click", e => {
+    if (dialog.open) e.preventDefault();
+  });
+  function setExpanded(on) {
+    expand.title = on ? "退出放大" : "放大图谱";
+    expand.setAttribute("aria-label", expand.title);
+    expand.replaceChildren(icon(on ? "shrink" : "expand"));
+  }
+  expand.addEventListener("click", () => {
+    if (dialog.open) return dialog.close();
+    frame.open = true;
+    dialog.append(frame);
+    setExpanded(true);
+    dialog.showModal();
+    expand.focus();
+  });
+  dialog.addEventListener("close", () => {
+    document.querySelector(".overview").prepend(frame);
+    setExpanded(false);
+    expand.focus({ preventScroll: true });
+  });
+  frame.querySelector(".show-results").addEventListener("click", event => {
+    event.preventDefault();
+    if (dialog.open) dialog.close();
+    requestAnimationFrame(() => {
+      const details = document.getElementById("details-heading");
+      details.focus({ preventScroll: true });
+      details.scrollIntoView({ block: "start" });
+    });
+  });
 }

@@ -1,0 +1,362 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "8e5e727bba89a0788cc1bc6863f4b41fc1b930dfeeba8b70beb7aa78ed38d0b9"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128135",
+    "C-hist_tb_63_7a-128136",
+    "C-hist_tb_63_7a-128137",
+    "C-hist_tb_63_7a-128138"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chem_api_v1243-97161",
+      "decision": "排除",
+      "note": "战争性质改变和物质变化中的性质含义不同。",
+      "origin": "检索",
+      "fingerprint": "60e8bf1f6c7492ca342d05792f682aa42367913ce42f15635d82d94443845af8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-mor_rj_63_7a-75267",
+      "decision": "排除",
+      "note": "战争胜负材料无法检验生命特质。",
+      "origin": "检索",
+      "fingerprint": "140c135f4d8ad6db2b651499fd41d4226a9d3dad7e1407276143e96591768a5b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "讨论用人和分工，材料不足以评价人生价值。",
+      "origin": "检索",
+      "fingerprint": "162766f5449f3718c685e3e9a42ef3ec0797146f7c4dff62babf785d5e4e0000"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169791",
+      "decision": "排除",
+      "note": "史家记事不能当作寓言体裁例题。",
+      "origin": "检索",
+      "fingerprint": "01995acadc9b0de7d2d3bb991b90ed76c51700208d9e0faf9e819f9592ea7bb1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169563",
+      "decision": "待核",
+      "note": "若选《垓下歌》，先核文本出处和意象任务。",
+      "origin": "检索",
+      "fingerprint": "b0c6d333af4685b590e19e0bd01368d1deb0a61488b2b6bcbb1b0ba36375ee64"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-MATH7A-40327",
+      "decision": "排除",
+      "note": "两军力量变化没有等量关系和等式同加的条件。",
+      "origin": "检索",
+      "fingerprint": "a3b5448bfa9240302a91ec66c86af101b6e6ebcc9fa41db6f6b0bf44abb8e6a6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-MATH7A-40328",
+      "decision": "排除",
+      "note": "两军胜负没有等式同乘除的推导任务。",
+      "origin": "检索",
+      "fingerprint": "7b9af03ad445b6d9dd7f572dd27ff29901bed9bbc465f337a12a96d58f3f01de"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169734",
+      "decision": "排除",
+      "note": "单看胜负回顾不能用问卷筛选来判定成因。",
+      "origin": "检索",
+      "fingerprint": "d64966ab1d80b9d96d09457ae2906fce1a1daeed361baa4f62220fcb55ee26b9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-art_api_v1502-140043",
+      "decision": "复用",
+      "note": "先区分山水画与地图的用途。古城另用地图和遗址图定位。",
+      "edge": "K850",
+      "origin": "检索",
+      "fingerprint": "c7ea44552fa0352f4967b4e2d1ffe25957a46402be70fdba68558e62e9bdbaf1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-art_api_v1503-140071",
+      "decision": "待核",
+      "note": "须先选定可比较的汉代美术实物，定都材料不够。",
+      "origin": "检索",
+      "fingerprint": "2133fbf117760c104613cbb8574846f914949f08a112b287735f3d12e373b0f1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-bio_api_v1202-93342",
+      "decision": "排除",
+      "note": "化石的分层规律无法确定汉代城址。",
+      "origin": "检索",
+      "fingerprint": "9881f612f9a68208fd445301dd5e06840458f68ac8e0626decd2e9e981b6c79f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-MATH7A-40432",
+      "decision": "排除",
+      "note": "“建立”在朝代与角平分线题中意义不同。",
+      "origin": "检索",
+      "fingerprint": "8efeada34b9b1a99102367c0411bc53341c811bce1361423e621bdc08d53359e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-MATH7B-40590",
+      "decision": "待核",
+      "note": "要有统一的原点、尺度和城址坐标才能比较位置。",
+      "origin": "检索",
+      "fingerprint": "d34450dea9e2bf23eeb8d6fa4a8289253071cc3dfcbd110b7157087bfa187c49"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-GEO7A-011",
+      "decision": "排除",
+      "note": "定位都城无跨时区的计时问题。",
+      "origin": "检索",
+      "fingerprint": "c1ad1d8a6d0d1b4f1e38b61fd422b4db2463de21ef377172558f24bcc272025c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-GEO7A-032",
+      "decision": "排除",
+      "note": "城址与现代市区的范围差异不涉及海陆变迁。",
+      "origin": "检索",
+      "fingerprint": "40b1605073981d0adf1aa1e47fdd9c124d37e217a0fc2d920d4533cc182a76de"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "排除",
+      "note": "不能以各地农谚解释定都长安。",
+      "origin": "检索",
+      "fingerprint": "5ed1f5ef787116d8d353a39258f6c1d4c325555d8560e1894f59b4e4d75ab5d0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "汉初政策不宜类比为班级集体建设。",
+      "origin": "检索",
+      "fingerprint": "bfea8f61a6d9fd70f1a9398b8100ba2fbf2726221f7212a70b7e5eeff60afe0a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "复用",
+      "note": "经济和生态两种成效已有读证据的任务。还乡材料缺少生态结果。",
+      "edge": "K20",
+      "origin": "检索",
+      "fingerprint": "cf039beabb6b31c064ab442bfcb9d5bb788921c82a4b68bb6285026f6fd1823c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "减轻赋税与降低排放的对象及机制不同。",
+      "origin": "检索",
+      "fingerprint": "a0a0f76b44b7e418593b836914e0735859e2d52944aa3024332a42ac8bbaeddf"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75297",
+      "decision": "排除",
+      "note": "休养生息措施不能衡量个人的生命价值。",
+      "origin": "检索",
+      "fingerprint": "b9dcec61cc13a9e6dbbfaeaf3b16e69e4eeda1acc7c391c7f9ed39633db62b0a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-GEO7A-044",
+      "decision": "待核",
+      "note": "还乡不等于人口分布已知，需分地区户籍和时间资料。",
+      "origin": "检索",
+      "fingerprint": "21b7a0d4cb2f1a5f6f56d751ad0fcdd1e65cff1dc492f4b0a63b8ced110ef5c5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "政治和亲与解决同学矛盾的条件不同。",
+      "origin": "检索",
+      "fingerprint": "186a668358b9a765632839bb7cbb54e5e026d66d37a2b8817c58c1af55c69eaa"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1577-172461",
+      "decision": "复用",
+      "note": "农田积水已有水利与根系关系。本课缺少文景时期特定工程的材料。",
+      "edge": "K170",
+      "origin": "检索",
+      "fingerprint": "17f9ee51570ebb3a6d08487302771aa074469a291afcc8e255c21fe2bdd3bd39"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "待核",
+      "note": "须补都江堰在文景时期的材料才可讨论其对当时收成的作用。",
+      "origin": "检索",
+      "fingerprint": "897a4a903ee77cf79432262830ebca4428ba698d92e7dab43d0bd36fdd82c5b3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "待核",
+      "note": "缺少明确时间、地点和灾种，赈济记录不足以还原水旱原因。",
+      "origin": "检索",
+      "fingerprint": "cade93f21cbc9119047d5c1e7eaf6dbb641c972fc5748ca56ca828e357b4d1b6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "复用",
+      "note": "区分材料支持的成效已有例子。国库积累不能提供生态指标。",
+      "edge": "K20",
+      "origin": "检索",
+      "fingerprint": "4dae0088c80e8de222daf49211c2baead121687cec1e8daf1588955205323122"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "待核",
+      "note": "需核具体农谚和年代，不能用后世习俗还原当时的农事。",
+      "origin": "检索",
+      "fingerprint": "02694f607f960575f60e123e86968a58abc16de96bf877a86b28bd596c8380e0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-GEO7A-048",
+      "decision": "待核",
+      "note": "地区发展差异需要同一时期可比的资料，不能直接套现代指标。",
+      "origin": "检索",
+      "fingerprint": "0f006e873ce7b4912c7b85a449f7f88380ee298e98860b6d1c67bad2cdbd70fc"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "减轻徭役和化学节能没有共同过程。",
+      "origin": "检索",
+      "fingerprint": "d621b7997eefa6ce463664ec2a12c08a5c1916da692bd925886a7dbaaa095dfe"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-math_api_v1539-216538",
+      "decision": "采纳",
+      "edge": "K873",
+      "note": "138 的汉景帝田租与 137 比较。216538 要求明确比较基准。300 份是例数，同收成、只算田租。",
+      "origin": "独立补查",
+      "fingerprint": "2fd600ecec5e1a949461cf55856576d13ad35e5d6f8732444e5a0b0f1e57f32c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-chn_api_v1623-169236",
+      "decision": "采纳",
+      "edge": "K874",
+      "note": "用 169236 检查材料支持的判断范围。教材所述国家积累不等于逐户记录，不据此否定整体发展。",
+      "origin": "独立补查",
+      "fingerprint": "716c745d4d4cdffadd9ec4e7a44b6e4b10c73f96b09d22249db59bd763337b2d"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-math_api_v1319-227462",
+      "decision": "采纳",
+      "edge": "K875",
+      "note": "227462 的固定比例解决收成和田租同时变化的问题。只在给定比例的简化例题中使用，不复原具体地区的征收过程。",
+      "origin": "独立补查",
+      "fingerprint": "c25c56ed389a38ecfee659fcf6d84b2100848f44c94f0f68141b0d035b0e0dc3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-geo_api_v1577-172461",
+      "decision": "采纳",
+      "edge": "K876",
+      "note": "128137 说明劳动力，172461 说明农田用水条件。两块田均为假设，不把现代水利项目写成汉初史实。",
+      "origin": "检索",
+      "fingerprint": "90e181fb3a423d68f0ce21f4946c7792f6e3bc5b155a9d6a02c9313095d43c0b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "采纳",
+      "edge": "K877",
+      "note": "128137 的措施与预期效果对照 204077 的治理行动和指标。荒田复耕为待核效果示例，不能由命令推出。",
+      "origin": "检索",
+      "fingerprint": "5b3312b8aecac284ce420ff491cb6f251a5337603dde2674f99b3dd56e06fc26"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-GEO7A-015",
+      "decision": "采纳",
+      "edge": "K878",
+      "note": "128136 给出都城与今地，015 提供地图符号和比例。参照未央区汉长安城遗址区资料，古城范围不能套用现代行政区。",
+      "origin": "独立补查",
+      "fingerprint": "84cb81092d8253d31ea9eb41535f374640394aac45ef154876c794bbbfd004c7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169728",
+      "decision": "采纳",
+      "edge": "K879",
+      "note": "169728 支持为表达目的安排叙事。128134 到 128135 的分界重在目标和对手，不以人物相同替代事件分析。",
+      "origin": "独立补查",
+      "fingerprint": "c28c4edbc3184e52f6a3e69deedd45962ba3ad68cbe9f00717283172ed8be601"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-mor_rj_63_7a-75262",
+      "decision": "采纳",
+      "edge": "K880",
+      "note": "借 75262 的分工与配合分析 128135 善于用人。依据《史记·高祖本纪》南宫谈话，不能断为胜负唯一原因。",
+      "origin": "独立补查",
+      "fingerprint": "a31e164ea0a88dd7b9588deb439e5d32b7c8d8c85fe3ca0a201f2d851f249f91"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "采纳",
+      "edge": "K881",
+      "note": "138 的重农和减轻负担与 172660 的农时窗口相连。避开农忙为设问，不能从中推断各地具体徭役日程。",
+      "origin": "检索",
+      "fingerprint": "7f2c2e4176ef504d6bf96c19211eb985be61b8af0d8bc6ef866905764ced42f2"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-hist_tb_63_7a-128135",
+      "note": "对照 128134。共同反秦与楚汉相争需区分对手和目标，底库易混标记不改作先修。刘邦回顾属于一方陈述。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128136",
+      "note": "分开称帝、定都和地方制度。郡县与分封两条先修都保留，128131 沿用已收入的 hist-standards。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128137",
+      "note": "128132 为直接先修。比较还乡、人力和恢复生产，十五税一只作田租比例。不能把算式当成农户全部负担。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128138",
+      "note": "区分政策、国家储备和各户生活。用汉景帝时的三十税一对照，不把税率推及整个文景时期。"
+    }
+  ],
+  "recheck": false,
+  "evidence": {
+    "K873": "138 的汉景帝田租与 137 比较。216538 要求明确比较基准。300 份是例数，同收成、只算田租。",
+    "K874": "用 169236 检查材料支持的判断范围。教材所述国家积累不等于逐户记录，不据此否定整体发展。",
+    "K875": "227462 的固定比例解决收成和田租同时变化的问题。只在给定比例的简化例题中使用，不复原具体地区的征收过程。",
+    "K876": "128137 说明劳动力，172461 说明农田用水条件。两块田均为假设，不把现代水利项目写成汉初史实。",
+    "K877": "128137 的措施与预期效果对照 204077 的治理行动和指标。荒田复耕为待核效果示例，不能由命令推出。",
+    "K878": "128136 给出都城与今地，015 提供地图符号和比例。参照未央区汉长安城遗址区资料，古城范围不能套用现代行政区。",
+    "K879": "169728 支持为表达目的安排叙事。128134 到 128135 的分界重在目标和对手，不以人物相同替代事件分析。",
+    "K880": "借 75262 的分工与配合分析 128135 善于用人。依据《史记·高祖本纪》南宫谈话，不能断为胜负唯一原因。",
+    "K881": "138 的重农和减轻负担与 172660 的农时窗口相连。避开农忙为设问，不能从中推断各地具体徭役日程。"
+  }
+}

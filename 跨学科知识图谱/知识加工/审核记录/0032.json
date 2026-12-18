@@ -1,0 +1,358 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "b01f81e58852671fc674365047dad646fa264fa9498b21efe36558b696b38dd7"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128149",
+    "C-hist_tb_63_7a-128150",
+    "C-hist_tb_63_7a-128151",
+    "C-hist_tb_63_7a-128152"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-chn_api_v1617-169819",
+      "decision": "采纳",
+      "note": "困境中的行动能支持人物评价，张骞脱身后仍然西行是可核查的细节。",
+      "edge": "K899",
+      "origin": "检索",
+      "fingerprint": "13ca63fb630fc0d62d3448c10ad19ffc0021100c0b6ae9d82b3fe70683621a8e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75231",
+      "decision": "排除",
+      "note": "能背出两次出使年份只说明记忆情况，记忆和理解的层次无法判断张骞出使的影响。",
+      "origin": "检索",
+      "fingerprint": "9c4a0cff8089548343d62255ba656d33701539f1d86f9a335761e0efa551c546"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "出使使团有多人同行，但本点没有使团内部共同议事或分工协作的材料。",
+      "origin": "检索",
+      "fingerprint": "b0576120d3fe2b933b48ea022fe7f6ddaacc35f3e6c78e45f39a7e66924155cd"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-chn_api_v1617-169578",
+      "decision": "排除",
+      "note": "阅读滋养写作讨论积累与创作，人物事迹能否证明坚毅由 169819 直接处理。",
+      "origin": "检索",
+      "fingerprint": "d7465b2b75aa8c421eedb5ac64b1cf70d6add5341217d6637f50641d9117ebc9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-chn_api_v1617-169575",
+      "decision": "排除",
+      "note": "本点缺少面对不同听众换用合适话语的具体对话，不能替张骞编写外交辞令。",
+      "origin": "检索",
+      "fingerprint": "e3d61e54f8fb35e499a43eb81668558baf074ac13494204aaab138dbca20a4e5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-ENG7B-58078",
+      "decision": "排除",
+      "note": "出使为已发生的历史事件，一般现在时和现在进行时的场景区别无助于核实两次出使。",
+      "origin": "检索",
+      "fingerprint": "ac7f7448388beda0d8699c524e656325dadadca26ace92e81644120ca3274e9a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "种子的品质是种植指标，与人物品质同词异义。",
+      "origin": "检索",
+      "fingerprint": "20f42ed8e651b206ac6519a6f029f261ad90c5a0f393afd52f8b16b8c1dce8bc"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75214",
+      "decision": "排除",
+      "note": "初中生制定生活计划与使者接受外交任务的条件不同，不能据此分析出使目标。",
+      "origin": "检索",
+      "fingerprint": "180732bb56515275d3d449d92498a4dcfcc09fdec95255551f7f6c8e253a637d"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1157-86305",
+      "decision": "排除",
+      "note": "现代西塔尔与小提琴合奏不能证明这两件乐器曾沿汉代商路同时传播。",
+      "origin": "检索",
+      "fingerprint": "62015f9d57813c643c426d7c406ffd5a06b543e8f90adbcc690cd2e92327b4c8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1677-186172",
+      "decision": "采纳",
+      "note": "辨读音乐图像时先核乐器姿态和年代，不能凭唐代画反推汉代具体运输。",
+      "edge": "K902",
+      "origin": "检索",
+      "fingerprint": "5f7a43a72108e6f0a08c1c3e2939cddc66d624cda448b4e70c617cfe20c90093"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1677-186149",
+      "decision": "排除",
+      "note": "贾湖骨笛的测音材料无法说明汉代商路上的乐器来自哪里。",
+      "origin": "检索",
+      "fingerprint": "5861ad635ea340ad2e89d75505a1fce6ae6ff57c00e9169b0dad9eb07827ba90"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1157-86283",
+      "decision": "排除",
+      "note": "辨认配器中突出主题的音色需要乐曲材料，商路上的乐器名称没有提供音响证据。",
+      "origin": "检索",
+      "fingerprint": "5be5fe542498e5329a8f665f60e3ce6bbf19b354551ab787d7865a3bb3d646af"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134389",
+      "decision": "排除",
+      "note": "吹管乐器发声依赖空气振动，无法据此确定丝路上乐器的传播时间或方向。",
+      "origin": "检索",
+      "fingerprint": "abaef99fc002554cf5fd75ec287daf66fb4341502c1b60c0d857421d2b6c0105"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134390",
+      "decision": "排除",
+      "note": "必须先找到具体弓弦乐器的年代与路线证据，不能把所有传入的乐器都当作拉弦乐器。",
+      "origin": "检索",
+      "fingerprint": "a2ba012af8f5d7e361332e35f48a40fae8cfc567cd6513e8eca4e8540f9fa8b1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134394",
+      "decision": "排除",
+      "note": "膜的振动能解释鼓的声音，史料未给出沿这条路线传播的具体鼓类。",
+      "origin": "检索",
+      "fingerprint": "a4d5ed0453c6d3ee9f50b2c8c4c1bad5abb9122620d3fd23ac9861bfb230aa31"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134401",
+      "decision": "排除",
+      "note": "当代民族乐器调查可以记录现有分布，但仅凭今天某处常见某乐器无法还原汉代路线。",
+      "origin": "检索",
+      "fingerprint": "abbc69448edcbe5301dd681668dfcf41a0e2d84461d2d78798ff9c0f74da46f7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-bio_api_v1202-93341",
+      "decision": "排除",
+      "note": "生物演化需要跨地层化石证据，这里的器物和文献回答人类贸易行程，研究对象与推断方式均不同。",
+      "origin": "检索",
+      "fingerprint": "bacfcd4a60a099b3441395d706621a206d9da84f750c95e7f3f007409f6c8c43"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-chn_api_v1617-169798",
+      "decision": "采纳",
+      "note": "用交接丝绸、商人停步两种动作表现物品继续前行，直接检验能否区分直达与转运。",
+      "edge": "K904",
+      "origin": "检索",
+      "fingerprint": "cb1e713d8c35b8aa15cf64b5201072afceb9490be22fc8808cdb8c10634e9b08"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40429",
+      "decision": "排除",
+      "note": "航程出现拐弯并未给出等分角的几何约束。",
+      "origin": "检索",
+      "fingerprint": "e716c031d462039bea5c7be76215144bb37c4b47ad26236016dbd07d359c777c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "古代航路的沿用与教师职业的历史传承只有一般性时间联系。",
+      "origin": "检索",
+      "fingerprint": "470fa6d71d6e49e69d2faa355d00099b93ae1af07d90e73874a06886a3501085"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40450",
+      "decision": "排除",
+      "note": "标准跑道半圆和直道的几何规律不能直接套到跨海航线上。",
+      "origin": "检索",
+      "fingerprint": "81c05e3779d8cd95049d632f127fe93d090987fff5403a83028334768e284af6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40413",
+      "decision": "排除",
+      "note": "没有给出同一比例尺下须复制的距离，尺规复制线段不能判断途中换乘。",
+      "origin": "检索",
+      "fingerprint": "d995975718d8426ffc0313a35c9a631be4b2f30ff10a759db7cbc94fc17cd70e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-phy_api_v1389-119341",
+      "decision": "排除",
+      "note": "材料没有沿海与沙漠同条件温差观测，不能用昼夜温差解释海路经过哪些港口。",
+      "origin": "检索",
+      "fingerprint": "b3b4656064f80f62f1bfdc52271888e25875614847374d73d0621f41e5e1d42d"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "水资源年际变化和水旱灾害需要河流或降水资料，此处说的是经海路交换货物。",
+      "origin": "检索",
+      "fingerprint": "1fd305476f48266185b9d3f9cf3913ed073cd9e667737daa6e7ba5b43998e888"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-labor_api_v1793-199571",
+      "decision": "排除",
+      "note": "展品征集的任务进度和边地行政管理只有“管理”一词重合。",
+      "origin": "检索",
+      "fingerprint": "f0ed158479d21a6d1dadd1d5bc6ce74d242e1c3384863d52d47abc25bb64e5d9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "汉朝派遣使者的纪年和农事安排依据的节气属于不同时间问题。",
+      "origin": "检索",
+      "fingerprint": "42bb4596c71ef15ee331a5b5522e03dac20acbf2cecbd65799519f271b7c2e1e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-mor_rj_63_7a-75215",
+      "decision": "排除",
+      "note": "班超奉命出使的时间线不包含初中生活规划怎样持续调整的材料。",
+      "origin": "检索",
+      "fingerprint": "dc74c4e7e065708396deca75993e194388fdaa3a7e0e22eda8c5225bed2d80f3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "ZJY-979-041",
+      "decision": "排除",
+      "note": "运动负荷管理依据身体反应调控强度，与西域都护的管理职责无关。",
+      "origin": "检索",
+      "fingerprint": "20168bad5a45fa9a725f16a827be0292f0dab535a2fa2d9e3dea3c3e61b06299"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7A-57914",
+      "decision": "排除",
+      "note": "社团广告中的时间地点用于报名，单凭信息项同名无法说明西域都护的作用。",
+      "origin": "检索",
+      "fingerprint": "48da08638a02d905e455c31d5fea3c52e14118dfb4b88a951f9fd33b15b3a134"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7A-57935",
+      "decision": "排除",
+      "note": "集体生日活动用日期安排庆祝，不能核定两次历史派遣的先后。",
+      "origin": "检索",
+      "fingerprint": "4d439402aa9de7e395c36b0ada056b211d3a20a0d03f546bf1e8120f219ee3a7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7B-58081",
+      "decision": "排除",
+      "note": "本点没有天气观测或预报材料，不能把使者停步原因推定为某一场天气变化。",
+      "origin": "检索",
+      "fingerprint": "1016e541e6cbc98ca27b40f9201fccf34efb3b727ec2f3a8ba9e7cf8ec16d151"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-GEO7A-011",
+      "decision": "排除",
+      "note": "公元 73 年与 97 年对应两次出使，两地的地方时差无法解释年份不同。",
+      "origin": "检索",
+      "fingerprint": "822f553ec15f86fd81b2b1912f3c0ba2592fd638d8b9817090f525b65fa87295"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75297",
+      "decision": "采纳",
+      "note": "用道法课衡量社会贡献的方法，比较出使的目标与带给后来者的实际帮助。",
+      "edge": "K900",
+      "origin": "独立补查",
+      "fingerprint": "79160b1636f6b19f7578ceb9e1d3ac091c0698fcefe4ba68f11292656c65a0c0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-GEO7A-046",
+      "decision": "采纳",
+      "note": "从商队需要的水和补给寻找绿洲聚落的作用，解释可能的绕行。",
+      "edge": "K901",
+      "origin": "独立补查",
+      "fingerprint": "60b1e7b6659bb98a2898463c27475cf18979c2739d4a820960aa153da2df945f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-GEO7A-018",
+      "decision": "采纳",
+      "note": "《汉书》明确写到了步行段，按图例换线型可以避免误画成全程乘船。",
+      "edge": "K903",
+      "origin": "独立补查",
+      "fingerprint": "c07f8beb876be6ba69be67d505b4658344c8d09414118f10f344f3984a32877a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-labor_api_v1793-199554",
+      "decision": "采纳",
+      "note": "为合浦汉墓出土的玻璃器拟展签，遇到制造地未明的情况要限制断言。",
+      "edge": "K905",
+      "origin": "独立补查",
+      "fingerprint": "fa2f18efa21ebbab838581c9c1dab28aac249dd71ab53633a1337ea12850d6b2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "local:it-std-search",
+      "decision": "采纳",
+      "note": "原条目把两次派遣挤在一句里，按人物分开检索和核对年份可以找到混淆处。",
+      "edge": "K906",
+      "origin": "独立补查",
+      "fingerprint": "2fbc621809f6ac5663db1c828fe8b18ca79f6fa8cef8db77bd5bdcbe723e1a48"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-chn_api_v1617-169546",
+      "decision": "采纳",
+      "note": "对换两个动词，再用史书记下的实际行程核对目的地和终点。",
+      "edge": "K907",
+      "origin": "独立补查",
+      "fingerprint": "289dabb5829f516afeacbe5e96c50ec3747b7f5ef1962993faa89d9195be8250"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-hist_tb_63_7a-128149",
+      "note": "128149 原名末尾混入编校指令，保留来源码，展示名用“张骞两次出使西域”。出发时间按分册及甘肃文旅资料，区分第一次出使的目标、带回的见闻和两次往来的影响。无底库直接先修。 底库原名为「张骞通西域(将目的前移到“一”」。试接后按同一平台码将正式标题校正为「张骞通西域」。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128150",
+      "note": "128150 沿用 128149 为直接先修，说明汉朝与西域往来扩大的条件。对照联合国教科文组织的路网与绿洲资料，不把到达欧洲的商品等同于一支商队全程走完。敦煌唐代乐舞图仅用于跨时期辨证。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128151",
+      "note": "128151 对照《汉书·地理志》航程和合浦文物资料。分开写港口、航路和货物转手，避免把现代国界当成汉代路线。与陆路并列，无底库直接先修。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128152",
+      "note": "128152 沿用 128149 为直接先修，先明确西域范围。分册把班超经营西域与甘英出使并列，按《后汉书·西域传》及张掖市史志办资料拆开公元 73 年和 97 年。区分使命与实际行程，不推断都护府遗址的精确位置。"
+    }
+  ],
+  "recheck": false,
+  "evidence": {
+    "K899": "169819 用困境中的选择评价人物。128149 提到不屈不挠，结合《史记·大宛列传》所载留居与脱身后西行的先后，给出可核对的行动。K765 讨论伙伴的作用。",
+    "K900": "75297 考察行动给别人带来的实际改变。128149 对照结盟目标和带回见闻的作用。与评价个人毅力分开，不把全部商路的开辟都归于一个人。",
+    "K901": "046 从取水和居住条件认识聚落。128150 的陆路经过干旱地区，世界遗产中心对长安至天山廊道的说明涉及供水、城镇与商旅。此处作条件推演，不凭现代绿洲复原确切路线。",
+    "K902": "186172 辨析音乐图像能记录什么。128150 涉及乐器传入，敦煌研究院明确第 112 窟这幅乐舞图为中唐。K230 讨论没有声音的图像，本题进一步限制跨时代溯源。",
+    "K903": "128151 以《汉书·地理志》谌离国至夫甘都卢国步行、此后再船行的记载为例。018 教按图例辨析路段，K698 辨别地点用途。符号为本题自定，不据此确定古国今址。",
+    "K904": "169798 把叙述换成动作，128151 记载丝绸转运，合浦港资料补足转销情境。用交接和停步把人的行程与货物流通分开。仅为演示，不指认某批丝绸的实际经手人数。",
+    "K905": "据广州合浦联展资料，合浦汉墓出土过玻璃器。199554 要求区分已知和推测。K229 用细节吸引观众，这里核实展签中出土地与制造地能否互换，也不从外来风格反推具体产地。",
+    "K906": "128152 将两件事并在一处，it-std-search 分拆关键词并回到出处核所记人物与纪年，张掖市史志办资料列出永元九年对应公元 97 年。K693 查引文归属，本题辨两次不同的派遣。",
+    "K907": "169546 比较换词后的句意变化。128152 中“出使”表明派遣，所到之处须另读《后汉书·西域传》。K694 比较猜测与通知，这里区分任务目的地和行程终点。"
+  }
+}

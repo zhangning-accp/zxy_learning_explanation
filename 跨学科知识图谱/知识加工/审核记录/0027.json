@@ -1,0 +1,444 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "ded5114d8fb00a88342def03b4a910a1aca60e50c6063ad5a37eb788e7f238be"
+  },
+  "codes": [
+    "C-BIO7B-029",
+    "C-phy_api_v1475-134614",
+    "C-phy_api_v1475-134617",
+    "C-chn_api_v1562-168883",
+    "C-chn_api_v1562-168884"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-BIO7B-029",
+      "target": "ZJY-979-041",
+      "decision": "复用",
+      "note": "运动观察能比较每次深浅及频率，原边的肺通气比笼统的系统更准确。",
+      "edge": "K281",
+      "origin": "检索",
+      "fingerprint": "5d6d3ba4e4f38be1f94a858d29e0a3add58b7af1143009e71d8316a1e6fe80d7"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-phy_api_v1389-119357",
+      "decision": "复用",
+      "note": "肺泡与毛细血管间的气体扩散已在气体交换点解释，不能把整段气道都说成靠扩散。",
+      "edge": "K707",
+      "origin": "检索",
+      "fingerprint": "d204ac9ab3a84b1a237c2673fbf4b5190a5b8a5b9b87ca4b314703c8b9bbc4e2"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1562-168882",
+      "decision": "复用",
+      "note": "按组成或顺序说明系统已在消化题示范。此处换追踪对象另用说明提纲。",
+      "edge": "K13",
+      "origin": "检索",
+      "fingerprint": "a15967b188c35b7aa221542171c502216a4d8344538c5801aba3ea8093ed5cf8"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1562-168883",
+      "decision": "待核",
+      "note": "待有一份针对不同读者介绍呼吸道分工的双版本材料，避免与分段标注空气和氧的练习重复。",
+      "origin": "检索",
+      "fingerprint": "e6bdc0c97af64139e864a21a88b026a6e9c6fdf08f36da58b1f99bf587e51310"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1562-168884",
+      "decision": "采纳",
+      "note": "168884 提供分段和衔接方法，029 定位呼吸道与肺的分工。031、033 和 K286 支持换到血液运输。K13 讲顺序选择，当前任务是更换追踪对象，不能把整团空气画进血管。",
+      "edge": "K863",
+      "origin": "检索",
+      "fingerprint": "95a65697324c68d16cb41dfca4b93cf79f0df2cf3340aaa43bccf63c03afb33c"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-phy_api_v1389-119361",
+      "decision": "排除",
+      "note": "本课说明空气处理和交换，不比较扩散速率随温度的变化。",
+      "origin": "检索",
+      "fingerprint": "416c9addd2f08c997b15a94f775629dd2894305c0db7f2022f313ae299d9568b"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chem_api_v1244-97546",
+      "decision": "排除",
+      "note": "溶解速率题的搅拌、水温和颗粒大小不是呼吸系统的分工。",
+      "origin": "检索",
+      "fingerprint": "03d62b4ca33fb7fd1050997a7e6e626c0e173fd51fa5cfef3a00d8c97428eb41"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1617-169728",
+      "decision": "排除",
+      "note": "写作篇章结构不直接提供标示换气分界的方法，采用具体的提纲端点。",
+      "origin": "检索",
+      "fingerprint": "9abc76e78a018c13a7f021a66d8c44d8fb4d67e782f3afb2b13b4b73a4a65b9b"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-sci_api_v1816-203667",
+      "decision": "复用",
+      "note": "看不见水蒸气并不等于没有它。云的例子已覆盖可见性，不再按三态总目标加一条。",
+      "edge": "K115",
+      "origin": "检索",
+      "fingerprint": "a9ce436a92f9eb7804e40dc5b636785db33838ea5b21150790d630c76eb06c0c"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-BIO7B-010",
+      "decision": "复用",
+      "note": "蒸腾中液态水变成水蒸气已有专门题。",
+      "edge": "K123",
+      "origin": "检索",
+      "fingerprint": "1bec1c71c5aa25a64ba759a8e4dc9c6ed24be6ff183116e4d80d1aaf3c66bd40"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1243-97154",
+      "decision": "待核",
+      "note": "观察和判断的区别在冷瓶题处理。待有能单独验证无色气体成分的材料，再核看不见水汽的推断。",
+      "origin": "检索",
+      "fingerprint": "1eb9d023aac886a94ab7464fe7a9007c7c62c6d21adde301540c2f120a2c2918"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1243-97295",
+      "decision": "复用",
+      "note": "容器失水与是否收集到水的区别已由蒸馏题处理。",
+      "edge": "K132",
+      "origin": "检索",
+      "fingerprint": "159442feb6df0add359a521ef170b512ef6a3903a62bc88e957c0f217a467a05"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "溶液的均一稳定和气态水不可见不是同一物性。",
+      "origin": "检索",
+      "fingerprint": "cf3b2e3a11926a9cfc14a41dc372688dc10ebfa9925ea537f2c43ef1bb4c6e91"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97563",
+      "decision": "复用",
+      "note": "水分蒸发对析盐的影响已有盐田实例。本题不研究晶体。",
+      "edge": "K359",
+      "origin": "检索",
+      "fingerprint": "b8a1eb17cfa784690d77ee00710c28119fb5c9a3e5d078600b4b0c5b1eee9335"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-geo_api_v1577-172310",
+      "decision": "复用",
+      "note": "湖水蒸发后盐的去向已在湖泊收支中解释。",
+      "edge": "K130",
+      "origin": "检索",
+      "fingerprint": "cf8e7514ddc0fd02aaced950a472cbd834c68b76e30b62882da2f1a8ea81b15c"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97564",
+      "decision": "排除",
+      "note": "选择结晶方法要查溶解度，不能依据水蒸气可见性决定。",
+      "origin": "检索",
+      "fingerprint": "f2a18ae4a6985e69380405551edf99b78b53ef15164f7767266b60de9cee782e"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-sci_api_v1816-203667",
+      "decision": "复用",
+      "note": "露珠和结霜状态已有对照，冷瓶观察另查现象与推断。",
+      "edge": "K136",
+      "origin": "检索",
+      "fingerprint": "7134ec5f284b23fb72f3c19deb35b7cce691adad25daa110bc1e51df4c9ae83c"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1243-97295",
+      "decision": "复用",
+      "note": "蒸馏装置的蒸气遇冷收集到液滴已有直接题。",
+      "edge": "K133",
+      "origin": "检索",
+      "fingerprint": "d3794f2024fe977dd1cf8c1e7c740efa16c4b488be5772a5783ab4fa162f51c1"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-sci_api_v1692-188874",
+      "decision": "待核",
+      "note": "若要把冷瓶水滴和云中凝结对照，需要补核凝结位置与条件差别，不能把冷瓶当云形成的全模型。",
+      "origin": "检索",
+      "fingerprint": "1ef5d4dfd5de745711c6760ffbc8824c4d6b0b3eec761b6850d18d2df3cd2f8b"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-BIO7B-010",
+      "decision": "待核",
+      "note": "叶上水滴来源可能不同，未核实蒸腾水汽凝结和其他来源如何区分。",
+      "origin": "检索",
+      "fingerprint": "1d886aa072c7ff4b54fbbbb490372cf6502b06d67b068cdb0a44f1e9e87465c8"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1243-97154",
+      "decision": "采纳",
+      "note": "化学 97154 明确区分观察与推断，134617 补充外壁液化的可能原因。不同于 K702 的物理变化判断，不凭起水珠断定漏水或完全排除漏水。",
+      "edge": "K866",
+      "origin": "检索",
+      "fingerprint": "764302e1f3fc7e92d75f0410afcda38b696848787df6f2daa5e0d0981daf0655"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97563",
+      "decision": "排除",
+      "note": "瓶外出现液滴不能作为盐析出的证据。",
+      "origin": "检索",
+      "fingerprint": "ebdba725c2b02b0cdbf319affe6112e0048c3218cc7aca5bc43d3754dd4a9518"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "冷瓶外壁的小水珠不能说明瓶中溶液的稳定条件。",
+      "origin": "检索",
+      "fingerprint": "165e0f7d1cfa7fe842c76e15aaa97bd4b8e82e599e3be9a71a0db94595801f1d"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97589",
+      "decision": "复用",
+      "note": "加热后盐留下的解释已有原题，不能从外壁的水珠直接推断蒸发操作。",
+      "edge": "K505",
+      "origin": "检索",
+      "fingerprint": "5c6b5b671d3b569574c214814e56a4253012fc15dc1233109b77a46f3419df9e"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139765",
+      "decision": "待核",
+      "note": "读者目的目前用于选图，照片配文另用提纲。待有按说明段落取舍展板证据的实例。",
+      "origin": "检索",
+      "fingerprint": "1efbb260a9e680445935314ee46cdcbdc91b4f419dd5d68f5efa1ff5090faec0"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139766",
+      "decision": "待核",
+      "note": "层次排版与内容取舍需要两份能比较的版面，现有例子只讨论选择材料。",
+      "origin": "检索",
+      "fingerprint": "cd98f4dad3cce448d3969cc5038f4af8c7ea1e7c931932f3a79e21a20254afd4"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139770",
+      "decision": "待核",
+      "note": "选视频或照片需要明确连续动作的表现要求，仅有读者目的不足。",
+      "origin": "检索",
+      "fingerprint": "469df098d8eabcf7a21960524f7ceef13cf44752d1c119640ee76b04e06a78e8"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1434-127656",
+      "decision": "复用",
+      "note": "提醒鱼嘴留连接的先后位置已由时间顺序解决。",
+      "edge": "K843",
+      "origin": "检索",
+      "fingerprint": "6a80c88ac3eeb3599f0ac2d8cf4c35d651f3b889c2bfca553bb67ef245bc4d1a"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-labor_api_v1793-199554",
+      "decision": "待核",
+      "note": "观众想看什么可以影响展签，待有同一展品的两种读者说明样本。",
+      "origin": "检索",
+      "fingerprint": "d152065cda2515f946624acd3754761d28a19da8f08ed75c748ea2ed7f59503f"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-ENG7A-57903",
+      "decision": "排除",
+      "note": "英语句内连词不能独立解决整篇文章依据读者取舍材料的问题。",
+      "origin": "检索",
+      "fingerprint": "ae8fe2aad098bfbae9dd058edb1b60bd43ea2b6352cd05baf268e03265a897d7"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-BIO7B-026",
+      "decision": "复用",
+      "note": "食物先后经过哪些器官已有原题。本批在系统概念下侧重器官协作。",
+      "edge": "K13",
+      "origin": "检索",
+      "fingerprint": "4c666d4de1816918cf9cf4818fc3ae242c3e0bf1be00591e708ee2ec03af8133"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-labor_api_v1793-199571",
+      "decision": "排除",
+      "note": "展品征集进度管理与安排文章段落不共享具体任务。",
+      "origin": "检索",
+      "fingerprint": "ac72f046a5a4a98e2ccead2adf5de1589d8e16ae3cb19000f7daeac12206c3d5"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1434-127656",
+      "decision": "复用",
+      "note": "已有鱼纹步骤与提醒时机，不把同一例再挂到提纲设计。",
+      "edge": "K843",
+      "origin": "检索",
+      "fingerprint": "2b6a59381d172d51f3af749d59fe182020b623175cc32707efb6f7d08b43e481"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139765",
+      "decision": "采纳",
+      "note": "168884 用提纲列层次，139765 说明图文配合。观察与解释对照 97154，雾滴解释见 K864。此题只练习展板图注，不把科学推断写成照片证据。",
+      "edge": "K869",
+      "origin": "检索",
+      "fingerprint": "3f9c0010c183e9751c3291aeb8936b3fbd671f54c241c00bca48f0dee40e9a29"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7B-026",
+      "decision": "复用",
+      "note": "消化系统的组成与行进路线已有专门问题，当前缺不同的提纲任务。",
+      "edge": "K13",
+      "origin": "检索",
+      "fingerprint": "49c763ec003929df225f560eae595ff03560cf0d59a6bae1736beb77214ae577"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7A-019",
+      "decision": "复用",
+      "note": "细胞、组织和系统的层次已有排版问题。",
+      "edge": "K812",
+      "origin": "检索",
+      "fingerprint": "3b1419cc5225d8ec7c3d789d104a58deecf1ed1e9db10d0992f1d5c36aaed59f"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139766",
+      "decision": "待核",
+      "note": "要从提纲直接决定字号层次还须一份有主次标题的视觉稿。",
+      "origin": "检索",
+      "fingerprint": "f8d6709c42c8ccf11e51ea7acd82dc411e0e81acdabb8730532e6e9bb0925ff2"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139770",
+      "decision": "待核",
+      "note": "媒介取舍本身不决定说明的衔接，待有从静态图改为连续图的具体说明任务。",
+      "origin": "检索",
+      "fingerprint": "e69d3b01b80e65e414a4632fbd9698183d1cbaa1d98e42890de8a4bf25696368"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7B-027",
+      "decision": "复用",
+      "note": "被吸收的到底是什么已在措辞辨析中处理，增列一个提纲标题没有额外作用。",
+      "edge": "K817",
+      "origin": "检索",
+      "fingerprint": "4728ba0ba7839b901cceedd510d8a1c491bfdd12720ffbf541601a8b4f49a4c0"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139769",
+      "decision": "复用",
+      "note": "展示动线影响观众先看到什么已有跑步展板任务。",
+      "edge": "K739",
+      "origin": "检索",
+      "fingerprint": "3b435f94ec1a76e25b4d9f8c54e0cd79895ee6a8ea4c8216cab4a142b718ceb2"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-phy_api_v1475-134614",
+      "decision": "采纳",
+      "edge": "K864",
+      "note": "029 支持空气经呼吸道湿润，134614 区分气态水与可见雾滴。伊利诺伊大学 Physics Van 补证呼出湿空气冷却形成雾滴，是否可见还受环境湿度等影响，不能推断水分只来自鼻腔。",
+      "origin": "独立补查",
+      "fingerprint": "80d7b40e8abf956c75ef280fcee2f12a33ef2e8127a7a13b0af1430aed7b4bd5"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "ZJY-979-041",
+      "decision": "采纳",
+      "edge": "K865",
+      "note": "134614 说明看不见水蒸气。体育 041 记录呼吸变化。例题查视频能否代替观察，区别于 K280 选择数什么、K281 判断每分钟吸气量、K282 估计入血的氧。",
+      "origin": "独立补查",
+      "fingerprint": "af28f2873b23e1c8a6212c1fcd0db4b680f0819eb2840753a8ba7c21fd4d52dd"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-phy_api_v1475-134617",
+      "decision": "采纳",
+      "edge": "K867",
+      "note": "168883 要求依据读者疑问取舍材料。134617 说明冷瓶外的水滴可由气态水液化。自拟密封完好的冷瓶情境，判断应补哪一段前提。",
+      "origin": "独立补查",
+      "fingerprint": "e7bad6e9403e683904ee8e4859a0c1a4f2a745721b8d8545dc508f876e7e5de7"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-BIO7A-018",
+      "decision": "采纳",
+      "edge": "K868",
+      "note": "七上 018 强调器官协同完成某项功能，八下 168883 以目的筛选材料。查能否从器官清单读出协作，区别于 K812 的层级排版和 K13 的食物路径。",
+      "origin": "独立补查",
+      "fingerprint": "778ad98320defe1671cd5ee41473368efe2f7b5753c64d759f6236734d2ead70"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139764",
+      "decision": "采纳",
+      "edge": "K870",
+      "note": "168883 与 139764 都以受众和表达目标决定材料。例子让孩子在名称图和过程图之间作选择，区别于 K730 比较两种展览主题。",
+      "origin": "独立补查",
+      "fingerprint": "89783b05d4a1845dfeb3339003ad1d30fdfe45244994b111d3e154ecc811ee8a"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7B-033",
+      "decision": "采纳",
+      "edge": "K871",
+      "note": "用 168884 分段查缺，033 说明结合与释放。沿用 K286 的运输解释，此处关注文章从入血跳到用氧的断点。红细胞运送大部分氧，避免绝对化。",
+      "origin": "独立补查",
+      "fingerprint": "d4784d21506451d6cdcb36934ff041295ceb4a0a7164229400b8eeb9905c8a40"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-BIO7B-029",
+      "note": "BIO7B-05-032。与 030 肺通气、031 肺泡气体交换分列，沿用 K280、K281、K282、K707。七上 018 为底库推定的直接先修。029 到 030 是包含关系，不能据此改写先修。"
+    },
+    {
+      "id": "C-phy_api_v1475-134614",
+      "note": "教科版第 5 章第 3 节，活动定位。对照 134654 水蒸气输运、134657 云和 K115。新题解释呼气的可见性及运动观察的限制，不再建一条云的关系。"
+    },
+    {
+      "id": "C-phy_api_v1475-134617",
+      "note": "教科版 134617 与人教版 025 按版本分开。K702 已用于判断新物质，改查记录中的观察与解释能否分开。"
+    },
+    {
+      "id": "C-chn_api_v1562-168883",
+      "note": "第二单元写作活动 168883。围绕受众和目的整理材料，区别于 168882 选择时间、空间或逻辑顺序。"
+    },
+    {
+      "id": "C-chn_api_v1562-168884",
+      "note": "写作活动 168884。先修 168882 已有项目编号 chn-exposition。K13 已处理组成与行进顺序的区别，本次检查两段如何衔接、图注能否配合。"
+    }
+  ],
+  "evidence": {
+    "K863": "168884 提供分段和衔接方法，029 定位呼吸道与肺的分工。031、033 和 K286 支持换到血液运输。K13 讲顺序选择，当前任务是更换追踪对象，不能把整团空气画进血管。",
+    "K864": "029 支持空气经呼吸道湿润，134614 区分气态水与可见雾滴。伊利诺伊大学 Physics Van 补证呼出湿空气冷却形成雾滴，是否可见还受环境湿度等影响，不能推断水分只来自鼻腔。",
+    "K865": "134614 说明看不见水蒸气。体育 041 记录呼吸变化。例题查视频能否代替观察，区别于 K280 选择数什么、K281 判断每分钟吸气量、K282 估计入血的氧。",
+    "K866": "化学 97154 明确区分观察与推断，134617 补充外壁液化的可能原因。不同于 K702 的物理变化判断，不凭起水珠断定漏水或完全排除漏水。",
+    "K867": "168883 要求依据读者疑问取舍材料。134617 说明冷瓶外的水滴可由气态水液化。自拟密封完好的冷瓶情境，判断应补哪一段前提。",
+    "K868": "七上 018 强调器官协同完成某项功能，八下 168883 以目的筛选材料。查能否从器官清单读出协作，区别于 K812 的层级排版和 K13 的食物路径。",
+    "K869": "168884 用提纲列层次，139765 说明图文配合。观察与解释对照 97154，雾滴解释见 K864。此题只练习展板图注，不把科学推断写成照片证据。",
+    "K870": "168883 与 139764 都以受众和表达目标决定材料。例子让孩子在名称图和过程图之间作选择，区别于 K730 比较两种展览主题。",
+    "K871": "用 168884 分段查缺，033 说明结合与释放。沿用 K286 的运输解释，此处关注文章从入血跳到用氧的断点。红细胞运送大部分氧，避免绝对化。"
+  }
+}

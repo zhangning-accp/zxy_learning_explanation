@@ -1,0 +1,358 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "5cf2e0f8ddde4b8fe700cf96f9eed1afaa927f834c18031accf363df8502309c"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128153",
+    "C-hist_tb_63_7a-128155",
+    "C-hist_tb_63_7a-128156",
+    "C-hist_tb_63_7a-128157"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "资料只列工艺与使用效果，缺少蔡伦如何确定帮扶对象或参与具体服务的材料。",
+      "origin": "检索",
+      "fingerprint": "1f6be72822c74b1e44c6685470f39bf327559cb6301ce441cb7e6593c0984af8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-geo_api_v1577-172327",
+      "decision": "排除",
+      "note": "技术传播与黄河搬运泥沙塑造平原没有可核对的共同机制。",
+      "origin": "检索",
+      "fingerprint": "879fc863d4bb255c1ade8bf4772dcdcd6fa2134aaf9bef1ba271bf2e4e789ee7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-pe_api_v1759-197608",
+      "decision": "排除",
+      "note": "改进纸的原料和改进短跑技术使用的证据不同，跑步姿势和比赛表现无法衡量纸张。",
+      "origin": "检索",
+      "fingerprint": "92832f2ea18ecb0721b0876506698afb0e912e431d450edb3cc37ed2a61e0d16"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "本点记载工艺积累，没有哪位老师怎样组织教学的史料。",
+      "origin": "检索",
+      "fingerprint": "2521ce7bbbb1439613ca28794f5b3781b56ece98708f4102f1839263cb8f1722"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75293",
+      "decision": "排除",
+      "note": "总结前人经验不等于在逆境中坚持，材料没有交代蔡伦经历的具体挫折。",
+      "origin": "检索",
+      "fingerprint": "a6e34366da3aaf05883672a67eb24a730e4c0649a59ead535c9b803111529ef5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-bio_api_v1202-93370",
+      "decision": "排除",
+      "note": "书写材料的变化不能还原早期人类如何获得语言、使用火或合作。",
+      "origin": "检索",
+      "fingerprint": "d50f72785b014ed1a19233eb223cd79756aac2c4b8c944206e29e864ae3107a8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-chem_api_v1244-97542",
+      "decision": "排除",
+      "note": "纤维随水分散不能说明形成了溶液，另查滤水时留下的是哪种物质。",
+      "origin": "检索",
+      "fingerprint": "11718328d5487923554e6e29abc887e5c464d0e8bb0705a93f3cfde50fabb31c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-chn_api_v1617-169580",
+      "decision": "排除",
+      "note": "资料没有呈现写作任务中初稿、互评和修订的过程。",
+      "origin": "检索",
+      "fingerprint": "370749991b5840f9d59696ad8e72ec31b691932db78ba9a0c0952d647c3d1a11"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75293",
+      "decision": "采纳",
+      "edge": "K912",
+      "note": "128155 涉及司马迁著史经历，75293 要求辨析处境和行动。张新科文支持早期考察、遭遇挫折后继续撰写。不把遭受打击说成取得成就的必要条件。",
+      "origin": "检索",
+      "fingerprint": "0d29c0fecd217083e4cb3ff16e96c5a932001c3e126d34dbcbabef830b60c11f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "编写史书与从事教学不能划等号，两书的体例不足以说明具体教学思想。",
+      "origin": "检索",
+      "fingerprint": "0feeb7542337c726b04f9a9198892f6be162ca46844fd70ca4c19e0328dbde06"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "著书长期影响读者，但该点未给出可核对的服务对象和岗位选择，保留逆境中继续写作这一项。",
+      "origin": "检索",
+      "fingerprint": "283beb1768c3639b57f44a00b6744d29226b801ebe37019a11de2ae52bcc667c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75249",
+      "decision": "排除",
+      "note": "编纂史书的前后承接不能直接证明作者之间存在师生关系。",
+      "origin": "检索",
+      "fingerprint": "41b4b33b7b73cf0f8ea518c31c521c96fafc11b1d8de619436e09edd372c67a8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-chn_api_v1617-169783",
+      "decision": "排除",
+      "note": "本点只介绍史书和作者，缺少可像阅读《皇帝的新装》那样逐一圈出语言、比较反应的场面。",
+      "origin": "检索",
+      "fingerprint": "5cfacdfd8e7cde2aa165d7affed12a37f1cc16fa533cd450f4dc271e435abb82"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "著史确实创造精神财富，当前两书比较集中在记载范围，若要讲清分工还要补入具体编纂材料。",
+      "origin": "检索",
+      "fingerprint": "2191155a38ade5e7cbbe91a0d51e1bc8949eb414ed50c8e4d3fa0caae9cf3129"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75267",
+      "decision": "排除",
+      "note": "《汉书》接续前人著述，不能仅凭两书的先后顺序证明生命代际接续的特点。",
+      "origin": "检索",
+      "fingerprint": "5812f3a755a61361bb228472a683e7dbc49d97615c80396ff98b66ac71080cc8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "两部史书的时间断限不提供比较地区发展所需的同类指标。",
+      "origin": "检索",
+      "fingerprint": "23cb64be90a4cb8a565b52d34dae74df61ffd6e27aab22e7b39d7cc37e00990b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "宗教传播不等同于学校师生之间的教学传承，该点并无课堂实践的证据。",
+      "origin": "检索",
+      "fingerprint": "6c7cc01d3796bb4a59ada989b69791acb1ea4bdeb25cf1617f5499630afd200b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-bio_api_v1202-93342",
+      "decision": "排除",
+      "note": "佛教的传播以文献和文化遗存为证，不能从地层中化石分布推知。",
+      "origin": "检索",
+      "fingerprint": "a7a24257368782cd5eb9bd3edec8bb6a8d5c79403272cd3716a7d6fa78eb3015"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-art_api_v1503-140071",
+      "decision": "采纳",
+      "edge": "K913",
+      "note": "128156 支持佛教传入并影响艺术。国新办资料说明莫高窟始建及历代营建。140071 提供年代、地域对照表。用后世作品说明影响，不把始建年份当作每幅画的年代。",
+      "origin": "检索",
+      "fingerprint": "fff38cc532586804c1b6fea763e2a4ac76c28b5bf19f4591bdc8450b7e240713"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-geo_api_v1577-172294",
+      "decision": "排除",
+      "note": "西域交通沿线有高原和山地，文中没有气温随高度变化的资料。",
+      "origin": "检索",
+      "fingerprint": "f1c9e6b517b393a0bb0ed18ee7b0375c3c6b272579ffe6bd778bbe0f5868d290"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-GEO7A-047",
+      "decision": "采纳",
+      "edge": "K914",
+      "note": "128156 说明传播与文化影响。GEO7A-047 原始描述含宗教与地域文化。全国哲学社会科学工作办公室《新疆佛教研究》和国新办莫高窟资料说明丝路传播及多种艺术传统的融合。不能由一处壁画确定完整传播路线。",
+      "origin": "检索",
+      "fingerprint": "86625c357ba38e65cffab4ac8129b0520a610c9f187a120549210f85d622eb83"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-bio_api_v1200-93008",
+      "decision": "排除",
+      "note": "壁画内容可以体现文化交流，看见壁画的视觉形成过程却不能解释传播路线。",
+      "origin": "检索",
+      "fingerprint": "e7f060ebd1c06427a502e025cf102cb560475668bf4499cb75410c3aa18ebbc2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "教派兴起与传入的时间、地点无法说明个人怎样为他人服务。",
+      "origin": "检索",
+      "fingerprint": "6e4fe5264698bb443d32dbfbae32b8e9e831a1b2d4f6b32355079a8525bb1ff5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "同一种宗教在多地出现不能作为比较当地经济发展水平的尺度。",
+      "origin": "检索",
+      "fingerprint": "7b326963ca1a81303b2792957112f1ff80926148e22d851d6be2b69828283417"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "复用",
+      "edge": "K887",
+      "note": "若要从教师传承讲到秦汉，已有孔子私学与太学的教育时间线，沿用更具体的文化措施点。",
+      "origin": "检索",
+      "fingerprint": "3ca8560ddb3276362d08398493c33c593be4d0818da18740985af699b735574e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "秦汉经济恢复是一个历史过程，材料没有同一时期不同地区的可比指标。",
+      "origin": "检索",
+      "fingerprint": "e6124a8624d90c5c826afbbd147af19603f4da56b0f13b3a263135390e9ee343"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "本点没有降水、径流或旱涝灾害资料，不能从农业恢复反推来水状况。",
+      "origin": "检索",
+      "fingerprint": "e369f2774799906f4aaa2ce134a43bb3716a8bccc4198df204d21d21cc2b3135"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "经济恢复可作历史条件，本点没有经济和生态保护之间如何权衡的材料。",
+      "origin": "检索",
+      "fingerprint": "e31c5d909305c1014e9dad24783bfd48b03b9326b0f68b68d15b71d52c6a49f5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-pe_api_v1759-197642",
+      "decision": "排除",
+      "note": "经济恢复和间歇跑后的身体恢复观察对象、时间尺度均不同。",
+      "origin": "检索",
+      "fingerprint": "2334969f89c22597fcb8fa42496040836cb405f2310bad950ca8c0edfeb7ba99"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-labor_api_v1784-192992",
+      "decision": "排除",
+      "note": "分析菜品问题需要实际的火候和操作信息，不能解释秦汉文化传承。",
+      "origin": "检索",
+      "fingerprint": "c0aaa07bc2c44821d583babb4622fc1461fdbd1585ac5c379f6952b24af205b8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-chn_api_v1562-168882",
+      "decision": "采纳",
+      "edge": "K915",
+      "note": "128157 列出不同条件，128153 与 128156 分别支撑传承和交流的例子。168882 提供按问题选时间或逻辑顺序的办法。两组例子不包办统一和经济恢复等其余条件。",
+      "origin": "检索",
+      "fingerprint": "c37092f13b4766c14318ba96bcf3d0eeeb3a6a3e5bddfd2e06dec35199cfe0a6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_rj_63_7a-75241",
+      "decision": "排除",
+      "note": "先秦文化传承是历史背景，材料不足以说明共同建设家庭的具体做法。",
+      "origin": "检索",
+      "fingerprint": "d7bfa382c945511a9e4b9fce800de3f138c611e16d8f7a0a9306db7b055f7c39"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-chn_api_v1617-169654",
+      "decision": "复用",
+      "edge": "K886",
+      "note": "以先秦儒家经典说明汉代文化承继时，沿用已有的《论语》与五经辨析，避免把《论语》误列为五经。",
+      "origin": "独立补查",
+      "fingerprint": "819945a376de7bac46a88fab73aff698ca45ea7ef4a187f15a0c50a0fcb2f958"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "史书跨越多个朝代，不能由记载跨度推知经济发展和生态环境的关系。",
+      "origin": "独立补查",
+      "fingerprint": "077b13b4702bf8b6b8c2fa5f28ecf597e08f31fb294952b365ffaa033670d75c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-chem_api_v1244-97588",
+      "decision": "采纳",
+      "edge": "K908",
+      "note": "128153 给出造纸用的植物纤维，97588 区分能被截留的难溶物和溶在水中的盐。高平市的桑皮纸资料说明捞纸时纤维留在帘面。用现代手工抄纸说明固液分离，纸帘不等同于实验滤纸，也不复原蔡伦工序。",
+      "origin": "独立补查",
+      "fingerprint": "df30127116f5d1ff836970a93d507beafbf56762f0e7ce3b8b81dc32ffbbc0e3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-PHY8A-023",
+      "decision": "采纳",
+      "edge": "K909",
+      "note": "128153 说明植物纤维造纸，PHY8A-023 支持水未沸腾也会蒸发。高平市桑皮纸工艺记录先压榨再风干。用于区分流出和蒸发，不推断古代所有纸张采用同一干燥方式。",
+      "origin": "独立补查",
+      "fingerprint": "029966ff1a90deb0ef7e270ec0c5b214fc211ba618036a9c2cf981033c8351a9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "local:it-std-search",
+      "decision": "采纳",
+      "edge": "K910",
+      "note": "128153 区分纸的出现与蔡伦改进。甘肃《酒泉出土的古纸缀合》与湖北《造纸匠的文明演绎》支持两个不同判断。it-std-search 取自课程标准的项目归纳，学校用书待核。检索步骤为教学设计，不声称找到首位发明者。",
+      "origin": "独立补查",
+      "fingerprint": "00eb592b9bd488fed1b1ad24fcebca8d3284d9c97069b52d1ebf436aef71cb87"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-chn_api_v1617-169706",
+      "decision": "采纳",
+      "edge": "K911",
+      "note": "128155 支持史书的记载范围，128153 支持蔡伦生活的年代。169706 用时间词梳理双线。此处借双线比较两书的主要记事范围，不断言史书绝无后世附记。",
+      "origin": "独立补查",
+      "fingerprint": "8ed5d31674d0979cdc5da25907803561eba838c7de5a4ab57aac159e10b7635f"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-hist_tb_63_7a-128153",
+      "note": "128153 区分西汉已有纸、东汉蔡伦改进和后来逐步推广。西汉残纸证明当时已有纸，不能据此确定发明人。今天的手工造纸只作理解纤维成纸的例子。无直接先修。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128155",
+      "note": "128155 区分编写者的时代、记载时段和体例。班固是《汉书》主要编写者，保留他人参与的事实。无直接先修。本点是七下 128229 的先修，不能反向添加。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128156",
+      "note": "128156 区分本土兴起和外来传播。用“汉代”概括，不指定唯一传入年份或唯一路线。莫高窟只作后世影响的例子。无直接先修。本点是七上 128174 的先修。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128157",
+      "note": "128157 分清政治经济条件、前人积累与中外交流。128153 与 128156 可分别说明技术传承、文化交流，不能因此把每项成果都归于同一个原因。既有 128154、K37、K782 继续保留。无直接先修。"
+    }
+  ],
+  "recheck": false,
+  "evidence": {
+    "K908": "128153 给出造纸用的植物纤维，97588 区分能被截留的难溶物和溶在水中的盐。高平市的桑皮纸资料说明捞纸时纤维留在帘面。用现代手工抄纸说明固液分离，纸帘不等同于实验滤纸，也不复原蔡伦工序。",
+    "K909": "128153 说明植物纤维造纸，PHY8A-023 支持水未沸腾也会蒸发。高平市桑皮纸工艺记录先压榨再风干。用于区分流出和蒸发，不推断古代所有纸张采用同一干燥方式。",
+    "K910": "128153 区分纸的出现与蔡伦改进。甘肃《酒泉出土的古纸缀合》与湖北《造纸匠的文明演绎》支持两个不同判断。it-std-search 取自课程标准的项目归纳，学校用书待核。检索步骤为教学设计，不声称找到首位发明者。",
+    "K911": "128155 支持史书的记载范围，128153 支持蔡伦生活的年代。169706 用时间词梳理双线。此处借双线比较两书的主要记事范围，不断言史书绝无后世附记。",
+    "K912": "128155 涉及司马迁著史经历，75293 要求辨析处境和行动。张新科文支持早期考察、遭遇挫折后继续撰写。不把遭受打击说成取得成就的必要条件。",
+    "K913": "128156 支持佛教传入并影响艺术。国新办资料说明莫高窟始建及历代营建。140071 提供年代、地域对照表。用后世作品说明影响，不把始建年份当作每幅画的年代。",
+    "K914": "128156 说明传播与文化影响。GEO7A-047 原始描述含宗教与地域文化。全国哲学社会科学工作办公室《新疆佛教研究》和国新办莫高窟资料说明丝路传播及多种艺术传统的融合。不能由一处壁画确定完整传播路线。",
+    "K915": "128157 列出不同条件，128153 与 128156 分别支撑传承和交流的例子。168882 提供按问题选时间或逻辑顺序的办法。两组例子不包办统一和经济恢复等其余条件。"
+  }
+}

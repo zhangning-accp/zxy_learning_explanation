@@ -1,0 +1,312 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "032f9c60232d4be71bf9c7780e508c9c4ada826c012a2cff6a8fda9322e78aea"
+  },
+  "codes": [
+    "C-MATH7A-40131",
+    "C-MATH7A-40132",
+    "C-MATH7A-40133",
+    "C-MATH7A-40135"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-labor_api_v1784-192860",
+      "decision": "采纳",
+      "edge": "K944",
+      "note": "40135 判别 −2 和 −0.2 的符号和类别，192860 要核图纸尺寸与实测值。换算后只判断记录是否一致。K40 查长短方向，K793 查容许偏差，均没有比较不同单位下数值的类别。",
+      "origin": "独立补查",
+      "fingerprint": "f96f04e84a248801e9328074d964a3abd638bf29164b7954baf9c5ca095f706a"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-chem_api_v1244-97567",
+      "decision": "采纳",
+      "edge": "K945",
+      "note": "40131 用整数和分数的范围辨认有理数。97567 给出质量比，求值后核对等值写法。题中假设无损失、糖完全溶解。K3 处理分母的选择，K89 比较近似值，均与这里的精确相等有别。",
+      "origin": "检索",
+      "fingerprint": "41d36255b837d5a37807a65e6041ab3f1c0f3c24e8ed7390c53ba53db813a3c9"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-BIO7A-040",
+      "decision": "采纳",
+      "edge": "K946",
+      "note": "40132 在整分分类下细分整数，040 对照属和科的包含。只比较从小类到大类可以推出什么。K424 讨论混用标准，K654 比较两次分组，本题讨论同一分类中的层次。",
+      "origin": "检索",
+      "fingerprint": "3a7a968722ed429fb13a8c8cad393b3e35e0096ee84b481d210195c7e8a04b15"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-chn_api_v1562-168881",
+      "decision": "采纳",
+      "edge": "K947",
+      "note": "40133 观察孩子能否把定义说全，借 168881 确定“所有”修饰的对象。1/2 说明第一句不足以定义全体有理数，不能据此说这句真话是错的。区别于 40131 的具体数值识别。",
+      "origin": "独立补查",
+      "fingerprint": "68bc90768bec33131422e174f98c5679ef6ad1ab067cdc3fc1657342581ca0cb"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-chem_api_v1244-97568",
+      "note": "计算糖或盐的占比时要先排除未溶固体，136 克作分母的情境已有。新题直接取已溶质量，核对不同写法。",
+      "decision": "复用",
+      "edge": "K371",
+      "origin": "检索",
+      "fingerprint": "0865182be6ad90ca7479feabf51781c4c26395e4d6e86feeeccc4156a1f21538"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-GEO7A-008",
+      "note": "只给经纬网读图任务时，判断一个数是否为有理数不能补出另一条坐标。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "d356b7cbf4a8178230e2d54a5c3a9b013a63bffb6a78540b3a4635994d30d75c"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-GEO7A-019",
+      "note": "可借海平面解释负号。海拔例子能用有理数记，现有任务不要求判别有理数范围。",
+      "decision": "复用",
+      "edge": "K43",
+      "origin": "检索",
+      "fingerprint": "e5fd69741beaa24ac0231016317a82cf97c3a59929729833935c132f2566127b"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-PHY8A-018",
+      "note": "温度 0 ℃ 已有基准例子。分清零刻度和没有温度，无须重讲有理数定义。",
+      "decision": "复用",
+      "edge": "K27",
+      "origin": "检索",
+      "fingerprint": "b67f7fff0e1539aa3cb81814b649ed4922dfbe197c339070db7b473bdb0fb974"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-chn_api_v1617-169706",
+      "note": "两条人物时间线解决经历交会的问题，没有需要辨明的整数或分数。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "57d7f5eb65ff9e11f1cf51334873262f1313f0faa8a034ec1735134db18db98b"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-hist_tb_63_7a-128104",
+      "note": "约数年代的跨度涉及估计，给年代贴有理数标签不能提高断代精度。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "86c1fd8ca617b37291d8d10d82c1cea25ef6fa65fbac0d1efc7550c89dad7df5"
+    },
+    {
+      "source": "C-MATH7A-40131",
+      "target": "C-hist_tb_63_7a-128105",
+      "note": "考古地点和骨针等遗物不能用有理数定义来判断，约三万年仅是一个数据。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "5f01a42371c7216356e0086e711f44609146621e1e67dddb2ce567185ec30fae"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-hist_tb_63_7a-128154",
+      "note": "古代买卖题用正负表示收支方向，不能据此推出有理数的分类层次。",
+      "decision": "复用",
+      "edge": "K37",
+      "origin": "检索",
+      "fingerprint": "2279a61160e5e556686855954079e9a353e4d8ca7f604d49d589dc54a43db2a6"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-BIO7A-039",
+      "note": "鲸同时会游泳又属哺乳动物，混用分类标准已有 40134 的例子。",
+      "decision": "复用",
+      "edge": "K424",
+      "origin": "检索",
+      "fingerprint": "9a86dbc4430208f43eb8485bca2b97689336e30ca16c1bdea8cd347164e42319"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-phy_api_v1475-134403",
+      "note": "拉弦与弹拨可以同为弦振动，已有变换标准的乐器例子。分类层次另用科属。",
+      "decision": "复用",
+      "edge": "K304",
+      "origin": "检索",
+      "fingerprint": "6503a235374a3ed68bb0cdd837c0c918439b1417efe370040a926c1ebe7f6d98"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-chem_api_v1244-97567",
+      "note": "“质量分数”表示两种质量的比，不能把溶质、溶液当作数字分类的上下层。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "b29c11b2681f65227bf7aa96e53c354d97490d982a06ff5bf2945bea1a6cd7f1"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-chem_api_v1244-97568",
+      "note": "有无溶解要看实际物质，按整数和分数给质量的数值分类无法判断是否计入分母。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "b861e1d8e345bfe94ec6975abf3790ee1ce1212b85cee4a34750433a4831499f"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-GEO7A-008",
+      "note": "经线纬线合用来定位，同一地点有两个坐标不等于某个类别包含另一类。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "cfc5dd4717bd3aa7f4d6e810df7a8db6b77c00e6c4166ebe18326317cf1230bf"
+    },
+    {
+      "source": "C-MATH7A-40132",
+      "target": "C-ENG7A-57834",
+      "note": "问候和介绍姓名不要求说明属类之间的包含关系。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "68d361b895b7b80222bfef5bfb6fc8ed3e8197b814b5dd436c183c82e5233785"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-ENG7A-57935",
+      "note": "生日邀请卡需写全时间地点，内容齐备与给数学对象下定义的要求不同。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "bdf16f15fc11752ab1ac8541656b23ae3d6b788cb89827a378a875e6c8a4a80d"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-chem_api_v1244-97567",
+      "note": "仅能举出质量分数的一个数值，不能表明已完整说出有理数定义。数值识别放在 40131。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "9ca9444f20b1e45a48d4aaf8d7493d1be13726a476809856d49f7be9cf6cd589"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-chem_api_v1244-97568",
+      "note": "回忆计算公式与说清一类数的范围，所需表达依据不同。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "a18c5d981e0702ebe50ff9be25956c31f93668a3f16fc52d39fa6ab9947e0bbb"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-GEO7A-008",
+      "note": "经纬网需两条坐标确定位置，不能用于检验一句数学定义有没有概括所有对象。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "1338800df12b2440d1b247e023311de99ece617a4c0935abafc256c9ab5399ab"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-hist_tb_63_7a-128154",
+      "note": "收支例子只说明正负方向，不能以能举例代替能说全整数和分数。",
+      "decision": "复用",
+      "edge": "K37",
+      "origin": "检索",
+      "fingerprint": "ec67a6c38577c1d7ac8722c9161b9941de1cae220263feac78d88044f6baf46e"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-ENG7A-57834",
+      "note": "介绍名字只指向一个人，不能用姓名句型界定一类数的范围。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "e61f81ffb112dee79e6795a6a24195f2b6c11b10781ce2a7773ec236afca0536"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-ENG7A-57839",
+      "note": "用颜色给卡片分组只是标记手段，不能帮助判断定义能否覆盖分数。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "ca1a75b00f2783dccd4f5f65a53c261b172a44510e98195baf8c70bac07b2c18"
+    },
+    {
+      "source": "C-MATH7A-40133",
+      "target": "C-ENG7A-57842",
+      "note": "问颜色需要确定所指物件，这和判断有理数定义的范围没有可复用的具体步骤。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "8fcd579e469beef7a59813d98c4d6f0eef18c38c0e61d11b74d7e7264f6ee7dc"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-bio_api_v1200-93013",
+      "note": "辨认耳郭与鼓膜看结构位置，和辨认正负整数、分数只共享“辨认”一词。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "8bab2d618047d2fddd4a904c604fc7cb77af5931dca0809559195d2ac52c64d7"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97567",
+      "note": "溶质的正常质量占比没有负值。要查同一个数的不同写法，已接 40131。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "3f06b8067b304d13e2ede9888e96268892b3bf33ead3cfa69ea9c050c78c6093"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97568",
+      "note": "杯底固体是否入分母由溶解情况决定，单看质量数字是否为整数不能判断。",
+      "decision": "复用",
+      "edge": "K371",
+      "origin": "检索",
+      "fingerprint": "3254b255795b1ae0067b4d547a3d462a6f4f6e43106a430bff06070a7fb04393"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97569",
+      "note": "饱和质量分数已有整份溶液和 100 克水的区分。分母的确定不需要识别正负。",
+      "decision": "复用",
+      "edge": "K375",
+      "origin": "检索",
+      "fingerprint": "bf7b1aec2a28bd52f4da514573000d1caae70cfe730b1b063bfe7b9a2980b27b"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97570",
+      "note": "稀释时分母怎样变已有直接题目。增减的方向不能当成质量分数的正负。",
+      "decision": "复用",
+      "edge": "K373",
+      "origin": "检索",
+      "fingerprint": "db95186fd4eb340f99a44caf2d8dde96142d015f8a91666dc1a334a1605c000e"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97572",
+      "note": "已区分参加反应的溶质与溶液总量，按正负整分给质量分类不帮助选取反应量。",
+      "decision": "复用",
+      "edge": "K829",
+      "origin": "检索",
+      "fingerprint": "f268405cf9d8ff429f1d627ca489e164a1e8354582bf96e3769d7f90caf3cff3"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97574",
+      "note": "同一份溶液按水或总量凑份数已有题目。不把溶解度和质量分数当作数的类别。",
+      "decision": "复用",
+      "edge": "K920",
+      "origin": "检索",
+      "fingerprint": "51ad2077ab926f52d76b6107f7f171299645aeb408ef9b417920ae8403c7ddbb"
+    },
+    {
+      "source": "C-MATH7A-40135",
+      "target": "C-chem_api_v1244-97580",
+      "note": "给定浓度和总量求配料可复用等比例放大，正负分数不是配制时的独立判断依据。",
+      "decision": "复用",
+      "edge": "K509",
+      "origin": "检索",
+      "fingerprint": "2e0c4f8b8f47868145211cc9c737896ec7fba5e2351fdf3b85f07dede0c00e9a"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K944": "40135 判别 −2 和 −0.2 的符号和类别，192860 要核图纸尺寸与实测值。换算后只判断记录是否一致。K40 查长短方向，K793 查容许偏差，均没有比较不同单位下数值的类别。",
+    "K945": "40131 用整数和分数的范围辨认有理数。97567 给出质量比，求值后核对等值写法。题中假设无损失、糖完全溶解。K3 处理分母的选择，K89 比较近似值，均与这里的精确相等有别。",
+    "K946": "40132 在整分分类下细分整数，040 对照属和科的包含。只比较从小类到大类可以推出什么。K424 讨论混用标准，K654 比较两次分组，本题讨论同一分类中的层次。",
+    "K947": "40133 观察孩子能否把定义说全，借 168881 确定“所有”修饰的对象。1/2 说明第一句不足以定义全体有理数，不能据此说这句真话是错的。区别于 40131 的具体数值识别。"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "5fa65bf3e9b9a49a482e6156c511946808538f1ff2fe00b86705543634ef8766"
+  },
+  "codes": [
+    "C-chn_api_v1617-169551",
+    "C-chn_api_v1617-169552",
+    "C-chn_api_v1617-179743"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-PHY8A-020",
+      "decision": "采纳",
+      "edge": "K948",
+      "note": "169551 圈出“不忍”体会亲切感，020 用液态到固态辨认凝固。这里比较同一场景中修辞和观察各能说明什么。单次观察不能推及整个冬季，也不能把心情当成水不结冰的物理原因。区别于 K383、K384 的地域和气候比较。",
+      "origin": "独立补查",
+      "fingerprint": "3b751c8da7a324ea97a86021f3ee87902dae37b05e3fd83a5fba61b31ed9caa2"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-ENG7A-57915",
+      "decision": "采纳",
+      "edge": "K949",
+      "note": "169552 识别作者直接招呼读者的语气，迁移到 57915 写入社邀请。比较同一活动从介绍到邀请的变化，不把 Let’s 当作“看吧”的逐字翻译。K451 另核活动是否具体。",
+      "origin": "独立补查",
+      "fingerprint": "45007f2cbf29955fd671fc840aabf3a2d1f6222475859e3e2e21dae9354cb411"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-music_api_v1157-86305",
+      "decision": "采纳",
+      "edge": "K950",
+      "note": "179743 辨明谁借用了谁的动作，再为 86305 的器乐呼应写拟人化说明。题中两个短句均自拟。K300 讲辨认音色，本题为节目单选择合适的修辞，不指定哪件乐器先开口或虚构作品情节。",
+      "origin": "独立补查",
+      "fingerprint": "4aa7c63bb26edd763f29e4eb23466fa1ee2f1758a9535dd2ac12b9836dd841bc"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-art_api_v1502-140041",
+      "decision": "采纳",
+      "edge": "K951",
+      "note": "169551 读出“害羞”寄托的感情，140041 看画家怎样选择景物和笔墨引出情意。用局部设色表现“微微”，两张小稿为自拟对照，没有唯一标准画法。不同于 K847 靠增减人群呈现热闹。",
+      "origin": "独立补查",
+      "fingerprint": "858282832e7114c1647b5dcd1cc81232948e63833fb42ab68ba9d73ff5147484"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-mor_rj_63_7a-75269",
+      "note": "写水有了人的心思是拟人，读出体贴还不足以说明面对生命应当怎么行动。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "22adde6a15bc65b3e3bde7f10e05a14fad581f43917a21659a99331abe610bf6"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-MATH7A-40252",
+      "note": "山水描写没有两种正量及固定乘积，不建立反比例关系。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "aa81a29d113e3f2f43b38659029477765ad2bf4c4fe83160d7854b81c7849986"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-MATH7A-40223",
+      "note": "若追问量得多准，已有分度值和记录精度任务。描写用词没有提供测量值。",
+      "decision": "复用",
+      "edge": "K76",
+      "origin": "检索",
+      "fingerprint": "fed84a9ea32fab9eed9a306e56723ed927006bf95e20279d5036a4803927ed51"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-mor_api_v1818-204077",
+      "note": "河水看起来清与水质是否改善已有检测指标任务，不能用水的“体贴”判断治理成效。",
+      "decision": "复用",
+      "edge": "K859",
+      "origin": "检索",
+      "fingerprint": "49234346a4a796a91fd1ff5fd43d6a2b9d9d95e946d2b4bd8bc176abc273d05c"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-mor_rj_63_7a-75295",
+      "note": "把水写得体贴不能推出劳动和人的创造价值，情感词相似不作联系。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "b7cc5c227c33f136c2a01bdb3a6614bdb0e7f824a31b538ae02a9ba597028c5c"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-art_api_v1434-127657",
+      "note": "剪纸中留纸和镂空的位置决定正负形，未涉及赋予鱼人的神情。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "fd3fc2249378606ac837da5a2212ade08b69e8cfd85d5531b52f15ba9f1aa35d"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-art_api_v1500-139771",
+      "note": "做配图展板时已有照片授权和署名任务。读出人物般的神态不改变版权要求。",
+      "decision": "复用",
+      "edge": "K735",
+      "origin": "检索",
+      "fingerprint": "001b861d51f5ffaa16c0ab48b36c4883204bd86bbb04ef98cb8cd5c96e48da6b"
+    },
+    {
+      "source": "C-chn_api_v1617-169551",
+      "target": "C-BIO7A-024",
+      "note": "水藻一词没有根、茎、叶等必要的分类信息，无法支持蕨类特征辨认。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "33c5b9c0b98655afe203e5dd1eed69beba381040c4490989369f73b56cfe4305"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-music_api_v1677-186151",
+      "note": "由生活声音引出另一种艺术形象已有脚步声与联想的关系。招呼读者不是把声音改成旋律。",
+      "decision": "复用",
+      "edge": "K403",
+      "origin": "检索",
+      "fingerprint": "588963ada9b0a8df9ce7301202395f8e4c6e7c699e1a4fa810a42d926530b1b8"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-art_api_v1502-140041",
+      "note": "选景传达心情已有任务。老舍直接招呼读者和选择画面有别，另从薄雪设色对照 169551。",
+      "decision": "复用",
+      "edge": "K847",
+      "origin": "检索",
+      "fingerprint": "3c37cfe2b49e93b51ff2227a74e0a9fc63e60f833de312aaf79316e65eef850a"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-labor_api_v1793-199559",
+      "note": "以材料支撑展览主题已有选照片与书的例子。把说明改成聊天语气不能代替选证据。",
+      "decision": "复用",
+      "edge": "K752",
+      "origin": "检索",
+      "fingerprint": "6de7033d439feb7c6fc9a247c653268d5719134a0c9a8a962d7b333230112ccb"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-art_api_v1434-127652",
+      "note": "古文字取鱼的轮廓解释字形，和作者怎么称呼读者没有互用的方法。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "a33ba5feb468c3a5418f15610fe870e40883457e5e88d515f8f72a2dbd7c31e9"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-music_api_v1157-86294",
+      "note": "换编制听音色保留旧任务，改变叙述语气本身不能用来辨认改编中的乐器。",
+      "decision": "复用",
+      "edge": "K295",
+      "origin": "检索",
+      "fingerprint": "5273bb9ee09f8cfd4935614fb6ccd720896ae278a07ef97a39bef12c6a394810"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-ENG7A-57887",
+      "note": "家谱看连线和亲属关系。“招呼谁”和“与谁是什么亲属”是两件事。",
+      "decision": "复用",
+      "edge": "K567",
+      "origin": "检索",
+      "fingerprint": "ec2bd513705a73c8a4e0319e1bcf4774025ec310af48c2234a0e33e1e6bf7236"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-art_api_v1434-127653",
+      "note": "用弧线与尾鳍表现转弯需要观察形态，仅请读者去看并没有解决如何画的问题。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "fd3d8f2d4e20cc7ad38d09e8ff75947213d4cc0b15d323fbe3557e848f958c82"
+    },
+    {
+      "source": "C-chn_api_v1617-169552",
+      "target": "C-geo_api_v1578-172659",
+      "note": "文中的小雪指下雪的情景。节气和当天实况可接旧题，无须给口语味再连一条。",
+      "decision": "复用",
+      "edge": "K639",
+      "origin": "检索",
+      "fingerprint": "0192abd7f8edbcdc7b8a4127b4f574fafdcceff71f2351da5ac8bd2b51624bf5"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-mor_rj_63_7a-75260",
+      "note": "把山写成会安慰人的伙伴，不能说明人在集体生活里具体怎样合作。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "8fd8870625be3207b41edc1b1d791fa6783ece226416d662137112e156dfa840"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-chem_api_v1243-97161",
+      "note": "性质与一次变化已有雪熔化的例子。水“不忍”涉及修辞，观察证据另核 169551 与凝固。",
+      "decision": "复用",
+      "edge": "K719",
+      "origin": "检索",
+      "fingerprint": "ec1697272dcc5d81932092f45e3410a873cce5db9f4e76471d7a6816af551767"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-MATH7A-40404",
+      "note": "写一个孩子飞奔没有给出几何端点或延伸条件，无法判定直线、射线和线段。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "9025e8e5e2878f1c7fe1d4d5cb21bd8b74f70e0f0fd991da546b6bead7ed9499"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-music_api_v1157-179835",
+      "note": "识别升 4 需要听音高的变化，写声音有情绪不决定音高。另找可用比拟写节目单的重奏。",
+      "decision": "复用",
+      "edge": "K298",
+      "origin": "检索",
+      "fingerprint": "12a7b9b8ac14cafd3fc99fb7b2d6ff13068c343f0ac8044d50bb276eaa1d356d"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-bio_api_v1200-93015",
+      "note": "声音是否干扰别人已有具体场景，音乐像在聊天与是否产生干扰无必然联系。",
+      "decision": "复用",
+      "edge": "K348",
+      "origin": "检索",
+      "fingerprint": "25fd4e6581fca51b316bc428fa1bb2b4a5980215693ed093311b594cb1ef7f39"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-BIO7A-041",
+      "note": "拟人或拟物改变的是写法，无法用来判定种的数目或生物种类。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "5df1745155cd4f6d7322c3f259130be359b7aa6cc74b8630d5814f49a15cd821"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-labor_api_v1784-192912",
+      "note": "调味的用量和分次操作不涉及把人的动作借给别的事物。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "f724baa12489b60a08e4bd5b737828ff126c8097613ac665f08ce07d8707f2c7"
+    },
+    {
+      "source": "C-chn_api_v1617-179743",
+      "target": "C-BIO7A-029",
+      "note": "写人借用鸟的动作不能据此判定脊柱结构，判断脊椎动物仍需解剖特征。",
+      "decision": "排除",
+      "origin": "检索",
+      "fingerprint": "4861aad8420a750253c330352596057fc145f4e5f7252b45e72b67e77970d5f1"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K948": "169551 圈出“不忍”体会亲切感，020 用液态到固态辨认凝固。这里比较同一场景中修辞和观察各能说明什么。单次观察不能推及整个冬季，也不能把心情当成水不结冰的物理原因。区别于 K383、K384 的地域和气候比较。",
+    "K949": "169552 识别作者直接招呼读者的语气，迁移到 57915 写入社邀请。比较同一活动从介绍到邀请的变化，不把 Let’s 当作“看吧”的逐字翻译。K451 另核活动是否具体。",
+    "K950": "179743 辨明谁借用了谁的动作，再为 86305 的器乐呼应写拟人化说明。题中两个短句均自拟。K300 讲辨认音色，本题为节目单选择合适的修辞，不指定哪件乐器先开口或虚构作品情节。",
+    "K951": "169551 读出“害羞”寄托的感情，140041 看画家怎样选择景物和笔墨引出情意。用局部设色表现“微微”，两张小稿为自拟对照，没有唯一标准画法。不同于 K847 靠增减人群呈现热闹。"
+  }
+}

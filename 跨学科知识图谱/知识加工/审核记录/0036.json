@@ -1,0 +1,113 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "7c55cf4826a178ef3efa5dbe241119bc0a19b718cb7dd407ac4a496288543a74"
+  },
+  "codes": [
+    "C-chem_api_v1244-97587"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "复用",
+      "edge": "K859",
+      "note": "从可见颗粒减少能否判断溶解物也变少，已由河水对照照片与悬浊液辨析解释。",
+      "origin": "检索",
+      "fingerprint": "bd274e5878e908ab7989f13c6b7ee81e5724c387931a5da626f4b7b61b36063f"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-labor_api_v1798-200322",
+      "decision": "排除",
+      "note": "装坛配方比较盐与菜的用量，不能用滤纸上截留的多少说明配方比例。",
+      "origin": "检索",
+      "fingerprint": "dc77c2b36e4b586fe5589805b897a2544aec77c4db99514516f5182d3939a8da"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-geo_api_v1577-172410",
+      "decision": "复用",
+      "edge": "K359",
+      "note": "盐田条件与晶体析出沿用蒸发结晶，晒盐与粗盐中原有晶粒未溶原因不同。",
+      "origin": "检索",
+      "fingerprint": "2f1736c20bd6c2d538a4ef32f70410209436b696b4e05bf363433c0d736a2a3f"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-BIO7B-009",
+      "decision": "排除",
+      "note": "导管输送含无机盐的水，材料没有证明它会像滤纸一样把未溶晶粒和泥沙分开。",
+      "origin": "检索",
+      "fingerprint": "1eda3db7455d77fcbf8dccc4aa24b085e2826c02c57da440444c17a3b4e1449b"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-phy_api_v1389-119366",
+      "decision": "排除",
+      "note": "盐在水里溶解和固体熔化是不同过程，三态变化解释不了晶粒是否进入滤液。",
+      "origin": "检索",
+      "fingerprint": "7d6128521eef92d24bf2fe981088344a6667e6a423d95fafd3d18ea221fde2e7"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-phy_api_v1389-119354",
+      "decision": "复用",
+      "edge": "K709",
+      "note": "溶进水中的盐以何种微粒分散已有盐水模型，不能把未溶晶粒也画成分散的离子。",
+      "origin": "检索",
+      "fingerprint": "0630a2c32f3cc75f555eb94cd73d8d3d60d774981d3a7d27fb00c3746b2317cf"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-hist_tb_63_7a-128113",
+      "decision": "排除",
+      "note": "历史传说和考古资料的相互印证，不能单独用于判定滤纸上颗粒的成分。",
+      "origin": "检索",
+      "fingerprint": "9ef237e5aa6b37883d2ac7f6b269fd5f54405dae5364d4097bdab58f4a484a2d"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-labor_api_v1784-192992",
+      "decision": "排除",
+      "note": "菜的咸淡受多种调味因素影响，不能由口味推断分离粗盐时有多少食盐未溶。",
+      "origin": "检索",
+      "fingerprint": "b29a3783c7b90256438230f533217e2f42db5e10a1c56a1e841d0e6897add7b6"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-chn_api_v1562-168880",
+      "decision": "采纳",
+      "edge": "K922",
+      "note": "97587 说明要区分未溶食盐和实际加入量，97588 支持颗粒截留。苏州教科院例题明确未溶晶粒可被留下。168880 用可核对的观察和进一步的判断改写记录。K506 讨论成品纯度，K710 讨论肉眼与微观模型，这里判断滤渣成分。",
+      "origin": "独立补查",
+      "fingerprint": "94385021143423d61e193d420cbb49e4fb3c0b2068c4b6cc75b312cf7abe9c91"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-MATH7A-40250",
+      "decision": "采纳",
+      "edge": "K923",
+      "note": "97587 对应实际加入量和未溶食盐，40250 要求比较两个代数式的含义。8、2、1 为自设数据，1 克指未溶固体本身，不含滤纸、附着的水或其他可溶杂质。K671 假设盐全溶，K537 算产率，此处只辨投入与溶解。",
+      "origin": "独立补查",
+      "fingerprint": "bd6de56964f3cd61cb75dd3309976650fdebb49453cd640033da8e19b5c16949"
+    },
+    {
+      "source": "C-chem_api_v1244-97587",
+      "target": "C-PHY8A-004",
+      "decision": "采纳",
+      "edge": "K924",
+      "note": "97587 与 97588 支持未溶晶粒可能被截留。PHY8A-004 支持区分测量误差和真实质量。即使回收样品称量准确，少回收也可能真实发生。K504 是用水量与重算，K507、K797 比较偏差方向及抵消，此处区分测量对象和未收回部分。",
+      "origin": "独立补查",
+      "fingerprint": "3d8b4aa973cd36e38142c8f19a5eb1d4eec990e5c76012c8f25a7ea8bcb31da5"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K922": "97587 说明要区分未溶食盐和实际加入量，97588 支持颗粒截留。苏州教科院例题明确未溶晶粒可被留下。168880 用可核对的观察和进一步的判断改写记录。K506 讨论成品纯度，K710 讨论肉眼与微观模型，这里判断滤渣成分。",
+    "K923": "97587 对应实际加入量和未溶食盐，40250 要求比较两个代数式的含义。8、2、1 为自设数据，1 克指未溶固体本身，不含滤纸、附着的水或其他可溶杂质。K671 假设盐全溶，K537 算产率，此处只辨投入与溶解。",
+    "K924": "97587 与 97588 支持未溶晶粒可能被截留。PHY8A-004 支持区分测量误差和真实质量。即使回收样品称量准确，少回收也可能真实发生。K504 是用水量与重算，K507、K797 比较偏差方向及抵消，此处区分测量对象和未收回部分。"
+  }
+}

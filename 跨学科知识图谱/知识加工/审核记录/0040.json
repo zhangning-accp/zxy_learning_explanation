@@ -1,0 +1,257 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "e966e69d5232c03b9992ad808b8401881ac0d74cbb65355dc4dd28e9d61ae3a2"
+  },
+  "codes": [
+    "C-chn_api_v1617-169540",
+    "C-chn_api_v1617-169541",
+    "C-chn_api_v1617-179740"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-music_api_v1157-86254",
+      "decision": "采纳",
+      "edge": "K938",
+      "note": "169540 梳理首尾各自的作用，86254 用开头材料在对比后再现辨认 ABA。比较分段与再现的依据，假设配乐只作课堂例子。K757 讨论诗中同一意象的两个时间，本题检验两种结构能否一一对应。",
+      "origin": "检索",
+      "fingerprint": "3d48b1d0b799a6a989ecc8b6f12af18ae4d8902d1a86d2b4738fa4eca76eef90"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-art_api_v1500-139769",
+      "decision": "采纳",
+      "edge": "K939",
+      "note": "用 169540 从盼到绘到赞的结构，为 139769 选择停留区与视线先后。只在希望观众跟随原文展开的前提下这样布置。K739 解决具体动线，不替代语文对为何这样分区的说明。",
+      "origin": "独立补查",
+      "fingerprint": "e54ebdea86f1b37a5414191d33fb35754d8c86213bae221653ee522dc625b768"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-hist_tb_63_7a-128129",
+      "decision": "采纳",
+      "edge": "K940",
+      "note": "用 169541 的关键语句阐释读 128129 对应的《豳风·七月》第二章。只判断诗中人物，不能概括当时所有人的感受。K615 解释词义，K618 读的是《离骚》，此处区分劳动场景和心情证据。",
+      "origin": "检索",
+      "fingerprint": "110db8d76aac4fb027d783b4aff6c7631e565e8ac08bc69244e4681ad6ffaa11"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-music_api_v1157-86266",
+      "decision": "采纳",
+      "edge": "K941",
+      "note": "169541 以首尾关键句辨认期待和赞美，支持给 86266 的行进节奏选择使用位置。配乐可有其他理解，不把散文定为进行曲，区别于 K382 的朗读疏密。",
+      "origin": "独立补查",
+      "fingerprint": "6f4ed0fe5109cde107f2dd170eec3028325db572ce65294c62a4a902e8a0d057"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-art_api_v1436-127841",
+      "decision": "采纳",
+      "edge": "K942",
+      "note": "用 127841 的线条方向和疏密给 179740 制作段落提示。枝条是自拟图示，按画面回想后仍须核原句。K845 画山色，K761 分辨两种比喻，都没有处理段首接续。",
+      "origin": "独立补查",
+      "fingerprint": "7d0df4d1443e6c7b03a1ca0aeb3b9ff8d7e7bc6a73c9a475614c583c5e3d403f"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-ENG7A-57917",
+      "decision": "采纳",
+      "edge": "K943",
+      "note": "从 179740 移用画面次序和段首提示，帮助提取 57917 中已经学过的活动短语。短语沿用项目例子，不把假设的早餐地点和时间顺序作为统一作息。K530 另解决安排时间的问题。",
+      "origin": "独立补查",
+      "fingerprint": "112f8a8f6fda20b668b147f14b0505d085340d38b73712c660788dcd1adb1429"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-BIO7A-019",
+      "decision": "排除",
+      "note": "动物组织到个体是包含关系，不能用来说明盼、绘、赞的先后与作用。",
+      "origin": "检索",
+      "fingerprint": "bad7bb6d9619d4e7cb0fe42fc258dc70b84c8662d7eda18b4fb7bff520d24321"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-labor_api_v1784-192992",
+      "decision": "排除",
+      "note": "热菜记录回查用量和味道，并不解释文章为何把春景放在中间。",
+      "origin": "检索",
+      "fingerprint": "08f2a10c2267340e2946700c9e516232c714f309cb7a02955c59fd8d9d25bef2"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-BIO7A-020",
+      "decision": "排除",
+      "note": "花草在文中是描写对象。器官由组织构成与篇章分层没有对应任务。",
+      "origin": "检索",
+      "fingerprint": "01c63c047687567ea0da5bb72d188e774a067bdc3407dac090075556a3f71978"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-geo_api_v1578-172662",
+      "decision": "排除",
+      "note": "谷雨是节气，文中的几幅画面没有逐一标明节气。不能推出它们在谷雨前后的日期。",
+      "origin": "检索",
+      "fingerprint": "11d8e105d7703365a7e8a4d5d30f4b1d6abab1ab541fec700eb06c79e8cd0f5b"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-chem_api_v1244-97573",
+      "decision": "排除",
+      "note": "选定溶质、溶剂与判断段落作用没有可共用的依据。",
+      "origin": "检索",
+      "fingerprint": "99c4b8cdfd1193c4e6d123e24bfcfabae15c1c7548f441e1dd9974b01a013710"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-math_api_v1370-116266",
+      "decision": "排除",
+      "note": "本课没有测量距离、时间或速度，换算单位不能检验段落安排。",
+      "origin": "检索",
+      "fingerprint": "a15162357dd7064d27b08dd3fe72c49244556ce07614eee0cc3364de7302006e"
+    },
+    {
+      "source": "C-chn_api_v1617-169540",
+      "target": "C-BIO7A-003",
+      "decision": "排除",
+      "note": "显微镜用于观察微小结构，无法检验文章开头和结尾的表达作用。",
+      "origin": "检索",
+      "fingerprint": "44fa4be55d9e13594d0139c5197acdbc1049090175e776c9ba25aa42260af939"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-labor_api_v1793-199559",
+      "decision": "复用",
+      "note": "从回忆中找出小展主题已有例子。若要展出《春》的首尾，用 169540 确定观看顺序更直接。",
+      "edge": "K752",
+      "origin": "检索",
+      "fingerprint": "1184fb4ae579150d745ae6fc5fb284b843fb81f343e9a2a11c23bf7f6a5506ca"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-music_api_v1677-186151",
+      "decision": "排除",
+      "note": "给远古生活想象图配乐涉及声音的创作转化。这里需要的是比较首尾语气，另查有明确行进特点的节奏。",
+      "origin": "检索",
+      "fingerprint": "665b1d3555f6f3f5351718d0634470fa5bbbb2fccea0c3d4c939f2e81e7c8ff9"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-hist_tb_63_7a-128117",
+      "decision": "排除",
+      "note": "东周开始的政治变化与作者写春日心情的背景无关，不能见到春秋就相连。",
+      "origin": "检索",
+      "fingerprint": "7fcddc168fcf87526da7dd9253fa115935c54a9c72c11aed2db70ddfea4a8b24"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "local:it-std-search",
+      "decision": "待核",
+      "note": "若要用创作背景解释首尾，先核具体初刊或作者自述的版本及出处。当前比较句子本身，不据网络传闻推断写作动机。",
+      "origin": "检索",
+      "fingerprint": "44761d76ea1ea8df4dedffb6f103b193dc0cdaa876f974bfb5190baf9f46ddc3"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-art_api_v1502-140041",
+      "decision": "复用",
+      "note": "已用花开的动作与画面取舍读欢喜，重做一次景物增减不能增加首尾语气的判断依据。",
+      "edge": "K847",
+      "origin": "检索",
+      "fingerprint": "7f008eabea889030403ab7178b889969d19029eaf31f05a40c088410a1190ced"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-MATH7A-40250",
+      "decision": "排除",
+      "note": "两种代数式的运算对象与两句文字的情感信息不能互相验证。",
+      "origin": "检索",
+      "fingerprint": "10b7fe90819bef0033e532c16ceaf22e584a8da6321668529b990877b37a64d6"
+    },
+    {
+      "source": "C-chn_api_v1617-169541",
+      "target": "C-mor_rj_63_7a-75297",
+      "decision": "排除",
+      "note": "文中对春天的赞美不提供人物贡献和劳动成果的判断材料。",
+      "origin": "检索",
+      "fingerprint": "9efcc3712847f4aac74544b66b8557a4388e93a9e9026ffb9469c21559d97d61"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-music_api_v1157-86272",
+      "decision": "排除",
+      "note": "背诵按场景回忆，不要求把语句一律套进圆舞曲的三拍子。",
+      "origin": "检索",
+      "fingerprint": "d7375f00c008651db8413ee7dc28cfe80adccdf60abd4f6b90709fcc275d4a3e"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-pe_api_v1759-197609",
+      "decision": "排除",
+      "note": "跑段耗时和体力分配没有解释作用，不能据此确定在哪一段提示课文开头。",
+      "origin": "检索",
+      "fingerprint": "6e7b33666c21021a2c6b2e4f6d08a9536a6d75fa6ecf6cfc1923a1205563b818"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-art_api_v1436-127875",
+      "decision": "排除",
+      "note": "记录音高和起音位置需要音乐时间轴，背诵次序靠画面线索，另查线条方向和疏密。",
+      "origin": "检索",
+      "fingerprint": "7fb4b4cfd4665faa2658bb68a933ef370cbfeff8fbe76c41a32c28ab15a278ed"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-art_api_v1503-140068",
+      "decision": "排除",
+      "note": "彩陶图案的重复和对称不能提供春风段到春雨段的接续依据。",
+      "origin": "检索",
+      "fingerprint": "9b7c5cfcf725a99242c7e4dea4b0335467601435442e7a11e46f0915c8c96a2b"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-music_api_v1157-86266",
+      "decision": "排除",
+      "note": "进行曲可用于给特定句子配乐，不能从稳定的拍点得出背诵段序。另对 169541 查具体词句。",
+      "origin": "检索",
+      "fingerprint": "4ded8a47360bdb58f67c733bd1c6c6fd25e3a9e66b892728de36e75c04cfbb7b"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-music_api_v1157-86300",
+      "decision": "排除",
+      "note": "鼓点衬托歌声和控制伴奏响度不提供回忆下段文字的提示。",
+      "origin": "检索",
+      "fingerprint": "7b8fae6a4304fb4b2634e6e5be55b756196dfa21ea50da461430564304448f82"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-music_api_v1157-86329",
+      "decision": "复用",
+      "note": "已区分句子紧凑和声音响亮。按画面回忆段首仍须另找方法。",
+      "edge": "K382",
+      "origin": "检索",
+      "fingerprint": "42bf6260891482bbc6020857def52fdc13dc10983248fe42b5e0cbf52e59c18b"
+    },
+    {
+      "source": "C-chn_api_v1617-179740",
+      "target": "C-pe_api_v1759-197618",
+      "decision": "排除",
+      "note": "跑步时快慢的切换依据训练安排，不能从配速还原散文段落。",
+      "origin": "检索",
+      "fingerprint": "9f7edd5685a9be27fb93bfee9939a318bc9b4cb2f60c4db262e3eea371ebbe97"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K938": "169540 梳理首尾各自的作用，86254 用开头材料在对比后再现辨认 ABA。比较分段与再现的依据，假设配乐只作课堂例子。K757 讨论诗中同一意象的两个时间，本题检验两种结构能否一一对应。",
+    "K939": "用 169540 从盼到绘到赞的结构，为 139769 选择停留区与视线先后。只在希望观众跟随原文展开的前提下这样布置。K739 解决具体动线，不替代语文对为何这样分区的说明。",
+    "K940": "用 169541 的关键语句阐释读 128129 对应的《豳风·七月》第二章。只判断诗中人物，不能概括当时所有人的感受。K615 解释词义，K618 读的是《离骚》，此处区分劳动场景和心情证据。",
+    "K941": "169541 以首尾关键句辨认期待和赞美，支持给 86266 的行进节奏选择使用位置。配乐可有其他理解，不把散文定为进行曲，区别于 K382 的朗读疏密。",
+    "K942": "用 127841 的线条方向和疏密给 179740 制作段落提示。枝条是自拟图示，按画面回想后仍须核原句。K845 画山色，K761 分辨两种比喻，都没有处理段首接续。",
+    "K943": "从 179740 移用画面次序和段首提示，帮助提取 57917 中已经学过的活动短语。短语沿用项目例子，不把假设的早餐地点和时间顺序作为统一作息。K530 另解决安排时间的问题。"
+  }
+}

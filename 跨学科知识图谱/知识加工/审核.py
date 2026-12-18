@@ -63,6 +63,8 @@ def screen(db, batch, rows, old, additions):
         key = pair(a, b)
         if key in covered or not set(key).intersection(batch["codes"]):
             raise ValueError(f"重复或未涉及本批 {key}")
+        if batch.get("recheck") and key not in required:
+            raise ValueError(f"复核模式不能添加未审过的端点 {key}")
         covered.add(key)
         info = list(db.execute("SELECT subject FROM points WHERE code IN (?,?)", key))
         if len(info) != 2 or info[0][0] == info[1][0]:
@@ -79,7 +81,7 @@ def screen(db, batch, rows, old, additions):
                 raise ValueError(f"复用关系不存在 {edge}")
         elif decision not in ("待核", "排除") or edge:
             raise ValueError(f"无效结论或误发关系 {key}")
-        row["origin"] = "检索" if key in required else "独立补查"
+        row["origin"] = "变更复核" if batch.get("recheck") else ("检索" if key in required else "独立补查")
         row["fingerprint"] = signature(db, a, b)
     if required - covered or approved != additions.keys():
         raise ValueError(f"漏审 {required - covered}，未批准 {additions.keys() - approved}")

@@ -1,0 +1,339 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "9316c1fa2a915280d00f3c501e11542cdbb004b645f26a5c6f0372cde4c5e56b"
+  },
+  "codes": [
+    "C-BIO7B-029",
+    "C-phy_api_v1475-134614",
+    "C-phy_api_v1475-134617",
+    "C-chn_api_v1562-168883",
+    "C-chn_api_v1562-168884"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-BIO7B-029",
+      "target": "ZJY-979-041",
+      "decision": "复用",
+      "note": "运动观察能比较每次深浅及频率，原边的肺通气比笼统的系统更准确。",
+      "edge": "K281",
+      "origin": "变更复核",
+      "fingerprint": "e9acb52abf36bb3e00058b8dd52b281e822ee9597714c732b5313a6178f665a9"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-phy_api_v1389-119357",
+      "decision": "复用",
+      "note": "肺泡与毛细血管间的气体扩散已在气体交换点解释，不能把整段气道都说成靠扩散。",
+      "edge": "K707",
+      "origin": "变更复核",
+      "fingerprint": "2009ce3c69cfc76ff23a1766817e4a081636e110f49bbeef79c21ac12143cd95"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1562-168882",
+      "decision": "复用",
+      "note": "按组成或顺序说明系统已在消化题示范。此处换追踪对象另用说明提纲。",
+      "edge": "K13",
+      "origin": "变更复核",
+      "fingerprint": "6149093593db6dbb307501d10ac23b924b9a100ffe33a53e4a2ca5cc0a49048b"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1562-168883",
+      "decision": "复用",
+      "note": "补查完成。K868 已示范为解释器官协作选择材料，K863 再示范肺泡处换追踪对象。没有独立的双版本文章任务。",
+      "edge": "K868",
+      "origin": "变更复核",
+      "fingerprint": "359db44d2a6c4cde7e77d2ea6b5b976d64696df455969ac1232f8bd226edb951"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-phy_api_v1389-119361",
+      "decision": "排除",
+      "note": "本课说明空气处理和交换，不比较扩散速率随温度的变化。",
+      "origin": "变更复核",
+      "fingerprint": "e25f53dac08d8f80620a4e87061b8fce800953315e1496876038418abbfef6ee"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chem_api_v1244-97546",
+      "decision": "排除",
+      "note": "溶解速率题的搅拌、水温和颗粒大小不是呼吸系统的分工。",
+      "origin": "变更复核",
+      "fingerprint": "b5adc9091216f84b8395ea0c82150cc48f0ad6cbaee579dcb5ea277623f80ab8"
+    },
+    {
+      "source": "C-BIO7B-029",
+      "target": "C-chn_api_v1617-169728",
+      "decision": "排除",
+      "note": "写作篇章结构不直接提供标示换气分界的方法，采用具体的提纲端点。",
+      "origin": "变更复核",
+      "fingerprint": "5b14d8cfc41a9f320936e550f0d04cecf444ea136bf15d591a561537377cd8df"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-sci_api_v1816-203667",
+      "decision": "复用",
+      "note": "看不见水蒸气并不等于没有它。云的例子已覆盖可见性，不再按三态总目标加一条。",
+      "edge": "K115",
+      "origin": "变更复核",
+      "fingerprint": "75222253201112304dc99fc6e007d3cdf57810cf705599204b61a394664ccf83"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-BIO7B-010",
+      "decision": "复用",
+      "note": "蒸腾中液态水变成水蒸气已有专门题。",
+      "edge": "K123",
+      "origin": "变更复核",
+      "fingerprint": "1d83e61e7cb2fb11898bab8f5c8be0294b80d1a2bba302d8ba3da68c98fd0529"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1243-97154",
+      "decision": "复用",
+      "note": "更新后 K866 已明确观察栏和解释栏，K869 把这个区分用到白雾图注。没有验证单一气体成分的观察材料。",
+      "edge": "K866",
+      "origin": "变更复核",
+      "fingerprint": "61d722242b7f19740cecb7ef975e523f9a845ac855d56d8ea02c5cdedfab7a06"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1243-97295",
+      "decision": "复用",
+      "note": "容器失水与是否收集到水的区别已由蒸馏题处理。",
+      "edge": "K132",
+      "origin": "变更复核",
+      "fingerprint": "b22a12a484ff056d077f460ebed288bec959425c5f64c082e2621dfd91ebb875"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "溶液的均一稳定和气态水不可见不是同一物性。",
+      "origin": "变更复核",
+      "fingerprint": "8b25453a23394e56e763236aa85459a46604e9a1eb392c44956a069aa82b4080"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97563",
+      "decision": "复用",
+      "note": "水分蒸发对析盐的影响已有盐田实例。本题不研究晶体。",
+      "edge": "K359",
+      "origin": "变更复核",
+      "fingerprint": "91c0de5f30f722b4cb994a479839df0825597816ff9a88773d50524c57f23885"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-geo_api_v1577-172310",
+      "decision": "复用",
+      "note": "湖水蒸发后盐的去向已在湖泊收支中解释。",
+      "edge": "K130",
+      "origin": "变更复核",
+      "fingerprint": "101dbaf871cfdfde511d02e1190a765dcdd43540387ceefa5dc129a528fdbe41"
+    },
+    {
+      "source": "C-phy_api_v1475-134614",
+      "target": "C-chem_api_v1244-97564",
+      "decision": "排除",
+      "note": "选择结晶方法要查溶解度，不能依据水蒸气可见性决定。",
+      "origin": "变更复核",
+      "fingerprint": "224810e6bd50262790ed9e206453bb0e13786f8e4c84ff68514ce1c0617b2016"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-sci_api_v1816-203667",
+      "decision": "复用",
+      "note": "露珠和结霜状态已有对照，冷瓶观察另查现象与推断。",
+      "edge": "K136",
+      "origin": "变更复核",
+      "fingerprint": "b2f58a2d6476aee69d878b9653842bbcaf76c095b6193938551ab6baf6806531"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1243-97295",
+      "decision": "复用",
+      "note": "蒸馏装置的蒸气遇冷收集到液滴已有直接题。",
+      "edge": "K133",
+      "origin": "变更复核",
+      "fingerprint": "1c3ce8cb20cb12d79e88de7af06b64fc0bb5d831c8e40db6f6959faadbe8656e"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-sci_api_v1692-188874",
+      "decision": "待核",
+      "note": "若要把冷瓶水滴和云中凝结对照，需要补核凝结位置与条件差别，不能把冷瓶当云形成的全模型。",
+      "origin": "变更复核",
+      "fingerprint": "b6b3a1344486cee4a691cd18137ca7f387ec5fe9dc0aba718291fff78ba267ee"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-BIO7B-010",
+      "decision": "待核",
+      "note": "叶上水滴来源可能不同，未核实蒸腾水汽凝结和其他来源如何区分。",
+      "origin": "变更复核",
+      "fingerprint": "02761804171baaa6e4b81500fdcde249dcbec33dd49e27e5b99c762c7659885a"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97563",
+      "decision": "排除",
+      "note": "瓶外出现液滴不能作为盐析出的证据。",
+      "origin": "变更复核",
+      "fingerprint": "9c34320128263925190568bf680e38b4f776ffcca3c237058450d2d1e093001f"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "冷瓶外壁的小水珠不能说明瓶中溶液的稳定条件。",
+      "origin": "变更复核",
+      "fingerprint": "241618867685d981fa354a069682cfb83bc8695d90adbb229b085fa860b6cf07"
+    },
+    {
+      "source": "C-phy_api_v1475-134617",
+      "target": "C-chem_api_v1244-97589",
+      "decision": "复用",
+      "note": "加热后盐留下的解释已有原题，不能从外壁的水珠直接推断蒸发操作。",
+      "edge": "K505",
+      "origin": "变更复核",
+      "fingerprint": "d7ea1edc454e0443c5fcaeb256dde7d51635e2f6fabfe3f78a997c3135fc72c0"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139765",
+      "decision": "复用",
+      "note": "针对两组读者选图由 168883 与 139764 负责，展板上的具体图注由 K869 负责，不交叉复制同题。",
+      "edge": "K870",
+      "origin": "变更复核",
+      "fingerprint": "6cb19e443523f6a71846cd33e3c9032538bbe8f0ef364d615aae4a5949103f62"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139766",
+      "decision": "待核",
+      "note": "层次排版与内容取舍需要两份能比较的版面，现有例子只讨论选择材料。",
+      "origin": "变更复核",
+      "fingerprint": "17340fc204424e554f1243a2e9770189dbc24002d59e8e0374502d9758c3755b"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1500-139770",
+      "decision": "待核",
+      "note": "待核针对不同读者的同一段实拍材料。仅按已定提纲选取连续画面只能支持提纲节点，尚不能证明读者需求改变了媒介选择。",
+      "origin": "变更复核",
+      "fingerprint": "05fb6f13a145887fa80e63d425a59e2a03e033e7de6207334b08ecf20e1044d8"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-art_api_v1434-127656",
+      "decision": "复用",
+      "note": "提醒鱼嘴留连接的先后位置已由时间顺序解决。",
+      "edge": "K843",
+      "origin": "变更复核",
+      "fingerprint": "04d7a2105ee299bc4f9cd53b89c98b9b1582ddc8bb34a4ed4618d16d996ef977"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-labor_api_v1793-199554",
+      "decision": "待核",
+      "note": "观众想看什么可以影响展签，待有同一展品的两种读者说明样本。",
+      "origin": "变更复核",
+      "fingerprint": "b450950c2ecd42b62d5a4a9f4fcc099c81707b01848aee346637ec8286467815"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-ENG7A-57903",
+      "decision": "排除",
+      "note": "英语句内连词不能独立解决整篇文章依据读者取舍材料的问题。",
+      "origin": "变更复核",
+      "fingerprint": "91023e7b09f2b287830f314bb85fdad7261528d17034dfc4b591bb1899b80cbd"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-BIO7B-026",
+      "decision": "复用",
+      "note": "食物先后经过哪些器官已有原题。本批在系统概念下侧重器官协作。",
+      "edge": "K13",
+      "origin": "变更复核",
+      "fingerprint": "fd4f21d8cb8ad027bec6b2f469450f35b9d0e4b7b869d0cfb271e374d95fa817"
+    },
+    {
+      "source": "C-chn_api_v1562-168883",
+      "target": "C-labor_api_v1793-199571",
+      "decision": "排除",
+      "note": "展品征集进度管理与安排文章段落不共享具体任务。",
+      "origin": "变更复核",
+      "fingerprint": "29fa403cd7756962fe5345ff057d4417857fbd337fac022257dd4798b9f1bbac"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1434-127656",
+      "decision": "复用",
+      "note": "已有鱼纹步骤与提醒时机，不把同一例再挂到提纲设计。",
+      "edge": "K843",
+      "origin": "变更复核",
+      "fingerprint": "47c74203ba4cd7518409c03875f5cb8745b36393fef5d761bcc7e98e966d2f14"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7B-026",
+      "decision": "复用",
+      "note": "消化系统的组成与行进路线已有专门问题，当前缺不同的提纲任务。",
+      "edge": "K13",
+      "origin": "变更复核",
+      "fingerprint": "14cc5913ca582453fd676fe1be9d0d7afd9fd0e5b34e73a972ebce9cff875a4d"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7A-019",
+      "decision": "复用",
+      "note": "细胞、组织和系统的层次已有排版问题。",
+      "edge": "K812",
+      "origin": "变更复核",
+      "fingerprint": "fc1d706bd5e9dfaa0fcb1ec216886e5ba8dff531b8cdff25608b427e8b03e2be"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139766",
+      "decision": "待核",
+      "note": "提纲三个小标题能选取关键帧，不能单靠它们决定版面字号和对比。仍待主次标题及两版对照。",
+      "origin": "变更复核",
+      "fingerprint": "8f2e75512abebaacdad657abacbebbea499bc70220f410879d14ba6f7c49f08a"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139770",
+      "decision": "采纳",
+      "note": "新增冷瓶观察记录 K866 及图注 K869 后，可以用三个阶段的说明提纲从连续画面中选帧。与 K869 单幅照片区分观察和解释的任务分开。",
+      "edge": "K872",
+      "origin": "变更复核",
+      "fingerprint": "b193f35e17fa6bdee0fea4156603fcbcb336380f4d15ec35e8b94de5f4fba834"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-BIO7B-027",
+      "decision": "复用",
+      "note": "被吸收的到底是什么已在措辞辨析中处理，增列一个提纲标题没有额外作用。",
+      "edge": "K817",
+      "origin": "变更复核",
+      "fingerprint": "31b1706d42c50f00ea512780c46780aa3be73fed7a3c92e8ed68ccd84a24438e"
+    },
+    {
+      "source": "C-chn_api_v1562-168884",
+      "target": "C-art_api_v1500-139769",
+      "decision": "复用",
+      "note": "展示动线影响观众先看到什么已有跑步展板任务。",
+      "edge": "K739",
+      "origin": "变更复核",
+      "fingerprint": "6ced0e62e43d8329754b69974399769e8c120f28bc8dc66875bdff327481017f"
+    }
+  ],
+  "checks": [],
+  "recheck": true,
+  "evidence": {
+    "K872": "语文八下 168884 支持按小标题检查说明层次和衔接，人美七上 139770 比较瞬间与连续变化。用三段提纲筛选连续图像是项目设计。情境来自 K866，不用照片断言水珠来源，若没有该阶段必须如实记录。"
+  }
+}

@@ -60,10 +60,12 @@ def append_points(db, curriculum, items, codes):
 
 
 def trial(db, draft, out):
-    batch = prepare(db, draft["codes"], draft["limit"])
+    batch = prepare(db, draft["codes"], draft["limit"], draft.get("recheck", False))
     if batch["version"] != draft["version"]:
         raise ValueError("审核期间图谱或原包已变化，请重新检索")
     c, g, u = [read(DATA / (f + ".json")) for f in ("curriculum", "relations", "updates")]
+    if batch["recheck"] and draft["add"]:
+        raise ValueError("复核模式只处理已审配对，不新增教材点")
     old = {r["id"] for r in g["relations"]}
     added = append_points(db, c, draft["add"], batch["codes"])
     if {v["id"] for v in draft["checks"] if v["note"].strip()} != added:
@@ -90,16 +92,28 @@ def trial(db, draft, out):
             walks.add(signature)
             g["walks"].append(w)
     screen(db, batch, draft["decisions"], old, changes)
-    c["source"]["智启离线资料"] = draft["sourceNote"]
-    u.insert(0, draft["update"])
-    validate(c, g)
-    validate_updates(u, g)
-    out.mkdir()
-    for name, doc in [("curriculum", c), ("relations", g), ("updates", u)]:
-        (out / (name + ".json")).write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", "utf-8")
-    with tempfile.TemporaryDirectory() as preview:
-        export_data(out, preview)
+    if added and not draft["sourceNote"].strip():
+        raise ValueError("缺少核对日期或版本说明")
+    if draft["sourceNote"].strip():
+        c["source"]["智启离线资料"] = draft["sourceNote"]
+    if not added and not changes:
+        # 仅记录“待核、排除、复用”，不应给家长制造一条没有新内容的更新。
+        if not draft["decisions"]:
+            raise ValueError("本批没有需要保存的审核记录")
+        out.mkdir()
+    else:
+        if not draft["update"]:
+            raise ValueError("缺少面向读者的更新记录")
+        u.insert(0, draft["update"])
+        validate(c, g)
+        validate_updates(u, g)
+        out.mkdir()
+        for name, doc in [("curriculum", c), ("relations", g), ("updates", u)]:
+            (out / (name + ".json")).write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", "utf-8")
+        with tempfile.TemporaryDirectory() as preview:
+            export_data(out, preview)
     report = {k: draft[k] for k in ("version", "codes", "limit", "decisions", "checks")}
+    report["recheck"] = batch["recheck"]
     report["evidence"] = {v["rel"]["id"]: v["note"] for v in draft["rels"]}
     (out / "审核.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", "utf-8")
     print("试接通过", out)

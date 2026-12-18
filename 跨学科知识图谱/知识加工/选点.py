@@ -31,19 +31,21 @@ def details(db, code):
     return p
 
 
-def prepare(db, codes, limit):
+def prepare(db, codes, limit, recheck=False):
+    if not codes or not isinstance(limit, int) or limit < 1:
+        raise ValueError("需要至少一个起点和正整数上限")
     fresh, done = revisit(db, codes, history())
     skip = done | {pair(r["source"], r["target"]) for r in fresh}
-    rows = fresh + 候选(db, codes, limit, skip=skip)
+    rows = fresh if recheck else fresh + 候选(db, codes, limit, skip=skip)
     targets = list(dict.fromkeys(codes + [r["target"] for r in rows]))
     return {"version": dict(db.execute("SELECT name,value FROM meta")),
-            "codes": codes, "limit": limit, "points": {i: details(db, i) for i in targets}, "candidates": rows}
+            "codes": codes, "limit": limit, "recheck": recheck, "points": {i: details(db, i) for i in targets}, "candidates": rows}
 
 
 def export(batch):
     # 原始描述和先修依据仅落在被忽略的本地目录。没有候选的起点仍保留在 JSON。
     (OUT / "待审.json").write_text(json.dumps(batch, ensure_ascii=False, indent=2) + "\n", "utf-8")
-    draft = {k: batch[k] for k in ("version", "codes", "limit")}
+    draft = {k: batch[k] for k in ("version", "codes", "limit", "recheck")}
     draft.update(add=[], rels=[], checks=[], sourceNote="", update={},
                  decisions=[dict(source=r["source"], target=r["target"], decision="", note="")
                             for r in batch["candidates"]])
@@ -65,11 +67,12 @@ if __name__ == "__main__":
     parser.add_argument("--book", help="底库册号，如 bio7b")
     parser.add_argument("--lesson", help="底库课名，完整匹配")
     parser.add_argument("--limit", type=int, default=8)
+    parser.add_argument("--recheck", action="store_true", help="只复核材料变化的已审配对")
     args = parser.parse_args()
     with closing(open_db()) as db:
         codes = select(db, args.codes, args.book, args.lesson)
         start = perf_counter()
-        batch = prepare(db, codes, args.limit)
+        batch = prepare(db, codes, args.limit, args.recheck)
         export(batch)
         print(len(codes), "个起点，", len(batch["candidates"]), "对候选，耗时",
               round(perf_counter() - start, 2), "秒。见本地/待审.json 和 候选.csv")

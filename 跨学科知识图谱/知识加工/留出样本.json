@@ -1,0 +1,170 @@
+[
+  {
+    "edge": "K572",
+    "source": "C-art_api_v1500-139728",
+    "target": "C-chn_api_v1562-168880",
+    "reason": "从长卷里的视角变化区分画面证据和关于作画位置的推断。"
+  },
+  {
+    "edge": "K729",
+    "source": "C-art_api_v1500-139764",
+    "target": "C-mor_rj_63_7a-75264",
+    "reason": "先商定共同目标，再从各自喜欢的照片中挑出能合成主题展板的一组。"
+  },
+  {
+    "edge": "K416",
+    "source": "C-BIO7A-015",
+    "target": "C-MATH7A-40223",
+    "reason": "区分录像里逐个数清的分裂次数与推算整片叶子的估计数。"
+  },
+  {
+    "edge": "K52",
+    "source": "C-BIO7B-014",
+    "target": "C-chem_api_v1243-97348",
+    "reason": "追踪光合作用产物里的碳原子，区分物质来源和能量来源。"
+  },
+  {
+    "edge": "K593",
+    "source": "C-chem_api_v1244-97583",
+    "target": "C-MATH7A-40257",
+    "reason": "给稀释任务中的原液质量和密度代入正确位置，换算需要量取的体积。"
+  },
+  {
+    "edge": "K91",
+    "source": "C-chem_api_v1243-97472",
+    "target": "C-phy_api_v1389-119412",
+    "reason": "用放热的密封袋区分物质有无进出和能量向哪里传递。"
+  },
+  {
+    "edge": "K634",
+    "source": "C-chn_api_v1617-169575",
+    "target": "C-geo_api_v1578-172662",
+    "reason": "判断“谷雨前后”可以怎样写进学校播种通知，保留农谚适用条件。"
+  },
+  {
+    "edge": "K651",
+    "source": "C-chn_api_v1617-169654",
+    "target": "C-hist_tb_63_7a-128124",
+    "reason": "用历史材料核对《论语》所记人物和作者身份的区别。"
+  },
+  {
+    "edge": "K687",
+    "source": "C-ENG7B-58080",
+    "target": "C-GEO7A-037",
+    "reason": "比较两个月的降水图，判断英文报道能否据此断言下雨天数更多。"
+  },
+  {
+    "edge": "K452",
+    "source": "C-ENG7A-57915",
+    "target": "C-phy_api_v1475-134401",
+    "reason": "按乐器调查的实际分工，用英语说明社团能否招收不会演奏的记录员。"
+  },
+  {
+    "edge": "K191",
+    "source": "C-GEO7A-015",
+    "target": "C-hist_tb_63_7a-128103",
+    "reason": "地图上三个遗址的位置能否单独证明迁徙先后。"
+  },
+  {
+    "edge": "K113",
+    "source": "C-GEO7A-038",
+    "target": "C-PHY8A-025",
+    "reason": "借水蒸气遇冷液化的条件解释迎风坡降水需要什么。"
+  },
+  {
+    "edge": "K320",
+    "source": "C-hist_tb_63_7a-128107",
+    "target": "C-phy_api_v1475-134403",
+    "reason": "同一支骨笛按制作材料或主要振动部位分组时，归类怎样变化。"
+  },
+  {
+    "edge": "K421",
+    "source": "C-hist_tb_63_7a-128106",
+    "target": "C-BIO7A-027",
+    "reason": "从果核判断植物种类，还需要哪些材料才能支持遗址里发生过栽培。"
+  },
+  {
+    "edge": "K184",
+    "source": "C-labor_api_v1793-199601",
+    "target": "C-GEO7A-035",
+    "reason": "根据一段时间的昼夜温度变化判断喜温花卉的播种时机。"
+  },
+  {
+    "edge": "K454",
+    "source": "C-labor_api_v1793-199553",
+    "target": "C-ENG7A-57925",
+    "reason": "向不同读者登记跨年归还日期，用英语明确月份并补足年份。"
+  },
+  {
+    "edge": "K857",
+    "source": "C-MATH7B-40752",
+    "target": "C-mor_api_v1818-204078",
+    "reason": "年排放量折线中的局部高点能否证明长期达峰。"
+  },
+  {
+    "edge": "K668",
+    "source": "C-MATH7A-40317",
+    "target": "C-GEO7A-043",
+    "reason": "从人口与密度反推面积，分辨含未知数的等式和已知量的算式。"
+  },
+  {
+    "edge": "K20",
+    "source": "C-mor_api_v1818-204075",
+    "target": "C-chn_api_v1623-169236",
+    "reason": "检查河水变清的照片能否支持收入增加的判断，补全缺失的证据。"
+  },
+  {
+    "edge": "K688",
+    "source": "C-mor_rj_63_7a-75262",
+    "target": "C-ENG7B-58068",
+    "reason": "核查合作小组的即时分工，选择询问全组当前任务的英文问句。"
+  },
+  {
+    "edge": "K313",
+    "source": "C-music_api_v1157-86329",
+    "target": "C-art_api_v1436-127841",
+    "reason": "用点的大小和疏密分别表现马蹄的力度和节奏。"
+  },
+  {
+    "edge": "K232",
+    "source": "C-music_api_v1677-186149",
+    "target": "C-phy_api_v1475-134389",
+    "reason": "解释管内有空气却不一定发声，辨认骨笛发声时的振动部位。"
+  },
+  {
+    "edge": "K274",
+    "source": "C-pe_api_v1759-197634",
+    "target": "C-PHY8A-002",
+    "reason": "给跳远测量找准零刻线，判断误把尺端当作零刻线会产生什么影响。"
+  },
+  {
+    "edge": "K282",
+    "source": "ZJY-979-041",
+    "target": "C-BIO7B-031",
+    "reason": "区分运动记录里的呼吸频率和从肺泡进入血液的氧气量。"
+  },
+  {
+    "edge": "K591",
+    "source": "C-PHY8A-006",
+    "target": "C-MATH7A-40252",
+    "reason": "固定跑程时，用平均速度与用时的乘积写出反比例关系。"
+  },
+  {
+    "edge": "K624",
+    "source": "C-PHY8A-039",
+    "target": "C-bio_api_v1200-93007",
+    "reason": "比较凸透镜实验与眼睛的调焦方式，判断改变的是光屏位置还是晶状体形状。"
+  },
+  {
+    "edge": "K138",
+    "source": "C-sci_api_v1816-203641",
+    "target": "C-phy_api_v1389-119333",
+    "reason": "要比较风速怎样改变蒸发快慢，找出还需要保持相同的条件。"
+  },
+  {
+    "edge": "K173",
+    "source": "C-sci_api_v1692-188865",
+    "target": "C-geo_api_v1577-172369",
+    "reason": "在简化的水量收支模型中，用年均降水和蒸发估算多年平均径流。"
+  }
+]

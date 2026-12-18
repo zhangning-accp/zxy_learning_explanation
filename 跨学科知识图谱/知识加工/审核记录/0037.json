@@ -1,0 +1,234 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "3811625c780fcd747e5bc64ecd2e1ed4784ac51277f0ab7d7b416f67b88f6dc5"
+  },
+  "codes": [
+    "C-chem_api_v1244-97541",
+    "C-chem_api_v1244-97544",
+    "C-chem_api_v1244-97549"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-MATH7A-40257",
+      "decision": "采纳",
+      "edge": "K925",
+      "note": "化学 97541 要检查生成物和未反应完的物质，同册 97619、97621 支持中和产物与过量判断。数学 40257 用同一式子代入两组数据。仅设盐酸和氢氧化钠水溶液，生成的盐和剩余的碱都溶解。数字是项目模拟记录，未引入操作。K829 已知余量反求消耗量，这里用余量是否为零判定名单。",
+      "origin": "独立补查",
+      "fingerprint": "077dd9d493828a6300788dda00c9dd59abec659cde3a859f4c7b1d580c9ec3c3"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-phy_api_v1389-119357",
+      "decision": "采纳",
+      "edge": "K926",
+      "note": "化学 97544 说明刚接触时的分界与充分混合后的状态。物理 119357 解释分子怎样越过原来的分界，不把宏观混匀全部归因于扩散，也不用颜色分布证明乙醇浓度。K823 对照不同混合物的照片，K721 讨论已均匀的盐水，这里追问液体刚接触时两侧分子的运动。",
+      "origin": "检索",
+      "fingerprint": "b27160e721337dad176b268db0c327e844e0413751f5eebc3e6b31a29feb932c"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-BIO7A-011",
+      "decision": "采纳",
+      "edge": "K927",
+      "note": "生物 011 定位叶绿体的结构与功能，化学 97549 解释选择溶剂要看目标成分。亚利桑那州立大学资料核对色素与结构，北大《大学化学》核对叶绿素的溶解性。题设已知是含叶绿素的绿叶提取液，不凭绿色鉴定成分或纯度，无实验步骤。",
+      "origin": "独立补查",
+      "fingerprint": "dd04a4258c3ebe81d0cb716c639e3f5ea0afc37380f5ef4b13df41272f16e385"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-BIO7B-021",
+      "decision": "采纳",
+      "edge": "K928",
+      "note": "生物 021 底库包含维生素等食物成分。化学 97549 用目标物的溶解性解释为什么一张表的范围更小。核对 NIH 维生素 C、E 条目。两张表是按教学目标假设的对照示例，不声称真实水提物绝无脂溶性成分。K533 只辨食品是否是混合物。",
+      "origin": "检索",
+      "fingerprint": "f9729ba99645e4f8a89693ca206cd20f4da5ce223a2cd932795921df5d4da97e"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-phy_api_v1389-119361",
+      "decision": "排除",
+      "note": "扩散速度描述微粒散开的快慢，不能告诉我们哪种反应物剩下或生成了什么。",
+      "origin": "检索",
+      "fingerprint": "91dd53c45cebe8614c63b25bb8e3f3167511e2bfa9c1376f7fcedf865d8ce26f"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "起跑要辨认发令信号，反应后判断成分要查物质去向。两处的“反应”含义不同。",
+      "origin": "检索",
+      "fingerprint": "6bfbaca4ab3312bd3c2a1a563c38f48f51ba7d178835dd85e8836ed13096cdc0"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-chn_api_v1617-169472",
+      "decision": "排除",
+      "note": "《猫》里分辨所见和猜测已有 K398。即使指出液体清亮只是观察结果，仍需核对具体反应与余量才能列出溶质，本题采用代数式求值。",
+      "origin": "检索",
+      "fingerprint": "f01d272364c9392ce95daeea80cbc66bde780aacab2c519227fbbffc15a1b03f"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-music_api_v1157-86254",
+      "decision": "排除",
+      "note": "乐曲中熟悉的旋律再现不表示反应物消失后重新出现，不能用 ABA 当作反应模型。",
+      "origin": "检索",
+      "fingerprint": "28a885dbd4211e971895a158f062c5a70cc2b4639f81adcc25c895152c6a5b4c"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-BIO7A-002",
+      "decision": "排除",
+      "note": "判断石笋有无生命需要生物的共同特征，不能帮助判定溶液里何种物质还有剩余。",
+      "origin": "检索",
+      "fingerprint": "116fe38af699d4ce7b2dabb19636f49eaa1e5d468f41b4f8bdb3515497072a31"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-PHY8A-017",
+      "decision": "排除",
+      "note": "水的三态变化只涉及同一种物质。把状态变化前后的名称沿用过来，会漏掉反应新生成的物质。",
+      "origin": "检索",
+      "fingerprint": "4f7f4c17c8f0b1a7c0f4547200654bf072edee461804ecb6871a889f654d43ce"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-labor_api_v1798-200322",
+      "decision": "排除",
+      "note": "装坛前核对盐和菜的用量不包含本题所需的反应前后物质去向，不能只因都是盐水就相连。",
+      "origin": "检索",
+      "fingerprint": "a81489d073a4eb783d3dfbbd7a6587047baab3acf455cd74064e3a3afd9696de"
+    },
+    {
+      "source": "C-chem_api_v1244-97541",
+      "target": "C-math_api_v1539-216538",
+      "decision": "排除",
+      "note": "若用质量分数求反应物用量，可查 K829。此处给出的是各物质质量，判断剩余成分不需要选百分数的标准量。",
+      "origin": "检索",
+      "fingerprint": "2059c0bb626257f741804b86ccd72cb573ffe8506c3075588cedaf67cbd6509f"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-art_api_v1503-140071",
+      "decision": "排除",
+      "note": "年代、地点和材料表用来整理古代美术作品。液体接触前后的记录不需要这些分类栏目。",
+      "origin": "检索",
+      "fingerprint": "a4b84f9a1b17e33a893459bccfe1fbd84e0964a5bc23b10f4ccfb4940c563ec9"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-MATH7A-40181",
+      "decision": "排除",
+      "note": "乙醇与水的“混合”描述物质分布，没有正负变化量可作加减运算。",
+      "origin": "检索",
+      "fingerprint": "9f85bd5d4f65fd881a0a5e35e20be6d29d17270075059dedc6e5b6062b6ee5de"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-MATH7A-40440",
+      "decision": "排除",
+      "note": "分界射线用于等分角度，液体暂时可见的分界没有提供角度条件。",
+      "origin": "检索",
+      "fingerprint": "c381f29ab3044598ed4a149935bc94d60eda575363d3e80492edd50e12f1d355"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-PHY8A-023",
+      "decision": "排除",
+      "note": "本题讨论两种液体在同一容器内混匀，材料没报告蒸发量，不能把分界消失说成乙醇蒸发掉了。",
+      "origin": "检索",
+      "fingerprint": "7459433e8aac98c3d046fea066e802a91c9f871778aa6660e6c88bb236d38dcc"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-BIO7A-022",
+      "decision": "排除",
+      "note": "区分藻体和植物叶片要看结构。它与液体分界只共享外观可能误导的泛泛提醒。",
+      "origin": "检索",
+      "fingerprint": "e7f3a5793b717ab387a5285d9234ed2cd648a0fa4eadc0e31718002a394b3a97"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-PHY8A-032",
+      "decision": "排除",
+      "note": "液体之间的分界没有提供像与物的位置对应关系，不能当成平面镜的反射面。",
+      "origin": "检索",
+      "fingerprint": "fb378e8989bb70c5c6bea41e08584f5fbd5baa17dd9dffa2da3e8f06d28ceaf6"
+    },
+    {
+      "source": "C-chem_api_v1244-97544",
+      "target": "C-phy_api_v1389-119358",
+      "decision": "排除",
+      "note": "分子热运动是扩散的基础，这里具体要解释两边的分子怎样相互渗入，已由 119357 承担，不把同一解释再连一次。",
+      "origin": "检索",
+      "fingerprint": "63f0967c14517019bbf3f3517f76c946c6bac2f47eb6028880a906f6a2c8c1f9"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-chn_api_v1621-177469",
+      "decision": "排除",
+      "note": "一座桥的外观特征不足以说明目标物与其他成分在不同溶剂里怎样分配。课文训练的辨识任务与此处选溶剂不同。",
+      "origin": "检索",
+      "fingerprint": "3a03524af0e272265d00f9ca62940959f01fd6a5a8f602adb0f6208f5e00f93f"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-mor_rj_63_7a-75271",
+      "decision": "排除",
+      "note": "底库提醒选择溶剂要兼顾安全，但本题只读成分资料。没有需辨认的场所规则或行为场景。",
+      "origin": "检索",
+      "fingerprint": "58a4e8e003d818d6608aa704f308e96deb3fa3d8d9f7c42d077f543e1f5f5415"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-bio_api_v1202-93342",
+      "decision": "排除",
+      "note": "地层中的上下顺序用来推断化石年代，与某种成分是否能溶在水里没有关系。",
+      "origin": "检索",
+      "fingerprint": "aea12416a043413055adce4ef1d026be731783d2d600d8b104627d43a48209ac"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-BIO7A-039",
+      "decision": "排除",
+      "note": "生物分类依据形态和生理特征，不能据此决定用哪种溶剂看哪类成分。",
+      "origin": "检索",
+      "fingerprint": "65999d6d97d484a589694ffd63d8deff794843147c01850390e557efd985978a"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-mor_rj_63_7a-75260",
+      "decision": "排除",
+      "note": "共同参与活动与目标成分在溶剂中的溶解情况无直接关系，材料也没有小组合作任务。",
+      "origin": "检索",
+      "fingerprint": "69ee1427ca37f20b1afac8f8a9873b465b21417da432cbc6a1ce2023cc3822e2"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-hist_tb_63_7a-128105",
+      "decision": "排除",
+      "note": "山顶洞人遗物包含骨针和穿孔兽牙，缺少与本题相关的提取物或溶剂资料。",
+      "origin": "检索",
+      "fingerprint": "6a599532c8caf56b9328b20ec617f522e92ef52569420f567babedece989335d"
+    },
+    {
+      "source": "C-chem_api_v1244-97549",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "地区发展指标要统一口径，但不涉及物质在不同溶剂中的溶解差异，不能只因两题都要比较就连线。",
+      "origin": "检索",
+      "fingerprint": "0425398df17adde302669a3c8a049034ccbf7964a75a8c9bced8ac937414b2b2"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K925": "化学 97541 要检查生成物和未反应完的物质，同册 97619、97621 支持中和产物与过量判断。数学 40257 用同一式子代入两组数据。仅设盐酸和氢氧化钠水溶液，生成的盐和剩余的碱都溶解。数字是项目模拟记录，未引入操作。K829 已知余量反求消耗量，这里用余量是否为零判定名单。",
+    "K926": "化学 97544 说明刚接触时的分界与充分混合后的状态。物理 119357 解释分子怎样越过原来的分界，不把宏观混匀全部归因于扩散，也不用颜色分布证明乙醇浓度。K823 对照不同混合物的照片，K721 讨论已均匀的盐水，这里追问液体刚接触时两侧分子的运动。",
+    "K927": "生物 011 定位叶绿体的结构与功能，化学 97549 解释选择溶剂要看目标成分。亚利桑那州立大学资料核对色素与结构，北大《大学化学》核对叶绿素的溶解性。题设已知是含叶绿素的绿叶提取液，不凭绿色鉴定成分或纯度，无实验步骤。",
+    "K928": "生物 021 底库包含维生素等食物成分。化学 97549 用目标物的溶解性解释为什么一张表的范围更小。核对 NIH 维生素 C、E 条目。两张表是按教学目标假设的对照示例，不声称真实水提物绝无脂溶性成分。K533 只辨食品是否是混合物。"
+  }
+}

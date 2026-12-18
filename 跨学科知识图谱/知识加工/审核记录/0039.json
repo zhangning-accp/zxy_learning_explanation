@@ -1,0 +1,303 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "3cdd83ee53d90d54f5f893581aae9f50e9ca5263bb8b73e52eca39eeabf3df2c"
+  },
+  "codes": [
+    "C-ENG7A-57856",
+    "C-ENG7A-57861",
+    "C-ENG7A-57865",
+    "C-ENG7A-57870"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-chn_api_v1617-169628",
+      "decision": "复用",
+      "note": "姓名以外挑一件小事写进个人简介，K390 已由完整简介写作点承担。本课只处理口头报姓名和核字母。",
+      "edge": "K390",
+      "origin": "检索",
+      "fingerprint": "8f5201a9c5f722b925d9840376c0685a9ce184c35403389471e2842f7d295ede"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-chn_api_v1617-169661",
+      "decision": "排除",
+      "note": "报出姓名没有展开向同伴学习的事例，不能据此判断引用“三人行”是否合适。",
+      "origin": "检索",
+      "fingerprint": "d9fb39ef60716ecad4706f36ab8d38de26a49d158142f531fa7836e645b8d602"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-chn_api_v1617-169630",
+      "decision": "采纳",
+      "note": "招新登记既要听清新同学怎样介绍自己，也要在姓名有歧义时追问拼写，请本人核对名牌。",
+      "edge": "K934",
+      "origin": "检索",
+      "fingerprint": "660c7d2583914771c72d57ac7a8dd2b3a8b9570bca0dff906a704593b6be8682"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-mor_rj_63_7a-75218",
+      "decision": "排除",
+      "note": "把姓名讲清楚可以让别人认识自己，但没有分别比较自我观察、他人评价与真实经历。",
+      "origin": "检索",
+      "fingerprint": "d2558f0504bfa82668bdf618fd1f0d0581504503b1f4bd48f7da8132e651e1bd"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-mor_rj_63_7a-75235",
+      "decision": "排除",
+      "note": "姓名拼写无法说明个人所长或改进方向，缺乏据此安排成长目标的任务。",
+      "origin": "检索",
+      "fingerprint": "e6b7d255062609f20d7fdd4583ca4e9a6741e74240cbfc95962586c908a67634"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-mor_rj_63_7a-75220",
+      "decision": "排除",
+      "note": "把姓名读给对方核对只确认信息，未要求对个人表现的评价作取舍。",
+      "origin": "检索",
+      "fingerprint": "d60c88407ca23f54d50f438e3ed1a0e050dbecddfab38456ccfeb4fd81b7396d"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-mor_rj_63_7a-75262",
+      "decision": "排除",
+      "note": "只报自己的名字还没有引见同伴和说明分工的任务。迎新引见的场景另由 57865 承担。",
+      "origin": "检索",
+      "fingerprint": "57272f69d77a32c4857003723c25ca598c27ed44f899ce19c85b116c486263dc"
+    },
+    {
+      "source": "C-ENG7A-57856",
+      "target": "C-chn_api_v1617-169574",
+      "decision": "排除",
+      "note": "把 I’m 换成 My name is 属于同一交际目的的两种说法，缺少借用句式描写另一处景色的活动。",
+      "origin": "检索",
+      "fingerprint": "38c3f54ad0c2a47e580f5d0b96996ea1713d454e8be9bfeb580018e1599645f6"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-chn_api_v1617-169546",
+      "decision": "排除",
+      "note": "she 和 they 后面 be 的形式受主语制约，不能用更换写景动词比较表现力来判断。",
+      "origin": "检索",
+      "fingerprint": "2d1049730fc5418b2aecf26a389dcb0ead3d099922ea69451ebb8f6c11bb7636"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-chn_api_v1617-169575",
+      "decision": "排除",
+      "note": "给不同读者选择不同的描写语气，无法替代先核实介绍对象再选 is 或 are 的步骤。",
+      "origin": "检索",
+      "fingerprint": "cc7b50894625f760e4a80458edeac7025e96a2515d2a7a3494160a54f328bf6e"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-chn_api_v1617-169775",
+      "decision": "排除",
+      "note": "这里的变化是代词与 be 的搭配变化，没有“变身与识破”一类推进情节的动作。",
+      "origin": "检索",
+      "fingerprint": "218c212bd77f2f4dd41a7bfbe5e7369bd81e922cb07198a6eee2554df4a9d678"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-chn_api_v1617-169628",
+      "decision": "复用",
+      "note": "要在英文简介里挑听众容易记住的小事，沿用 K390。本点改查展板图注介绍一个人还是一组人。",
+      "edge": "K390",
+      "origin": "检索",
+      "fingerprint": "74efd4cbe71b2f2380e33997399e5d42923af6901cc5c20ff167b856db480da4"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-MATH7A-40200",
+      "decision": "排除",
+      "note": "乘除换成乘倒数要保持数值不变，单人改为多人会改变叙述对象，没有相同的变换规则。",
+      "origin": "检索",
+      "fingerprint": "61e56bd3335b2983e11cde12a401557d3a535a2b14861ec88944aae1a1374e8d"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-MATH7A-40257",
+      "decision": "排除",
+      "note": "给代数式代入数值依据运算规则，主语改变引起的动词一致关系不能用代入数值检验。",
+      "origin": "检索",
+      "fingerprint": "b68ee933b08d7ee040d5dadfbc951c4354b04c516714444700b1f6a1ca4e0ee7"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-MATH7A-40335",
+      "decision": "排除",
+      "note": "方程两边做相同运算保留原解，英语主谓搭配不涉及这样的等量关系。",
+      "origin": "检索",
+      "fingerprint": "acf574298aedf3d352a69057eeddcb45e05bb46636bd1909aac2b5a4b78b0ada"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-MATH7A-40139",
+      "decision": "排除",
+      "note": "数轴定位要看原点、方向和单位长度，这些条件均不影响人称代词与 be 的搭配。",
+      "origin": "检索",
+      "fingerprint": "5fbf4051757b74ff0a8d54fa589cd7e1dbf8f710c1ab1fc4af471295a0dbdb37"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-chn_api_v1617-169628",
+      "decision": "复用",
+      "note": "选取能让听众记住个人兴趣的细节已有 K390。向来访者引见负责某项任务的同学另接合作分工。",
+      "edge": "K390",
+      "origin": "检索",
+      "fingerprint": "3ce16df721cbd8c7d8df7b62c3983eb9d1c573ebe1cef92e9a81533a6fa7e69b"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-chn_api_v1621-177469",
+      "decision": "复用",
+      "note": "如果同伴同名，要选班级等具体特征帮助辨认，已有 K524 直接示范。",
+      "edge": "K524",
+      "origin": "检索",
+      "fingerprint": "46196138ae11680c79a5eaad7d87225fd356247059d0ebd7ebfeb83e2c868f01"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-mor_rj_63_7a-75235",
+      "decision": "排除",
+      "note": "说清这位同学是谁无须推断其成长规划，不应从名字或分工替他决定目标。",
+      "origin": "检索",
+      "fingerprint": "9cd8707d50f41d691f82541714494420a7177e4ad2c7a1d180660ba850c0439d"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-mor_rj_63_7a-75218",
+      "decision": "排除",
+      "note": "带双方认识不涉及综合自我观察与同伴评价来认识个人特点。",
+      "origin": "检索",
+      "fingerprint": "50c7094498105c047515be09ab578feb657da083d6a3240c28d8ce0b0248c738"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-mor_rj_63_7a-75220",
+      "decision": "排除",
+      "note": "引见时提供姓名和职责属于可核对的信息，不含评价意见及是否采纳的判断。",
+      "origin": "检索",
+      "fingerprint": "94a7660235f8126bbd2311df13096214df4d830d1fee7a7ff37fbc528702f649"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-chn_api_v1617-169733",
+      "decision": "排除",
+      "note": "介绍一位同伴未涉及阅读调查中的多选规则、时间范围或分组统计。",
+      "origin": "检索",
+      "fingerprint": "64581e9ed75cf3cea34178772ffe0e9fa4f840bd81ede6f7e2e8eb870e37a722"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-MATH7A-40130",
+      "decision": "排除",
+      "note": "姓名指向具体的人，不表示相对于零点的增减或高低。",
+      "origin": "检索",
+      "fingerprint": "91216121314e68521dba9bd1d647fea63a11e70cc60139a50ed4b13e92b5a39f"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-MATH7A-40267",
+      "decision": "排除",
+      "note": "名字没有给出可供还原页码和格号的编码规则，不能通过姓名推算在名册中的位置。",
+      "origin": "检索",
+      "fingerprint": "859335151fae0254202433fb2543a20c651ffa50a4b71b80cdc23d22ddbfdccb"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-chn_api_v1617-169662",
+      "decision": "排除",
+      "note": "I’m 能按固定形式还原出 I am。为语录补一个生活例子则允许多种内容，两种补充没有相同的判定标准。",
+      "origin": "检索",
+      "fingerprint": "39e6222f1185aa80dce4fd0d5ffd892c3d25c9990558d76e2aa2554623262060"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-MATH7A-40332",
+      "decision": "排除",
+      "note": "恢复省写字母并不涉及等式两边的运算，也无需保持方程的解。",
+      "origin": "检索",
+      "fingerprint": "377b894f397f244b4e39bd5dfc78ccc7ddff68fb01a7f7da5dd5673d05699770"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-MATH7A-40249",
+      "decision": "排除",
+      "note": "代数式用字母表示数量和运算，英文缩写用撇号标记省去的字母，规则不能互换。",
+      "origin": "检索",
+      "fingerprint": "01883cedddf6d8a446c55ae5e787ffd6071f54a7c6391901c299894ac0acaf7e"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-MATH7A-40415",
+      "decision": "排除",
+      "note": "撇号的位置取决于省去了哪些字母，对两端是否等距没有要求。",
+      "origin": "检索",
+      "fingerprint": "32953988a6427366b0430bf790a969227aff9691afa4642421d9ea7a4700588b"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-art_api_v1434-127657",
+      "decision": "排除",
+      "note": "剪纸的留白会形成具体图案，I’m 中的撇号不靠轮廓呈现省去的字母。",
+      "origin": "检索",
+      "fingerprint": "4c2ccb048aac5bd9acc4710b71867806b127a6a4a0a2b2576b93282df2d47fd0"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-MATH7A-40439",
+      "decision": "排除",
+      "note": "把 we’re 写回 we are 可以查拼写，立体展开图则要验证边和面的对应，不能共享检验步骤。",
+      "origin": "检索",
+      "fingerprint": "a3f901fc5b161ab8ca37879f52aade6846fee1672e7d59a3090a76eb0a0b3827"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-chn_api_v1617-169538",
+      "decision": "采纳",
+      "note": "给短剧核对肯定短答时先写全 am，再选择是否读重以强调肯定。拼写依据英语规则，重音用于传达人物态度。",
+      "edge": "K937",
+      "origin": "检索",
+      "fingerprint": "2f1dd8562c44e3c737fbe8e62838da80169a57641528f044394e6d7f89fee302"
+    },
+    {
+      "source": "C-ENG7A-57870",
+      "target": "C-chn_api_v1617-169656",
+      "decision": "排除",
+      "note": "“而”在不同句中的关系要靠上下文判断，I’m 与 we’re 的还原则有固定对应，不能类推。",
+      "origin": "检索",
+      "fingerprint": "5ffc218df685f7082335abd89c417386c88d7d6c296b2c36bf2eee1ddc5abcd9"
+    },
+    {
+      "source": "C-ENG7A-57865",
+      "target": "C-mor_rj_63_7a-75262",
+      "decision": "采纳",
+      "note": "用 This is 将迎新同伴的姓名和具体分工一起介绍，让新同学找到发地图和带路的人。",
+      "edge": "K935",
+      "origin": "独立补查",
+      "fingerprint": "fd3cb5171c25ae57ce4f9030f1576a95f162fc231c7e91ce26302b76d6a5e036"
+    },
+    {
+      "source": "C-ENG7A-57861",
+      "target": "C-art_api_v1500-139765",
+      "decision": "采纳",
+      "note": "展板图注先圈定介绍对象，再核对代词、be 与表示身份的名词。照片上总人数不能替代图注所指人数。",
+      "edge": "K936",
+      "origin": "独立补查",
+      "fingerprint": "1ff3875c16bebb014baba342afc71ae2d644df0f5f67136c8855f953eb03edb8"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K934": "57856 用姓名句式和拼读介绍自己。169630 的场景包括社团招新，听清关键信息后追问、核实，直接决定名牌怎么写。K524 分辨同名者，K525 追问是否入社，这里核对读音接近的姓名。",
+    "K935": "75262 要明确由谁负责哪一步。57865 用 This is 引见具体同伴，将分工表转成英语交接。K524 区分同名同学，K688 查询全组在做什么，本题帮助新同学找到负责某项服务的人。",
+    "K936": "57861 依据介绍对象选主格代词及 be，139765 让图片、图注和标记准确对应。K733 管图片编号，K775 管记录人，本题辨别图注指向的人数和照片总人数。只讨论已知一位或两位讲解员的设例。",
+    "K937": "57870 对照 I’m 与 I am，结合 57863 的肯定短答。169538 用朗读重音表达语气。Cambridge Grammar 限制的是分句末的肯定缩写，重读只是表演选择。K522 纠正位置，K771 涉及词内重音。"
+  }
+}

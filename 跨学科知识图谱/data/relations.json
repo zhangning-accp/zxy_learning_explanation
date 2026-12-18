@@ -5490,6 +5490,34 @@
         "K494"
       ],
       "idea": "如果展签只能写两行，你会把哪项续写工作留在上面？读者能因此知道什么，才看得出编书和写展签的人各帮了什么忙？"
+    },
+    {
+      "relations": [
+        "K934",
+        "K481"
+      ],
+      "idea": "同桌说“你刚才讲得太快了”。他没听清的是名字，还是拼写的最后一个字母？先问清哪一段，再试着只放慢那一段。"
+    },
+    {
+      "relations": [
+        "K935",
+        "K466"
+      ],
+      "idea": "迎新分工表里两个人都写了“带路”，发地图那一栏却空着。换成全班合填一张树木观察表，怎样分工才能少漏记、少重复？"
+    },
+    {
+      "relations": [
+        "K936",
+        "K733"
+      ],
+      "idea": "排版时单人照和合照交换了位置。要让图注一直跟对照片，表里除了照片编号，还能怎样标明这句英文介绍的是哪几个人？"
+    },
+    {
+      "relations": [
+        "K937",
+        "K380"
+      ],
+      "idea": "让搭档站在原地听两遍 “Yes, I am.”。一次把整句都读响一点，一次只把 am 稍微拉长。哪一次更能听出你在强调“真的准备好了”？"
     }
   ],
   "groups": [
@@ -23552,6 +23580,101 @@
         "劳动"
       ],
       "evidence": "教学推断"
+    },
+    {
+      "id": "K934",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57856"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1617-169630"
+      },
+      "type": "工具迁移",
+      "toolFrom": "b",
+      "question": "社团招新时，新同学用英语介绍自己。你没听清是 Lin 还是 Ling，名牌上怎么写？",
+      "explanation": "先别猜，接着问 “How do you spell that?” 等对方说完 “L-I-N.”，再把写好的 Lin 给对方看一眼。换你来介绍自己，也可以说 “My name is Lin. L-I-N.”",
+      "evidence": "教学推断",
+      "topics": [
+        "社团招新",
+        "自我介绍",
+        "姓名",
+        "拼写",
+        "倾听"
+      ]
+    },
+    {
+      "id": "K935",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57865"
+      },
+      "b": {
+        "subject": "mor",
+        "pointId": "C-mor_rj_63_7a-75262"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "question": "新同学想拿校园地图。你说了 “This is Lin. This is Ben.”，他知道该找谁吗？",
+      "explanation": "先看迎新分工表。Lin 负责发地图，Ben 负责带路。这回可以说 “This is Lin. She has the maps. This is Ben. He’s your guide.” 请同桌扮新同学，试试他能不能一次找对人。",
+      "evidence": "教学推断",
+      "topics": [
+        "校园导览",
+        "介绍他人",
+        "迎新",
+        "分工",
+        "合作"
+      ]
+    },
+    {
+      "id": "K936",
+      "group": "g3",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57861"
+      },
+      "b": {
+        "subject": "art",
+        "pointId": "C-art_api_v1500-139765"
+      },
+      "type": "工具迁移",
+      "toolFrom": "a",
+      "question": "双语展板把讲解员的单人照换成带队合照，图注 “She is a guide.” 就得改成 “They are guides.” 吗？",
+      "explanation": "先找出图注介绍的是谁。如果队伍里只有她一位讲解员，把指示线引到她身边，原句就能保留。如果圈出的是两位讲解员，可以写 “They are guides.” 主语换成 they，is 也要跟着换成 are。",
+      "evidence": "教学推断",
+      "topics": [
+        "校园展板",
+        "图注",
+        "人称代词",
+        "be动词",
+        "单复数"
+      ]
+    },
+    {
+      "id": "K937",
+      "group": "g6",
+      "a": {
+        "subject": "eng",
+        "pointId": "C-ENG7A-57870"
+      },
+      "b": {
+        "subject": "chn",
+        "pointId": "C-chn_api_v1617-169538"
+      },
+      "type": "工具迁移",
+      "toolFrom": "b",
+      "question": "短剧里有人问 “Are you ready?”，搭档写了 “Yes, I’m.”。怎么改，再把“我真的准备好了”演出来？",
+      "explanation": "这里的肯定短答要保留完整的 am，可以答 “Yes, I am.” 再借语文课朗读的方法，试试重读 am，听听语气有什么变化。想用缩写，可以把话说完，答 “I’m ready.”",
+      "evidence": "教学推断",
+      "topics": [
+        "英语短剧",
+        "缩写",
+        "重音",
+        "肯定短答"
+      ]
     }
   ],
   "starters": [

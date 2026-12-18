@@ -1,0 +1,172 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "8d11fa0a7a65046d6bd1243b294089b1829bfd45015ad54ceba09337cb2d0ed9"
+  },
+  "codes": [
+    "C-chem_api_v1244-97573",
+    "C-chem_api_v1244-97574"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-labor_api_v1798-200322",
+      "decision": "复用",
+      "note": "配料时先分清盐是跟菜、水还是整杯盐水比，已有 K674 直接对照两张备料单，无需再给单元概念加同一问题。",
+      "edge": "K674",
+      "origin": "检索",
+      "fingerprint": "91d9135a0f5cb2245d980624fb4de6f9f1374626c66fae9f1506371492518f3d"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-MATH7A-40404",
+      "decision": "排除",
+      "note": "辨认直线、射线与线段靠端点和延伸方向，不能据此判断某组分是否溶于水。",
+      "origin": "检索",
+      "fingerprint": "e11a18568c6d90eb7e587573492adf40ae955f0960c80c8b0d9196ae61fecc0f"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-MATH7A-40261",
+      "decision": "排除",
+      "note": "把总质量写成公式并不要求先分清哪些成分可以相加。此处用整圆检出溶质和各成分重复计数更直接。",
+      "origin": "检索",
+      "fingerprint": "2995e3dda58da134ef6e5d1f7d79a76753f7516942ed634a5f9c49418a1d0347"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "发芽率统计规定时间内正常发芽的粒数，不能帮助判断液体里的溶剂和多种溶质。",
+      "origin": "检索",
+      "fingerprint": "36a246d36364bf79610e226ab59bc422ed749535d8582bafcab9075915124b6d"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-BIO7A-019",
+      "decision": "排除",
+      "note": "从细胞到个体是结构层次，溶质和溶剂是混合物中的不同成分，不能把一种看成另一种构成的器官。",
+      "origin": "检索",
+      "fingerprint": "6073cae01635ddb04f0538479769d109b0f82c716b7274f58641fb8b314a3796"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-MATH7A-40397",
+      "decision": "排除",
+      "note": "展开图折叠后的面重合要靠空间位置判断，与按成分划分溶液质量的逻辑不同。",
+      "origin": "检索",
+      "fingerprint": "b4ca3b131339a7945ec6b3ce83cafe96968be9837395dba92acf07bd3c2e351f"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-mor_rj_63_7a-75218",
+      "decision": "排除",
+      "note": "认识自己时综合自我和他人评价，未提供辨别液体成分或观测溶解的依据。",
+      "origin": "检索",
+      "fingerprint": "03337f6183f495ceb38ae332d95b1e0f3989a687819d0d66c5efad50ca468ee6"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-phy_api_v1389-119361",
+      "decision": "复用",
+      "note": "从微粒运动讨论溶解快慢时应区分扩散和整体溶解过程，K712 已由更具体的溶解快慢节点承担。",
+      "edge": "K712",
+      "origin": "检索",
+      "fingerprint": "3865bab5a5c4b68963cfb62482fb41dee2a593e453eb8e58232f9e0a1d9cef29"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-labor_api_v1798-200322",
+      "decision": "复用",
+      "note": "配料单只提供盐与菜或水的配比，K674 已解释该问题。没有指定温度和饱和条件，不能把配料量当作溶解度。",
+      "edge": "K674",
+      "origin": "检索",
+      "fingerprint": "2787bbbdc1d2c48537438448d4b0656e4773745dc629a0e7694fb52740f72d96"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-math_api_v1539-216538",
+      "decision": "复用",
+      "note": "K375 已比较每 100 克水与整份饱和溶液的质量，正向换算占比不再复制。反向确定需要几份改接 40247。",
+      "edge": "K375",
+      "origin": "检索",
+      "fingerprint": "223ae8daa9f6341569dccd46ac0296085d6deef6b29af54eae350a0286b0f78e"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "发芽率的分母是供试种子总数，不能由发芽率推断何时达到溶解上限，单凭百分号相同不足以连线。",
+      "origin": "检索",
+      "fingerprint": "b669c47423f3ca269c6eb4476f6a4a8ea581f4d502594ed857f560b990a27461"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-phy_api_v1389-119361",
+      "decision": "复用",
+      "note": "温度可能影响扩散快慢，但计时不能确定最多能溶多少。已有 K363 用真实计时任务区分速度与上限。",
+      "edge": "K363",
+      "origin": "检索",
+      "fingerprint": "afc680c7175aaf3b282f91e557298b7d4e25d516a91d8ad624dd9ff7f8d8a461"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-pe_api_v1759-197642",
+      "decision": "排除",
+      "note": "间歇跑中的运动量和恢复时长没有对应溶液达到饱和的测量条件。",
+      "origin": "检索",
+      "fingerprint": "c1537195205b02e2c4b06caf69f4aa0a573eeb06ba64bf98bd4295d92e17aa38"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-MATH7A-40247",
+      "decision": "采纳",
+      "note": "每份分别登记水、溶质和整份溶液的质量。反求溶解度要凑足 100 克水，与凑足 100 克溶液所需的份数不同。",
+      "edge": "K920",
+      "origin": "检索",
+      "fingerprint": "3e0ca91ab79fc1c6cc10280b33f217bf72b43c777ab3c59e0d9943de093d751b"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-phy_api_v1389-119332",
+      "decision": "排除",
+      "note": "比热容用于联系热量和温度变化，已知温度仍需实验或资料才能确定这种固体的溶解度。",
+      "origin": "检索",
+      "fingerprint": "a1127d82c1f49b24af77981b87dfc428c1b34e869b7ccc71656f66d219b9cc21"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-sci_api_v1624-178473",
+      "decision": "排除",
+      "note": "摆锤质量对摆动快慢的控制实验无法说明饱和水溶液中溶质与水的质量比。",
+      "origin": "检索",
+      "fingerprint": "02340f839f421bf6dbcb8eabb39a23c60ee5ad0e8751cce83a6dfd967971a1d7"
+    },
+    {
+      "source": "C-chem_api_v1244-97573",
+      "target": "C-MATH7B-40747",
+      "decision": "采纳",
+      "note": "扇形图整圆只有 360°，可以发现把两种具体溶质和它们的合计重复计入的问题。",
+      "edge": "K919",
+      "origin": "独立补查",
+      "fingerprint": "00c55bfe978dd98f5af5ada65a60d24e6aa486a2b35bb1165d9e939fa20bf6ea"
+    },
+    {
+      "source": "C-chem_api_v1244-97574",
+      "target": "C-chn_api_v1562-168881",
+      "decision": "采纳",
+      "note": "把实际已溶质量改成最大可溶质量扩大了结论，需检查是否有达到饱和的证据。",
+      "edge": "K921",
+      "origin": "独立补查",
+      "fingerprint": "8cc4cec0e6d572669202dbb6406b38dc4b678eecb32c4455abedc3f8236d51eb"
+    }
+  ],
+  "checks": [],
+  "recheck": false,
+  "evidence": {
+    "K919": "97573 按溶剂和溶质整理组成，40747 把质量占比转成圆心角。假设溶解时无损失。K371 与 K671 排除未溶固体，这里两种溶质都已经溶解，要识别总类与子项重叠。",
+    "K920": "40247 用每份数量乘份数，同时记录水和溶质。97574 从给定温度下单一溶质的饱和水溶液反求溶解度。K4 与 K375 已从上限正向求占比，K365 按已知上限换水量。本例反向找需要几份，均为假设数据。",
+    "K921": "168881 要求结论不越过证据范围。97574 区分已经溶解的质量与饱和上限。K824 只看外观，K825 比较两种物质，本题辨析已知质量分数能否推出最大溶解量。按初中常规的单一溶质饱和或未饱和水溶液讨论。"
+  }
+}

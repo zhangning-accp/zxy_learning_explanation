@@ -1,0 +1,314 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "c8ee11f36e7702f23460a80a61b42567c6428d823d4fced58704b8ad6fef6412"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128145",
+    "C-hist_tb_63_7a-128146",
+    "C-hist_tb_63_7a-128147",
+    "C-hist_tb_63_7a-128148"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "失地农民和兼并土地者的社会矛盾，不能当成朋友之间的个人冲突处理。",
+      "origin": "检索",
+      "fingerprint": "4f9cd13295ad6d05bc18501fc93b3666ac2fa312bff6615e85282869705bc55e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-mor_rj_63_7a-75241",
+      "decision": "排除",
+      "note": "西汉外戚参与政事属于权力问题，建设和睦家庭的方法不能解释王莽篡汉。",
+      "origin": "检索",
+      "fingerprint": "1ba521cc432a0418e489073a5bb576fe08ff0d6673241fbc8242648d4a5199ea"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-GEO7A-044",
+      "decision": "排除",
+      "note": "只知道有农民外流，没有不同地点的疏密资料。改查迁出与自然减少如何区分。",
+      "origin": "检索",
+      "fingerprint": "9a5e1b564086c91112b7d8598f79a9605560b45b90df19c3d51c6b366b26752e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "排除",
+      "note": "本点说减轻田租、恢复农业，缺少成都平原分水、排洪等工程信息。",
+      "origin": "检索",
+      "fingerprint": "57332b41ce89212a8b5863f0f799662c93ad6e4c80a5a20bd75b6731de1e18b4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-sci_api_v1692-188873",
+      "decision": "排除",
+      "note": "“给予荒地和山林”涉及土地使用，材料没有描述水汽和径流过程。",
+      "origin": "检索",
+      "fingerprint": "013025aad460190693da807fd9e860ec112acbf462cb8e50e56c345867857bd8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "下令减租并未交代降水、河流来水的季节差异或水旱成因。",
+      "origin": "检索",
+      "fingerprint": "b2b3eb1c629cbf251fcfde50f16482d800a267f8aee870823cb3dfbac90e1401"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "土地恢复耕作不能替代同条件下多粒种子的发芽记录。",
+      "origin": "检索",
+      "fingerprint": "be00cd3abafb268ae43126cef670ebc4eff552d00721056048dd56355025b0f1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "本点有恢复生产的政策，缺少资源环境变化和保护措施，无法判断两者怎样协调。",
+      "origin": "检索",
+      "fingerprint": "d0dc6084ea22c5684aaf1bf7678990d206aae4788a10ada253062f35d885df9c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1577-172382",
+      "decision": "排除",
+      "note": "合并郡县是行政调整，没有良渚蓄水、防洪或运输功能的对照依据。",
+      "origin": "检索",
+      "fingerprint": "b5b5d24765c1da578f1d3ac4e2f4499dacecc34481a4bbba80ce7a807f7cb5fe"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "减轻农民负担讨论的是田租，未说明依据节气安排农事。",
+      "origin": "检索",
+      "fingerprint": "14842f3a8d3b446cdd8cfbe998632cc29b83d184f578b85878d2dc49f62c8e79"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "允许耕种与选择播种日期是两件事，缺少作物及适宜播期信息。",
+      "origin": "检索",
+      "fingerprint": "be05ec9488ffdbcc9d0aa8ade31702cbb19ca2de8569619846cfeb23b7a1174a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1577-172461",
+      "decision": "采纳",
+      "edge": "K894",
+      "note": "128147 有被淹土地恢复耕作的结果，172461 区分引水灌溉与排除积水。江门市水利局核到王景治河。只比较农田的用水需求，不能把河道治理等同于开田间排水沟。",
+      "origin": "检索",
+      "fingerprint": "c2a5ac9c5e9c973000d8e15835fca691ac540f035d7e3e90b622198614008345"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "二牛一人一犁能看出怎样分工，不能单独确定在哪个节气下种。",
+      "origin": "检索",
+      "fingerprint": "e75e5d78f84d45ed4d3d8ad5e6c9845dd6a4361bc237d661892ad1dc38b72f16"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "史料交代冶铁改进，未交代同时采取的环境保护措施。",
+      "origin": "检索",
+      "fingerprint": "7603ade2a1ac4ba6648832c370b8e8b2902f7a5495897d8009a4204a4aa317f8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "王景的治河结果没有提供洪水的季节或年际分布，只讨论被淹田地的排水需要。",
+      "origin": "检索",
+      "fingerprint": "6addb1c36abeeb9af6c761cee1fc16a80b408967d05eff5386477a564bf65891"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "土地可以复耕了，还不能据此确定一种作物适宜的播种日期。",
+      "origin": "检索",
+      "fingerprint": "bb1fa81a29bfe23400827426df7a2f87e73ffa55b25eab21e1aad0c4dccbb16f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "排除",
+      "note": "都江堰与王景治河均涉及水利，但不能把前者的分水设施套用到后者，另接灌溉与排水。",
+      "origin": "检索",
+      "fingerprint": "b27fc45ece2a9b04f4ea2daba0df4fc18973f678e6f346860fb63d28d34ea222"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "一项农业改进没有给出两个地区的生产和生活指标，不能用来比较地区发展水平。",
+      "origin": "检索",
+      "fingerprint": "7b8327e66599c18da5ec5a85271c8db9df219efbcd4cd90ceb3220b970a43a07"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "水轮能代替一部分人力，没有给出单位铁产量的燃料与排放数据，难以判断减排效果。",
+      "origin": "检索",
+      "fingerprint": "bec1ba8017c9abb72fc8bf0e35b393d41b89ecb668033e7f37ed5d2abac315e0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "权力斗争与起义的背景没有提供评价个人奉献经历的材料。",
+      "origin": "检索",
+      "fingerprint": "45296f74a8bb3a781013081bf6ed19931f47377dba4d081ee4b9620dc4c0327a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-chn_api_v1617-169640",
+      "decision": "排除",
+      "note": "反复掌权指事件多次出现，不能据此判断作者用了反复等表现手法。",
+      "origin": "检索",
+      "fingerprint": "26c3b9bef3d2d6c43367477865ef7db17006875dc532bc6c9415bf23a12177d6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-art_api_v1436-127841",
+      "decision": "排除",
+      "note": "本课没有需要辨读的黑白构成或画面层次，改查语文提纲如何讲清交替过程。",
+      "origin": "检索",
+      "fingerprint": "7dc4d772d7b2b747f394c3ff16af38ea3d6c47ef14dedd1e26dd59fdf71b2847"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75271",
+      "decision": "排除",
+      "note": "材料讨论东汉的社会动荡，缺少个人遇险时的具体情境与防范措施。",
+      "origin": "检索",
+      "fingerprint": "551e1dadbc898c71d86f1dcdac478dd02f080a8be703902018abe5c60d89ce03"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "溶液稳定说的是条件不变时组分能否保持均一，不能转用为政权稳定的原因。",
+      "origin": "检索",
+      "fingerprint": "168a414c712e1550ad64716e245d3795bf68ed9bfc4de33afe026c3b3a67fce2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-music_api_v1157-86253",
+      "decision": "排除",
+      "note": "黄巾军的组织与行动不包含可用于辨别进行曲风格的节奏或旋律。",
+      "origin": "检索",
+      "fingerprint": "e5ba0b64829ee6cbd458d085581393a5fce5174d9a2b7dfb2f478931eb11bfb0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "豪强家族世代做官与教育思想传承含义不同，缺少师承证据。",
+      "origin": "检索",
+      "fingerprint": "2ca4fac6eb4b5373ddc65bd8b46e08a579ce97ed9cbc82f75be6ec23afa39670"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "材料给出朝内争权和土地兼并，不能另从洪旱变化推出这次起义的成因。",
+      "origin": "检索",
+      "fingerprint": "cbf7af78320256cc9350f74e622d09201917034f5bea1c8ac54ff8673245601b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-chem_api_v1243-97437",
+      "decision": "采纳",
+      "edge": "K892",
+      "note": "128147 指出水力鼓风冶铁，南阳市水利局说明水轮带动鼓风皮囊。97437 提供燃烧条件。缺氧时补给氧气是教学解释，不能由风量推出特定炉温或冶炼产量。",
+      "origin": "独立补查",
+      "fingerprint": "2a34575d3eb9c1d43f607e58041e6d2aa4304c37bed9081f811e1027ebbedcf3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-phy_api_v1475-134296",
+      "decision": "采纳",
+      "edge": "K893",
+      "note": "128147 支持水力鼓风，南阳市水利局释明水轮和皮囊的传动。134296 支持区分能量形式。用有落差的水流举例，势能转成动能与水轮传递动力分开，不认定某一出土装置的具体结构。",
+      "origin": "独立补查",
+      "fingerprint": "1d2500932bad91294c360677c0ea5e2e338eb8714bf057506aa0fe246c6f670a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-GEO7A-042",
+      "decision": "采纳",
+      "edge": "K895",
+      "note": "128145 提供失地后迁出的史实，GEO7A-042 区分自然增减和迁移。K589 已有数量表达式。此处辨认史料支持的变化类型，不猜测户籍数或人口损失量。",
+      "origin": "独立补查",
+      "fingerprint": "c084c09515cb748f97c0fcb8d316f033cdb44b468ace3a69c74e43a7c2f944ff"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-GEO7A-016",
+      "decision": "采纳",
+      "edge": "K896",
+      "note": "128146 支持定都洛阳，中央纪委国家监委网站《光武中兴》核实两都方位与称谓。GEO7A-016 提供按指向标辨方向的方法。“东边”表示大致方位，不作正东断言。",
+      "origin": "独立补查",
+      "fingerprint": "220a730b4fb1ae4a8cdbd3332044e704814858debc8720b412b9f83f81bb0e48"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-chn_api_v1562-168884",
+      "decision": "采纳",
+      "edge": "K897",
+      "note": "128148 描述两阶段的权力变化，168884 要求标出分段依据与衔接。教学设计用共同角色衔接，不将模式套给每位皇帝，也不把黄巾起义当作两段的直接结果。",
+      "origin": "独立补查",
+      "fingerprint": "0bb8d89d5659008fd9b92c143ff1ccd483fda5030f658fa6ae8abcb87e19de7f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-art_api_v1500-139735",
+      "decision": "采纳",
+      "edge": "K898",
+      "note": "128147 支持二牛一人一犁。科学出版社图1-9右图展示绥德东汉墓的牛耕场面。139735 支持保留识别特征。图标为教学简化，单幅图像不能证明当时所有地区的耕法。",
+      "origin": "独立补查",
+      "fingerprint": "751e321521677471816b1824b02b8e3ed66a1056c792230f00494f16878e0e9b"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-hist_tb_63_7a-128145",
+      "note": "128145 区分土地兼并、流亡、政权更替和新朝施政。流亡能说明人口迁出，不能推算死亡人数或整个地区的人口密度。无直接先修。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128146",
+      "note": "128146 将建政、施政和恢复分列。128138 文景之治与本点为类比，底库没有把它列作先修。方位要同时找出两座都城。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128147",
+      "note": "128147 区分治河、牛耕、鼓风冶铁和制瓷。查地理排涝、美术图像取舍、物理能量转化和化学燃烧条件。水排与排水分开，鼓风不代表已经满足全部燃烧条件。无直接先修。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128148",
+      "note": "128148 将朝中交替专权、地方豪强和黄巾起义分开。通过语文提纲表示谁在何时依靠谁，避免把多重社会矛盾压成单一路径。无直接先修。"
+    }
+  ],
+  "recheck": false,
+  "evidence": {
+    "K892": "128147 指出水力鼓风冶铁，南阳市水利局说明水轮带动鼓风皮囊。97437 提供燃烧条件。缺氧时补给氧气是教学解释，不能由风量推出特定炉温或冶炼产量。",
+    "K893": "128147 支持水力鼓风，南阳市水利局释明水轮和皮囊的传动。134296 支持区分能量形式。用有落差的水流举例，势能转成动能与水轮传递动力分开，不认定某一出土装置的具体结构。",
+    "K894": "128147 有被淹土地恢复耕作的结果，172461 区分引水灌溉与排除积水。江门市水利局核到王景治河。只比较农田的用水需求，不能把河道治理等同于开田间排水沟。",
+    "K895": "128145 提供失地后迁出的史实，GEO7A-042 区分自然增减和迁移。K589 已有数量表达式。此处辨认史料支持的变化类型，不猜测户籍数或人口损失量。",
+    "K896": "128146 支持定都洛阳，中央纪委国家监委网站《光武中兴》核实两都方位与称谓。GEO7A-016 提供按指向标辨方向的方法。“东边”表示大致方位，不作正东断言。",
+    "K897": "128148 描述两阶段的权力变化，168884 要求标出分段依据与衔接。教学设计用共同角色衔接，不将模式套给每位皇帝，也不把黄巾起义当作两段的直接结果。",
+    "K898": "128147 支持二牛一人一犁。科学出版社图1-9右图展示绥德东汉墓的牛耕场面。139735 支持保留识别特征。图标为教学简化，单幅图像不能证明当时所有地区的耕法。"
+  }
+}

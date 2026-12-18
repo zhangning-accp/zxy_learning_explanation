@@ -71,7 +71,7 @@ def 特征(row):
     return tokens, cues
 
 
-def 候选(db, codes, limit=8):
+def 候选(db, codes, limit=8, skip=frozenset()):
     """输入原始码，每点至多返回 limit 条。本批内的同一对只保留最先选中的方向。"""
     if not isinstance(limit, int) or limit < 1:
         raise ValueError("每点候选数须为正整数")
@@ -124,7 +124,7 @@ def 候选(db, codes, limit=8):
         ranked = []
         for dst in shared.keys() | via.keys():
             if (pool[src]["subject"] == pool[dst]["subject"] or dst in existing[src]
-                    or (dst, src) in seen):
+                    or tuple(sorted((src, dst))) in skip or (dst, src) in seen):
                 continue
             words = shared[dst]
             def weight(w):

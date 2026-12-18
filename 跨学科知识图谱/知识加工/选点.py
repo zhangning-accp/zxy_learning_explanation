@@ -7,6 +7,7 @@ from time import perf_counter
 
 from 标准库 import OUT, open_db
 from 检索 import 候选
+from 审核 import history, pair, revisit
 
 
 def select(db, codes, book, lesson):
@@ -31,7 +32,9 @@ def details(db, code):
 
 
 def prepare(db, codes, limit):
-    rows = 候选(db, codes, limit)
+    fresh, done = revisit(db, codes, history())
+    skip = done | {pair(r["source"], r["target"]) for r in fresh}
+    rows = fresh + 候选(db, codes, limit, skip=skip)
     targets = list(dict.fromkeys(codes + [r["target"] for r in rows]))
     return {"version": dict(db.execute("SELECT name,value FROM meta")),
             "codes": codes, "limit": limit, "points": {i: details(db, i) for i in targets}, "candidates": rows}
@@ -40,6 +43,12 @@ def prepare(db, codes, limit):
 def export(batch):
     # 原始描述和先修依据仅落在被忽略的本地目录。没有候选的起点仍保留在 JSON。
     (OUT / "待审.json").write_text(json.dumps(batch, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    draft = {k: batch[k] for k in ("version", "codes", "limit")}
+    draft.update(add=[], rels=[], checks=[], sourceNote="", update={},
+                 decisions=[dict(source=r["source"], target=r["target"], decision="", note="")
+                            for r in batch["candidates"]])
+    template = OUT / "审核模板.json"
+    template.write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", "utf-8")
     with (OUT / "候选.csv").open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.writer(f)
         cols = ("subject", "book", "lesson", "code", "name", "status")

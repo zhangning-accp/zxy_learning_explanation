@@ -1,0 +1,1341 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "9b16c52dc8b07bea0a1bb936f64790ea1aa6a8b092d1a76b6960390cb6bbb3de"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128130",
+    "C-hist_tb_63_7a-128131",
+    "C-hist_tb_63_7a-128132",
+    "C-hist_tb_63_7a-128133",
+    "C-hist_tb_63_7a-128134",
+    "C-hist_tb_63_7a-128135",
+    "C-hist_tb_63_7a-128136",
+    "C-hist_tb_63_7a-128137",
+    "C-hist_tb_63_7a-128138",
+    "C-hist_tb_63_7a-128139",
+    "C-hist_tb_63_7a-128140",
+    "C-hist_tb_63_7a-128141",
+    "C-hist_tb_63_7a-128142",
+    "C-hist_tb_63_7a-128143",
+    "C-hist_tb_63_7a-128144",
+    "C-hist_tb_63_7a-128145",
+    "C-hist_tb_63_7a-128146",
+    "C-hist_tb_63_7a-128147",
+    "C-hist_tb_63_7a-128148",
+    "C-hist_tb_63_7a-128149",
+    "C-hist_tb_63_7a-128150",
+    "C-hist_tb_63_7a-128151",
+    "C-hist_tb_63_7a-128152",
+    "C-hist_tb_63_7a-128153",
+    "C-hist_tb_63_7a-128154",
+    "C-hist_tb_63_7a-128155",
+    "C-hist_tb_63_7a-128156",
+    "C-hist_tb_63_7a-128157"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chem_api_v1243-97161",
+      "decision": "排除",
+      "note": "交战对象和争夺目标在秦亡前后改变。“战争性质”指这场斗争的目的与参与者，和化学区分物质特性、变化过程的标准不同。",
+      "origin": "变更复核",
+      "fingerprint": "90d163a69a139cb5867b431d26dc5525ec5b3e5b48180f58434932a804075cff"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-mor_rj_63_7a-75267",
+      "decision": "排除",
+      "note": "两人先反秦、后争天下，说明行动的目标发生了变化。胜负不是判断生命独特性、有限性或不可逆性的材料。",
+      "origin": "变更复核",
+      "fingerprint": "81428225a5977cb67950738cc8618dda526c0acf304a382d5cc7e2277a93d49c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "刘邦借助他人专长解释胜因，材料能支持分工识人，未提供劳动成果怎样满足社会需要的评价依据。",
+      "origin": "变更复核",
+      "fingerprint": "42565ebbe95b484e70e709ee5a9321b78e2cb5430038700e941b74da228efde6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169791",
+      "decision": "排除",
+      "note": "史传有情节，也能给人启发，但不能因为项羽、刘邦的故事简短有寓意，就把史传划归寓言。",
+      "origin": "变更复核",
+      "fingerprint": "37fdbc077d8689a8c04f69c5db3b07c262f1c473e7b3081b035f39f778f3d4c1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169563",
+      "decision": "采纳",
+      "edge": "K929",
+      "note": "已核 169563 用明月等意象体会李白寄托的感情。《史记·项羽本纪》垓下段有骓与“可奈何”的歌辞，也写到楚军受围、粮尽。可借意象读处境，不用诗中的马解释战败。",
+      "origin": "变更复核",
+      "fingerprint": "71156e9eb0b92afa9448d99701a0ca8e335a1955491f4c4b4274bf3f326f22ea"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-MATH7A-40327",
+      "decision": "排除",
+      "note": "秦亡前同为反秦一方，不代表刘邦和项羽的兵力相等。材料也没有双方同增或同减的数量关系。",
+      "origin": "变更复核",
+      "fingerprint": "0a7472ab88204e681d47e25a6f52745640216a53d8cf4f4dc01ed20b63e8ad38"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-MATH7A-40328",
+      "decision": "排除",
+      "note": "把势力强弱换成假设的倍数，仍没有成立的等式和两边按同一非零数缩放的已知条件。",
+      "origin": "变更复核",
+      "fingerprint": "baba3b7b50dd7e5174da430826d29c628d4ab8a513de1f9305add974b83b03e3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128135",
+      "target": "C-chn_api_v1617-169734",
+      "decision": "排除",
+      "note": "169734 让学生用阅读问卷对照个人经历。史家记载和人物自述并非一份班级抽样调查。",
+      "origin": "变更复核",
+      "fingerprint": "5742a3bec48c1cc1fb1a1352a79d525119102907f15e289cd7ce8b65b549d727"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-art_api_v1502-140043",
+      "decision": "复用",
+      "edge": "K850",
+      "note": "山水画可以移景，不能当作按比例绘制的遗址图。沿用山水画与地图的辨析，经地理地图点还能接到 K878 的汉城实址。",
+      "origin": "变更复核",
+      "fingerprint": "6d3814ee0e5d008f5290c8e42167d17871ada6e39d4b9c489bf75db9ee9a9c30"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-art_api_v1503-140071",
+      "decision": "采纳",
+      "edge": "K930",
+      "note": "已查甘肃礼县鸾亭山、青海西海郡故城两地“长乐未央”瓦当。140071 的年代、地点和图文特征表能区分宫名、吉语与实际出土地，不能由瓦文认定来自汉长安宫殿。",
+      "origin": "变更复核",
+      "fingerprint": "73d0b8508e2ca83930bae108af705eb2d50c9082f78704b154ea93208aeb7f83"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-bio_api_v1202-93342",
+      "decision": "排除",
+      "note": "化石分层用于比较古生物出现的先后。本点核两座城市的历史位置和范围，不能从化石层直接划定汉城边界。",
+      "origin": "变更复核",
+      "fingerprint": "4042d7603a47bbf77c574ff67c8772071e75d4fa69b16d505868e48684df0dfe"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-MATH7A-40432",
+      "decision": "排除",
+      "note": "汉初地方既有郡县又有诸侯国，不意味着疆域被等分。也没有可供列出两角相等关系的角平分线。",
+      "origin": "变更复核",
+      "fingerprint": "70d43199121053cd134faa52385561e00ab491073f265f07e226f8fcc559f4b3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-MATH7B-40590",
+      "decision": "待核",
+      "note": "中国社科网列出未央宫与长乐宫东西并列等相对位置，但要在同一坐标系描出城墙轮廓，仍缺选定底图、可读的界址点及统一的比例尺。先用 K878 识别历史地图。",
+      "origin": "变更复核",
+      "fingerprint": "0a2bdc8afd3fc3f2ee095c1cfc99d581a2a6ac891a7971127cdf9c6edd437937"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-GEO7A-011",
+      "decision": "排除",
+      "note": "古长安与今西安比较的是不同时期的空间范围。没有两个按经度比较当地正午的计时地点。",
+      "origin": "变更复核",
+      "fingerprint": "527c27be0ceabd7f6d5861c92af38cdff54f0cf3e305663e56c88fbe2f2864e5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-GEO7A-032",
+      "decision": "排除",
+      "note": "古城遗址和现代市区边界不同，不足以说明海岸线、陆地高度或海平面有过变化。",
+      "origin": "变更复核",
+      "fingerprint": "3223dbd454da4369bcc5ebd9bd39b3727af9948c8989f11150e7110850c0577c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128136",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "排除",
+      "note": "汉初定都地点和郡国并行的记载，未列出同一节气下不同地区的物产及习俗。",
+      "origin": "变更复核",
+      "fingerprint": "520c5d0791adc8e09ba04947b8f89a4756d5dcf95aa5be6e8a5273ef5a8f3a56"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "士兵还乡务农是战后恢复生产的政策，不能从中读出班级成员怎样共同商量和认领任务。",
+      "origin": "变更复核",
+      "fingerprint": "7437148714752468aa96d28e55a58b1ef04caa1e050ad3fb337f22d20243b142"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "复用",
+      "edge": "K20",
+      "note": "沿用环境与收入需要分别举证的关系。还乡务农只涉及补充农业劳动力，未给出当地环境改善与经济收益的两项记录。",
+      "origin": "变更复核",
+      "fingerprint": "b3fb48c83a189d7a31e63bc0f8ceec5b1f6dbc8acb69ef987da2f2edbe82d4de"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "十五税一规定收获物中交租的份额，不能直接表示能耗或排放减少的比例。",
+      "origin": "变更复核",
+      "fingerprint": "86c56e58707fa65c72241738262ea4780c1ffc4ead9dfb51265a8aab9704a926"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75297",
+      "decision": "排除",
+      "note": "现有材料能解释政策希望恢复哪些生产条件，没有给出一个人的具体劳动及其对其他人的实际贡献。",
+      "origin": "变更复核",
+      "fingerprint": "f8c32dff248dc1a50dbae3289645a6cefdf1da929b9e5e7021851cea33933c64"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-GEO7A-044",
+      "decision": "复用",
+      "edge": "K88",
+      "note": "人口迁移会改变不同地点的居住分布，已有迁居与比较分区人口的例子。汉初还乡命令没有各地实迁人数和范围，不能据令画汉初疏密图。",
+      "origin": "变更复核",
+      "fingerprint": "2600a6709ddbb88b312b7ef41b3488401adfabffc1176177a45ec21edf02d072"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128137",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "和亲是当时的政权交往措施。处理朋友分歧的对话步骤不足以解释两方的政治选择。",
+      "origin": "变更复核",
+      "fingerprint": "9d6494e75209f6cc97c60b0e0a80f8b547cf1093185e368ec4816becf2a09ba3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1577-172461",
+      "decision": "复用",
+      "edge": "K876",
+      "note": "文景延续休养生息政策，讲农业恢复还需水利条件可沿用汉高祖还乡务农与灌排。比原引 K170 更贴合历史问题，未认定有特定文景工程。",
+      "origin": "变更复核",
+      "fingerprint": "62e2dab28b4d402b69183e28a503d201bb799853095f3680d2917799c7756366"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "待核",
+      "note": "都江堰灌溉与分洪的功能可查，但要将文景时期的粮食积累归因于它，仍缺同期成都平原受益范围、收成或贡赋资料。",
+      "origin": "变更复核",
+      "fingerprint": "eb758caa57df51e883175aec5910fa61eebd5ac14f94e5d260099f3136a9e758"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "采纳",
+      "edge": "K931",
+      "note": "《兴平县志》自然灾害志第一章“旱灾”收录汉景帝后元二年关中等地秋旱。172374 区分季节、年际的供水差异，可解释积粮增多并不保证各地年年风调雨顺。不由一条旱情推算具体降水量。",
+      "origin": "变更复核",
+      "fingerprint": "457e5aa6fb971059d97072fee90b955e7dfdacf0e67a605affc3e89463556d38"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "复用",
+      "edge": "K20",
+      "note": "经济积累和生态保护是两项需要各自证据的判断。沿用 K20 的双重取证，国库钱粮这一项不能代替生态资料。",
+      "origin": "变更复核",
+      "fingerprint": "152224f86281bde91a32e1d56c95726c619b2237ac10f4590d97ad1245e61364"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "待核",
+      "note": "K881 已能说明不误农时。若要比较同一节气的地域习俗，还需两地可确证为文景时期的农事或农谚，现代采茶习俗不能填补。",
+      "origin": "变更复核",
+      "fingerprint": "c68fc3738a72ef06f0351b666fce47d34c3f41ca7dc8b407b1981ba16b57053f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-GEO7A-048",
+      "decision": "复用",
+      "edge": "K874",
+      "note": "新关系已把国家钱粮和各地农户实际生活分开，能回答总量能否代表各地。没有同期各地区的多项可比资料，不另建发展水平比较。",
+      "origin": "变更复核",
+      "fingerprint": "d66b92add5fa20fd5e47cd0e63aba13f4d2269d7cee2b04deddf937b1f381a53"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128138",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "文景时期的节俭和减免负担涉及财政、徭役、田租，并未比较完成相同任务时节省了多少能源。",
+      "origin": "变更复核",
+      "fingerprint": "16f6227912efbf5d3ed045f71407a0382aac51883068675989c3a83fd1307e37"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "诸侯王势力、铸币权和边境压力威胁国家政治统一，材料里没有经济发展与生态保护的两方面论据。",
+      "origin": "变更复核",
+      "fingerprint": "b0c6e127f6d2a5747dea7f82c10384d0d52f374e6a58c6fe4e56731d0e771285"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "边境受侵扰是历史背景，没有统一发令时刻、识别信号或跑者反应时间可比较。",
+      "origin": "变更复核",
+      "fingerprint": "0a082deb9b0eaeee6cc3c11b605e798d6efa557e3f3deffba4db97fff4dad7c4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-labor_api_v1793-199546",
+      "decision": "排除",
+      "note": "地方豪强所说的地方指势力范围。材料未设置参观者行走的路线，也没有导视牌选址的任务。",
+      "origin": "变更复核",
+      "fingerprint": "49d520db3636775efb3eb1c468f4090abb6738f5f41a5940430fd115da65606b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "按政治、经济、军事分类列出困难，无法据此将两个地区在同一时期的多项发展指标作比较。",
+      "origin": "变更复核",
+      "fingerprint": "78b1672b2f2a4fd27ec455df9f772c48ef0a4fced977206fa261f698ba032549"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40160",
+      "decision": "排除",
+      "note": "不同类型的压力没有共同计量单位或正负参照，不能把钱币、土地和军事问题直接按偏差绝对值排序。",
+      "origin": "变更复核",
+      "fingerprint": "1447a1d0165a9eb4e88db66ed1fb672bf3f174fb6d97a92c3fdb72c0cdc8f7f6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40265",
+      "decision": "排除",
+      "note": "土地兼并会改变占有关系。材料却没有地块边界和尺寸，复合图形求面积无从使用。",
+      "origin": "变更复核",
+      "fingerprint": "2cccf8405acbf81e0720ad6fc12a1ba8dd55de5bc366556db5fa4be5cbc14cd7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40433",
+      "decision": "排除",
+      "note": "中央与地方的权力关系没有几何位置含义，复合角、角平分线和角度等量均无已知条件。",
+      "origin": "变更复核",
+      "fingerprint": "a1ad6a1cd387565b2836b9b96d7d255f5f0afdb122fa85e1454b79d6a15ee2f8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-MATH7A-40160",
+      "decision": "复用",
+      "edge": "K883",
+      "note": "解释推恩后地盘变化，现有按原有与剩余封地分别算百分比的例子更准确。无需设一个参考值让两次割地比误差。",
+      "origin": "变更复核",
+      "fingerprint": "6f4624fd04d0e1d553644e61d1ded3c0a650c77b4ea9ec917065b621bba91827"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75220",
+      "decision": "排除",
+      "note": "监察官员与采纳建议分别属于官员监督和政策选择，缺少个人如何核实别人对自己评价的情境。",
+      "origin": "变更复核",
+      "fingerprint": "dc9c817075458976ec5b3c44f98f6556eb51424c6e11e7ebbd65fbc2c53251d0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-chn_api_v1562-168883",
+      "decision": "复用",
+      "edge": "K890",
+      "note": "若读者想知道王国怎样变小，已有从不同政策中挑出推恩令并补足因果的例子。仅把推恩和监察重新分段不增加解释。",
+      "origin": "变更复核",
+      "fingerprint": "7bdd6d84d6b3b3c315361f1b187820f7e0a3842277078ffc97e38b66485af5d5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75269",
+      "decision": "排除",
+      "note": "刺史负责监察地方官吏与豪强，不能仅凭制度设立推断个体曾如何权衡对其他生命的影响。",
+      "origin": "变更复核",
+      "fingerprint": "f328e3a9482158783ddb4a728f417cc5b86fb5b3e135455ca41b8bea40a586a4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-geo_api_v1577-172371",
+      "decision": "排除",
+      "note": "推恩分配的是封地和管辖范围，材料没有耕地数量、人口和可用水量三者的分布资料。",
+      "origin": "变更复核",
+      "fingerprint": "daf86dbe674eaca53c0e5c6dfa64a342519adff4bee30b01caf28d215df8a50e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "采纳主父偃的建议能说明政策来源，不能只按献策受到采纳就衡量个人劳动的社会价值。",
+      "origin": "变更复核",
+      "fingerprint": "930a566d5dc87a420eb11f03601266403b00ac30e03e74bfa913c49cde5649df"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "复用",
+      "edge": "K887",
+      "note": "本点的分地和监察不涉及教学。有关教师职业与教育传承，转到同一课有太学记载的文化措施，与孔子私学比较。",
+      "origin": "变更复核",
+      "fingerprint": "703dab010001889a2bce632c734c1b1692fa963b189dab39bcda7ba29404e361"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "由朝廷派刺史监督地方和班级成员协商分工，谁作决定、谁参与和目的均不相同。",
+      "origin": "变更复核",
+      "fingerprint": "2a9b37ab0758d1bd8f33055007f73a3129a83660d5b4638881a1889c20635c61"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "复用",
+      "edge": "K881",
+      "note": "说明农业生产为何得赶上适当时节，沿用文景时期“不误农时”的例子。白渠只说明引水入田，未说明依据哪一节气安排农事。",
+      "origin": "变更复核",
+      "fingerprint": "9f7c2986b13ebc06fb16199f564f207c004c3f984a3186236594458fbddb0fc9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "泾河是白渠的水源，不能据此判定当时出现旱灾或推测各季来水变化。新核的景帝时秋旱也不能直接作武帝开渠的成因。",
+      "origin": "变更复核",
+      "fingerprint": "9c49dda9bb86a3abe974a5638c2d24b504caa85376ff7c22728893ff364f2ef2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "复用",
+      "edge": "K884",
+      "note": "两项工程能直接比较的引水灌田已有白渠与农田灌溉的连线。“决渠为雨”未证明白渠还具有都江堰那样的分洪作用。",
+      "origin": "变更复核",
+      "fingerprint": "03f110f05d3139a02de140948a60cb1ef0b3f3039039c665a6333d4366353379"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "开渠引水能支持改善灌溉条件的判断，未给出引水前后可核对的生态影响。",
+      "origin": "变更复核",
+      "fingerprint": "f4fb62605f7b9b1f9d1b42fc03628047f14bf45ab7a084415cb1a69e0e3d9a66"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "有关泾河和灌田的记载不能定出播种日期，缺少作物品种、当地气温和所需生长期。",
+      "origin": "变更复核",
+      "fingerprint": "4442c53b3bbc0203ebfcb1f83b634e6d8a27f42519f78e03fdf7841fb33b6b9a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172655",
+      "decision": "排除",
+      "note": "农业和水利措施中未说明用太阳位置、天气或物候确认节气，不能据此讨论历法。",
+      "origin": "变更复核",
+      "fingerprint": "28922caaeb2327bc531567e2535e9ae972ec7da647157998d17a397a4905987f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "排除",
+      "note": "白渠歌谣借下雨说灌田，并未指明某个节气，也没有第二个地区同节气的习俗可供对读。",
+      "origin": "变更复核",
+      "fingerprint": "ee6f0602418d0e4148508633f26838ff3eeaea2ec2b00fa5688c839071d5aae9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "汉武帝尊崇儒术和开办太学意在治理与人才培养，不涉及生产和环保之间如何协调。",
+      "origin": "变更复核",
+      "fingerprint": "a80ec00248ff5d973e5230a375df1ed1b8e88d0a0c91d2a4ff5f860d046ffe98"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "朝廷推行教育政策与运动员听到发令再起跑没有共同的动作或信号辨识问题。",
+      "origin": "变更复核",
+      "fingerprint": "5ad2a07838e274f561027b1d03bbd8cfe15384f8d97c2d004554ea0109cb3704"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-art_api_v1503-140068",
+      "decision": "排除",
+      "note": "太学所授经典可以列成书目，但未提供可供观察重复、对称或器形关系的彩陶图案。",
+      "origin": "变更复核",
+      "fingerprint": "2a1ffecd3568ecac43a0cb69d3f1e2ba8972e955d474311ee56c8eeea0d8ed84"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-chem_api_v1243-97470",
+      "decision": "排除",
+      "note": "以儒学为主的文化政策没有任何物质燃烧条件，也无法用破坏燃烧条件来解释其作用。",
+      "origin": "变更复核",
+      "fingerprint": "0859556d7e26a50a42c37a72b5140523e97d2948287b0198f86cc0cdd97070f0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "太学是教育机构，现有记载限于办学、课程与人才培养，未说明学生如何协商建设集体。原理由误指污染防治，已按 75264 改正。",
+      "origin": "变更复核",
+      "fingerprint": "afbfab85fa95eb628ec43b2836ab4c96d5acbe46eb1115fc9571c2bfdad3e16b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "复用",
+      "edge": "K877",
+      "note": "若要区分“兴办学校”和“培养人才的成效”，可复用汉初施政与河流治理的措施、成效分栏。原理由错写学生参与集体，现按 204077 核对。",
+      "origin": "变更复核",
+      "fingerprint": "d21cf4f650c67e571ac4d61b5fd1b6a93b44a359cf2f61d7d6eb5bd15cc084e4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "排除",
+      "note": "本点交代北击匈奴的战事，缺少可与水质变化比对的污染来源、治理目标或实测指标。“攻坚”不能按打仗解释。",
+      "origin": "变更复核",
+      "fingerprint": "31f50e5171444484889ef2d7b2133e59668dddd2fe23405c8fbc53bce64526fe"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-chem_api_v1243-97470",
+      "decision": "排除",
+      "note": "材料提到分路进军和战果，没有火攻、可燃物和温度信息，不能代入燃烧条件。",
+      "origin": "变更复核",
+      "fingerprint": "4f8897904946fe35304ee5557df479fbec5e81748d3516f611520f613341a7e0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "两位将领率军出击是行军叙述。没有同时发令及个体动作起始时刻，不能由此比较反应速度。",
+      "origin": "变更复核",
+      "fingerprint": "7044a8c3e2ca448d117a35992e7150078c8b0fa6ba821c464032d9577ba173db"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_api_v1818-204078",
+      "decision": "排除",
+      "note": "漠北用兵的记载不含年度能源消耗与二氧化碳排放序列，无法判断碳排放趋势。",
+      "origin": "变更复核",
+      "fingerprint": "d5abe2ccbe75df212840d27befed3804083d80a2522bbd18cd7cb60dec1cc68e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "记载统兵者及行动结果，并未交代一项劳动怎样解决具体的生产生活问题，难以作为劳动价值分析材料。",
+      "origin": "变更复核",
+      "fingerprint": "e4384ed7e99b17b415f5c1439b8ac17d4150bfc1ce877eca3c37672e1aff6895"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-chn_api_v1621-177469",
+      "decision": "复用",
+      "edge": "K888",
+      "note": "要分清两路出兵示意图的线条含义，已有读图例的直接关系。用说明文概括对象特征不能代替图例。",
+      "origin": "变更复核",
+      "fingerprint": "4cb64b1432d264c16b4ee5ee58edfd17226aedc2467125c58cf1fddfebc3ffba"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-music_api_v1157-86272",
+      "decision": "排除",
+      "note": "卫青、霍去病分两路行军，不能把部队路数看作音乐拍数，史料也未涉及强弱节拍。",
+      "origin": "变更复核",
+      "fingerprint": "e074f4b106659ebbdc666bb6bb63da0fcb8b1dbb1c930029d53d1d4d4e388d01"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "汉匈冲突涉及政权决策、边境局势和战争。朋友间平等表达与化解分歧的前提不适用。",
+      "origin": "变更复核",
+      "fingerprint": "af9dff3bd5c526c7d9bce0bdd09e2d4e186aa61a37ef48e2a816caa55af44c29"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "国家治理在政治、经济等方面得到加强，无法从中分辨任何具体举措的生态保护效果。",
+      "origin": "变更复核",
+      "fingerprint": "9e97991a82b50a15781ff8e342d62796e0228f2378b5510ae2f67275ca52bda0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "复用",
+      "edge": "K887",
+      "note": "对教育发展的概括已能回到本课太学这一具体事例。沿用私学与官学的时间线，避免把各项政策都视为教育传承。",
+      "origin": "变更复核",
+      "fingerprint": "b9fdb7e9121ee83cdd0593df6f058735ec1f55124503d717a7b02134bbf76027"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "王朝整体国力增强的判断，未对不同地区的经济、医疗、教育等作同口径记录。",
+      "origin": "变更复核",
+      "fingerprint": "5794c2250009bd5425874bca23f3ce0de9f2e4a17c4b274b5a76a49fc9c347f3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "各类政策效果横跨多个时期，既没有同一起跑信号，也无从比较运动员启动动作。",
+      "origin": "变更复核",
+      "fingerprint": "52095052dbcf20a4b08aaf86a9f49cd43d1851979376cb4875def68239edfc1e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chem_api_v1243-97154",
+      "decision": "复用",
+      "edge": "K890",
+      "note": "若要检验结论由哪一条材料支持，现有推恩令与铸币权辨析更贴合历史推理。化学中亲眼所见的实验现象不能代替史料。",
+      "origin": "变更复核",
+      "fingerprint": "0ca6c986d2d764079c6b6e82a7457c8ae8a3925a963542d4e600c0b0290aaf62"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "收归铸币权和加强中央治理未直接给出节约了哪些能源或减少了哪些排放。",
+      "origin": "变更复核",
+      "fingerprint": "07943d021f84d7c76730e8cf2705cb5c8762223a70e748457483253f953afecb"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chn_api_v1617-169554",
+      "decision": "复用",
+      "edge": "K891",
+      "note": "课本按领域介绍措施和事件发生的先后已有铸币、漠北之战的例子。选说明顺序比套用两篇散文的取景顺序更合适。",
+      "origin": "变更复核",
+      "fingerprint": "1a9d245618bf009e76b66906ffa10af456affe6f2699e81bd39b9cecc2ed38be"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-geo_api_v1578-172659",
+      "decision": "排除",
+      "note": "政治、经济、文化、军事是政策领域。它们并不对应物候或季节，不能据此推断当地冷暖雨雪变化。",
+      "origin": "变更复核",
+      "fingerprint": "d2305ff47d8100846ebfb0671b6ef006343d7d9459d268ede5d7151500372456"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "失地与流亡显示生计受损，靠朋友间互述感受、协商和好无法解释土地为何集中。",
+      "origin": "变更复核",
+      "fingerprint": "ff98e1a0a2e6e75dbedbb2653ea7f2a93e66e2c4f8f6d006ed26cd89831daebd"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-mor_rj_63_7a-75241",
+      "decision": "排除",
+      "note": "正式条目交代王莽夺取政权和改朝换代，没有家庭分担事务的情境。",
+      "origin": "变更复核",
+      "fingerprint": "289c1d9af074dd8e0ef1e9fe6ecffa22dda3b029dc7d4218101c55055136d5e0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128145",
+      "target": "C-GEO7A-044",
+      "decision": "复用",
+      "note": "已有 K895 用一家迁出辨别村里人数下降的原因。现有材料能谈人口移动，尚无两地人口疏密可比。",
+      "edge": "K895",
+      "origin": "变更复核",
+      "fingerprint": "c588f4cd27a0da07c96d0d6de581b217ce750f2c5d379e81a2e6d9efed963e79"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "排除",
+      "note": "刘秀减轻田租、裁减官员都有政策依据，但没有成都平原如何引水分洪的工程记录。",
+      "origin": "变更复核",
+      "fingerprint": "d281a4515e962fef277d4f32d4baa52029b20a85da093a14fe391cc82dff02d3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-sci_api_v1692-188873",
+      "decision": "排除",
+      "note": "从减轻刑罚、田租到经济恢复，不涉及水在土壤、大气与河流之间怎样移动。",
+      "origin": "变更复核",
+      "fingerprint": "ca45c526eeb7209acfb9e7e0849e2db3d2f6eee3352b895f2d3b0a7e2bb29d5b"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "光武年间的经济恢复不能单独说明河流来水如何随季节和年份改变。",
+      "origin": "变更复核",
+      "fingerprint": "e121d3c0e8c5e5580f09f1ce36fe89353c23631bec73e328de30d337e3fee76c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "减租后经济逐渐恢复是社会层面的变化，不能用来计算某批种子的正常发芽比例。",
+      "origin": "变更复核",
+      "fingerprint": "fc29c42d42d0168b21b433f391c60371be53c9fdc1873193541218ee8845f308"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "现有资料可查恢复经济的举措，缺少同期生态环境及保护行动的记录，无法评价两者如何兼顾。",
+      "origin": "变更复核",
+      "fingerprint": "11a83293df46be4b9baeb19287d66d1b920b7423f6a746e99c6f2501ffd71cc9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1577-172382",
+      "decision": "排除",
+      "note": "东汉政务调整没有提供水坝拦蓄来水的证据，良渚古城的工程功能也不能从中推出。",
+      "origin": "变更复核",
+      "fingerprint": "3558683ca810735b255505afe961b593e33df4ccce0a09399161ee9250c705b5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "从刘秀减轻农民负担，无法查到当地依据哪个节气播种或收获。",
+      "origin": "变更复核",
+      "fingerprint": "641d3166242a955630601283235a19d0af7f5e9629f10d96b7d2df4551c4d5c1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128146",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "选择播种时间要知道作物和当地气温，本点仅说明政策和恢复情况。",
+      "origin": "变更复核",
+      "fingerprint": "a5a29c670b64cea00bd056336e66c9902323bcf1d873ba1bdcc1057aa761441a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "牛耕图让人看见牛、人、犁怎样配合，未写所种作物、时令或气候，无法推定节气。",
+      "origin": "变更复核",
+      "fingerprint": "442ee3a4f4d2a0c867b242210d81c116f4c85e5ef25b36840d5cc4f429d8c7ea"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "可据牛耕图和水排讨论生产变化，尚无同一地区同时期环境改善及保护措施的材料。",
+      "origin": "变更复核",
+      "fingerprint": "fe4c7954692ead780996288a33a9cc93e6748d8913b94d35e2c3c14a7c394953"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "复用",
+      "note": "治河后受淹田地恢复耕作的线索可以用 K894 解释。要另论来水的季节波动，还需要各时段的记录。",
+      "edge": "K894",
+      "origin": "变更复核",
+      "fingerprint": "e4cf8872147262e89b07f3c320711868eb430ea15ed388ae2be369ef96456380"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "能恢复耕种说明田地条件改变，没有品种、生长期和气温信息，无法安排播期。",
+      "origin": "变更复核",
+      "fingerprint": "c64f895016ff394185cd43c1918cfe35719b6739e9b9bb1f6c90ad5de4adc2b3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "复用",
+      "note": "王景治河与都江堰都牵涉农田用水。现有 K894 直接比对排水和灌溉功能，避免把成都平原的分水设施搬到黄河。",
+      "edge": "K894",
+      "origin": "变更复核",
+      "fingerprint": "c69ee4ca9bd77995394bd3a561170ec9962e5b1bd87085a0e2798218c7b43e5f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "水排与牛耕揭示生产技术，只有这些实例不能比较两个地区的经济、教育和医疗状况。",
+      "origin": "变更复核",
+      "fingerprint": "f26a9cfd6a0309eb261c437dd8eef4b2c351fbb8580da4b447b590743db944a6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128147",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "K893 说明水力怎样减少人力，单位产铁的耗料和排放仍未知，不能据此宣称减排。",
+      "origin": "变更复核",
+      "fingerprint": "4fa6316de8f35dcc130a266e376b7efadba427a1d8730f3ac9fae18b57af0a4c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "张角发动起义及其时代背景，不能替代个人发现他人需要、提供帮助的行动记录。",
+      "origin": "变更复核",
+      "fingerprint": "1de7ca84a75b4b0a5a6dfee2c433039cb6b501d4d5ba4e0b6fe991e5e8b0af71"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-chn_api_v1617-169640",
+      "decision": "排除",
+      "note": "皇帝幼年和长大后的政治处境有变化，本段并无成年叙述者回望儿时感受的双重视角。",
+      "origin": "变更复核",
+      "fingerprint": "71bb6a69702a0b5bef7c659db295779a43983cf4bf9ca66a815a4a9ab7704ecf"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-art_api_v1436-127841",
+      "decision": "排除",
+      "note": "外戚、宦官交替掌权要交代前后因果。K897 的两段提纲能说明过程，史料中没有要分析的黑白画面。",
+      "origin": "变更复核",
+      "fingerprint": "d2923125d70e347892643cb90630048a34d2a8ade9c59ffd1e87fe89df0fbb11"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75271",
+      "decision": "排除",
+      "note": "百姓因兼并与政局动荡而困苦，缺少可用个人行动预防的具体意外。",
+      "origin": "变更复核",
+      "fingerprint": "58d8c0bee995bd175fe90d48a0f4b398f2de876542c2a730e7ea0f9c80773bb4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-chem_api_v1244-97537",
+      "decision": "排除",
+      "note": "朝局的动荡涉及政治关系，盐水静置时成分是否均匀与此没有共同判断条件。",
+      "origin": "变更复核",
+      "fingerprint": "eff4483bbed4beb9dea36f27d27acc7e980f5a145fff6242c195b511abe426be"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-music_api_v1157-86253",
+      "decision": "排除",
+      "note": "黄巾起义的年份和影响无法提供强拍、节奏或乐曲片段来辨认进行曲。",
+      "origin": "变更复核",
+      "fingerprint": "276e8636e085ec2b1290c7b8c2ec85f41c8a32980c1babbe9c0c3c1f9411d1bd"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "太后与外戚的关系、宦官掌权的过程没有说明教学活动如何传承。",
+      "origin": "变更复核",
+      "fingerprint": "495bce4711a352803867d54c8d83e90b4711118bd45ffdf0dc1bb862772a1e05"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128148",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "现有记录提及朝中争权、地方兼并与百姓生活，缺少把这次起义与特定旱涝过程相连的史料。",
+      "origin": "变更复核",
+      "fingerprint": "511b62e2ac093d56d6e9dfa7b2d02b72b99ae67cd7995530d34a0272e1119ded"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75231",
+      "decision": "排除",
+      "note": "记住两次出使的日期可以作学习示例，但无法解释未能结盟后带回见闻有何作用。",
+      "origin": "变更复核",
+      "fingerprint": "8f4a5ec8e6a786209105ab60d0c114c4651189cea89cbde507f821f05c371487"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "知道张骞受命联络大月氏，仍看不出使团如何共同讨论、分工或检查任务。",
+      "origin": "变更复核",
+      "fingerprint": "06bcc89d7c0063b9003b272d2cd20d086d7a41322c16f0633cf700269ac270b5"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-chn_api_v1617-169578",
+      "decision": "复用",
+      "note": "把笼统评价写成一处可见细节，K899 已让孩子找出脱身后继续向西这个动作，更直接支撑人物描写。",
+      "edge": "K899",
+      "origin": "变更复核",
+      "fingerprint": "1589d4e2606a2e098d4bfd0320655dc911092d961d1d6e3613c4b97ccb4a2f21"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-chn_api_v1617-169575",
+      "decision": "排除",
+      "note": "两次出使有不同任务，但没有同一场景面对不同听众的原话可供比较措辞。",
+      "origin": "变更复核",
+      "fingerprint": "615ab26ffad4a82a5934bd6e327d6d7da5922d95463ecd3988c0f85461445875"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-ENG7B-58078",
+      "decision": "排除",
+      "note": "按发生时间核对两次古代出使，不需要区分日常习惯和此刻正在进行的动作。",
+      "origin": "变更复核",
+      "fingerprint": "eca1f780450f0640454517c3c6d4d52b56dc52db0dd782418d9578cdfc505f55"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-labor_api_v1793-199666",
+      "decision": "排除",
+      "note": "评价张骞的坚毅依据他的选择，种子品质则需要发芽样本和计数，两种证据互不适用。",
+      "origin": "变更复核",
+      "fingerprint": "921065e2295a9ac4db087a883f260b5def04b5f36092ea0ac642dc44e56295a6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128149",
+      "target": "C-mor_rj_63_7a-75214",
+      "decision": "排除",
+      "note": "出使目标有明确史料，但没有分步制订个人学习计划及回顾调整的过程。",
+      "origin": "变更复核",
+      "fingerprint": "13b57c3dd3863220a5d2018781c3a4096cbbed0f491513896b30aed3fad2b227"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1157-86305",
+      "decision": "排除",
+      "note": "当代合奏能比较拨弦和拉弦的音色，无法据此认定这两件乐器曾经汉代同一商路传入。",
+      "origin": "变更复核",
+      "fingerprint": "c7796b2b0f01df56a5253d419e56887ebf6f41fa4800e4af3de801acc01e487a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1677-186149",
+      "decision": "排除",
+      "note": "贾湖骨笛的出土和声音能说明早期音乐活动，不能定位汉代东西方乐器往来的地点或年代。",
+      "origin": "变更复核",
+      "fingerprint": "d3042aaa68d24cff18b854f13be112bec9752726285be502ab4d545ba8ade2e4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-music_api_v1157-86283",
+      "decision": "排除",
+      "note": "丝路带来乐器和技艺的概述中，没有同一主题交由不同乐器演奏的音乐材料。",
+      "origin": "变更复核",
+      "fingerprint": "a07329cca643ea04c7079a5b7c05791390074b0e7a47fd1c7f521ff9de1f9c1d"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134389",
+      "decision": "排除",
+      "note": "现有记录没有指明哪件吹管乐器经此路传入，分析管内空气振动也不能推断传播方向。",
+      "origin": "变更复核",
+      "fingerprint": "f0c4d02403cb335fc2e78b6607c2f9be90f09ec40e7698615c50d5ddd87d6b2e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134390",
+      "decision": "排除",
+      "note": "图谱举出的敦煌反弹琵琶形象不提供弓弦摩擦发声的证据，不能据此增加拉弦乐器关系。",
+      "origin": "变更复核",
+      "fingerprint": "ecfbffe085c962a9aa4580c40f899afd8a6b613892f9afe89082726021283915"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134394",
+      "decision": "排除",
+      "note": "核对后未见具体鼓类的传播记录，只有乐器总称不足以判断发声部位是否为鼓膜。",
+      "origin": "变更复核",
+      "fingerprint": "6766982aae2f718ec00cb75e116958a0650ace1397b9b4054af519d6e3cb2a74"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128150",
+      "target": "C-phy_api_v1475-134401",
+      "decision": "复用",
+      "note": "给乐器来历作说明时，K902 已用敦煌图像核对时代。现代调查记录能补充演奏方式，不能替代汉代的路线证据。",
+      "edge": "K902",
+      "origin": "变更复核",
+      "fingerprint": "8bfdb14cbdb7424403c131f90df7502f3ce91777059011c56a8813408dfc9376"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-bio_api_v1202-93341",
+      "decision": "排除",
+      "note": "合浦出土玻璃器的产地问题见 K905。资料未给出有地层记录的化石，无法开展生物演化判断。",
+      "origin": "变更复核",
+      "fingerprint": "a14f8337cf9343e9615f6c7c2ac54eddebdb7bc1d160663836b0aa756ccb8ab1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40429",
+      "decision": "排除",
+      "note": "经马来半岛一带的行程只有方位与途经地点，未设置任何需要平分的角。",
+      "origin": "变更复核",
+      "fingerprint": "d14958061249adfb33f0ffb3cc4182313a13b0bf1fd8750020f298348fdc6fe9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "货物由商人转手，与孔子怎样组织教学及后人如何传承教育思想没有对应材料。",
+      "origin": "变更复核",
+      "fingerprint": "54f85e7ece97fca4f51ff1d406eea54670750e3cdf45484f4566982b2e78f444"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40450",
+      "decision": "排除",
+      "note": "船行与步行相接的行程没有两段平行直道、等半径弯道等标准跑道条件。",
+      "origin": "变更复核",
+      "fingerprint": "b28d759790d91794a6d67459cb657c736e5b8cb2da9d219643bf05db36950c95"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-MATH7A-40413",
+      "decision": "排除",
+      "note": "K903 画的是表示行进方式的符号。未给出需要按比例搬到图上的实际长度，无法引入尺规复制线段。",
+      "origin": "变更复核",
+      "fingerprint": "840d794468f915955acf7b6e8084bf07ece8973e2f5aaaba502327efd8c9faa2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-phy_api_v1389-119341",
+      "decision": "排除",
+      "note": "港口位置不足以比较海岸与沙漠的昼夜温差，材料缺少两地同条件观测。",
+      "origin": "变更复核",
+      "fingerprint": "b859237e3178a83f25e34ac270f7cbf93ef331c5a3afac212477fd7950b3aeae"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128151",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "船只运输和港口转手有记录，陆地降水、流量变动和水旱风险均无对应资料。",
+      "origin": "变更复核",
+      "fingerprint": "564cc504336e043981f89dfb83d9a153c04d42ccd2f8efdfd6f3402a36c5474a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-labor_api_v1793-199571",
+      "decision": "排除",
+      "note": "西域都护负责当地事务，未出现展品征集、登记和布展依赖的工序安排。",
+      "origin": "变更复核",
+      "fingerprint": "04c86e9bdafeaec1962189737e705be4fcb124a32e742a65ad673788e10644e8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "西域都护设立及两次出使按年份区分，无须根据作物与冷暖变化安排节气。",
+      "origin": "变更复核",
+      "fingerprint": "5992256da2919d6bd450cf5ef958e04e55c2f45398ea34f63cd088d2f95bf530"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-mor_rj_63_7a-75215",
+      "decision": "排除",
+      "note": "班超受命和甘英受派有史料记录，没有初中生回顾个人学习计划并调整行动的情境。",
+      "origin": "变更复核",
+      "fingerprint": "42fc9b05cc3c59d1c7c89b4ff25f591b65eddc136959e1987257ea2731f84210"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "ZJY-979-041",
+      "decision": "排除",
+      "note": "中央管理西域是行政问题，心率和呼吸所示的运动负荷无法作判断依据。",
+      "origin": "变更复核",
+      "fingerprint": "38b1a22134f128410e37400934e514eb13f8d98cc33b276749b625bd40024d82"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7A-57914",
+      "decision": "排除",
+      "note": "核对派遣者、出使者和年份要查史书记载，英文社团招募条件与此无关。",
+      "origin": "变更复核",
+      "fingerprint": "7a152a2e2429a73b4749d6d8acc4b7296e4af5c3701d4e7a7780f490a5dbad11"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7A-57935",
+      "decision": "排除",
+      "note": "生日邀请卡用日期告知伙伴何时赴约，无法检验公元 73 年和 97 年各发生了哪件事。",
+      "origin": "变更复核",
+      "fingerprint": "fb55bea0d55c66c013ee27ad62f005a647da3e6c0caea50bdb75cea408ad15c4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-ENG7B-58081",
+      "decision": "排除",
+      "note": "甘英到了海边后折返，现有材料未说明当日天气，不能据此编造风雨或预报。",
+      "origin": "变更复核",
+      "fingerprint": "a86efb953ea8df319ca1b1fb9161b284d697e8d73cd059fa5fbe16959c8c9fa4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128152",
+      "target": "C-GEO7A-011",
+      "decision": "排除",
+      "note": "两次派遣相隔多年，按经度比较地方时解决的是同一时刻的钟点差异。",
+      "origin": "变更复核",
+      "fingerprint": "246d16bb740c2184dc0fadc58facf8c4e5b9f6e535df2e847d7891fb4a42fa8c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "纸张改进后更便于传抄书籍是技术效果，材料未记载蔡伦如何发现某一服务对象的需求。",
+      "origin": "变更复核",
+      "fingerprint": "305664e3081fe36450e5348971400397ed239fc49686b1e391ef6fe4f2c18613"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-geo_api_v1577-172327",
+      "decision": "排除",
+      "note": "树皮、麻头等植物纤维用来造纸，黄河泥沙搬运、沉积和塑造平原没有介入这条解释。",
+      "origin": "变更复核",
+      "fingerprint": "a929251dc5829804cd4004162661100436a89066433f45e536e557af0e2a8374"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-pe_api_v1759-197608",
+      "decision": "排除",
+      "note": "纸的质量与书写便利需要纸张和工艺资料。百米跑的两次用时、起跑与加速记录不能检验这些改变。",
+      "origin": "变更复核",
+      "fingerprint": "28e5dd8fd96f4ebbecab8306d8ad074be3e051cb585fce09cb9a925178b83d27"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "蔡伦吸取前人造纸经验，无法据此确定前辈采取了孔子哪种教育方法。",
+      "origin": "变更复核",
+      "fingerprint": "b726194935d495df465ee432eef515e4bd2c5efd963e05b476d3e941f4db3e10"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-mor_rj_63_7a-75293",
+      "decision": "排除",
+      "note": "知道造纸术改进成功，仍缺少蔡伦遇到何种挫折、采取什么应对的过程证据。",
+      "origin": "变更复核",
+      "fingerprint": "ab31e848b554d91bca7f9de15d27118cd11f00e3adf3b0a58092082c139c7cc7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-bio_api_v1202-93370",
+      "decision": "排除",
+      "note": "纸使书籍传抄较方便，早期人类使用火与形成群体协作的条件不能由纸的出现推断。",
+      "origin": "变更复核",
+      "fingerprint": "7b4e8411c92d16652390f3d2b2729d95363c1857de867cfa50dcbb3c117cd8ae"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-chem_api_v1244-97542",
+      "decision": "复用",
+      "note": "K908 直接观察纸帘漏水而留住纤维。纸浆里的纤维会被截留，不能套用等量溶液中溶质量相同的规律。",
+      "edge": "K908",
+      "origin": "变更复核",
+      "fingerprint": "09c4f8b4b16edf2ac4b94286939e208ca4ba2a9db5055c5dd05c96c161487f2e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128153",
+      "target": "C-chn_api_v1617-169580",
+      "decision": "排除",
+      "note": "纸张便于传抄说明书写条件改变，没有初稿、实地观察和读者反馈可判断修订效果。",
+      "origin": "变更复核",
+      "fingerprint": "b976e24b6b46b47cf1f4d35d25ea7ef589684f23aaa9eae119ac618f88ff7629"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "司马迁和班固的著作体例能作比较，但未提供教育家与学生如何教学相长的事例。",
+      "origin": "变更复核",
+      "fingerprint": "7da553378251e877a7ee93323c602545c072e0608c9756eb1c5805e49b24a5e6"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "K912 已核考察搜集和遭遇挫折后继续写作的意义。讨论服务行动还需明确帮助对象和行动，不能从著作流传直接推出。",
+      "origin": "变更复核",
+      "fingerprint": "f2c73f6595ffbc079b395a464f48033a70bcf97558ccdee4b4b8be588549ffe1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75249",
+      "decision": "排除",
+      "note": "《史记》《汉书》都以人物为重，体例相近不足以认定两书作者有直接的师生交往。",
+      "origin": "变更复核",
+      "fingerprint": "babba99fa2354fc2b7988faf0bd7998a6cdbbeb6beb59ce2936b9b4e29e2115f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-chn_api_v1617-169783",
+      "decision": "采纳",
+      "note": "据《史记·项羽本纪》乌江亭长与项羽的对话，169783 可比较同一场面的言行，补足原审核缺少具体篇目的问题。限于分析叙事，不断定人物全部心理。",
+      "edge": "K932",
+      "origin": "变更复核",
+      "fingerprint": "0ca4340030a2cf855d7e6d2eaef805ea7e79331ec45694d67ed583246774511e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "采纳",
+      "note": "据《后汉书》卷八十四和天津纪检监察网对八表、天文志续修的介绍，75295 从实际工作解释贡献。避免限定班昭或马续一人独立完成某一篇。",
+      "edge": "K933",
+      "origin": "变更复核",
+      "fingerprint": "5bb91c48f9d5368e3ba5b8bb152110f6987aae7c9936a5115df83b52d32e88fb"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_rj_63_7a-75267",
+      "decision": "排除",
+      "note": "两部书涉及不同时期的人物，单看起讫年代与体例，无法讨论每个人的具体生命经历。",
+      "origin": "变更复核",
+      "fingerprint": "7b184e43f14af4c36acf24025fa8c4f0a82d918f9123fb350376786461e715e4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "史书断限给出的是记载覆盖哪些年代，未列可用于横向比较的地区指标。",
+      "origin": "变更复核",
+      "fingerprint": "2691215dca75fd6fa5da186ce6c6953a5d8c07731c8510d4cfc3c7fd9508c0cb"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "太平道等组织出现和佛教传入是宗教史问题，没有材料表明与孔子教学方法有直接关系。",
+      "origin": "变更复核",
+      "fingerprint": "57521489850ea4a5b31f93ab8d0944d0eec5de6f7cb0531897541187ec8daab7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-bio_api_v1202-93342",
+      "decision": "排除",
+      "note": "K913 核对石窟、壁画与宗教传入时间，并未以化石层序判定年代。两种证据的适用条件不同。",
+      "origin": "变更复核",
+      "fingerprint": "6d9fadf757da48e0e9012770b00076caf3c258fba439e426c3c65ec43b5d3714"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-geo_api_v1577-172294",
+      "decision": "排除",
+      "note": "丝绸之路经过地势不同的地区，佛教传播的叙述没有记录沿线海拔、气温或降水差异。",
+      "origin": "变更复核",
+      "fingerprint": "734dd2edeed8e021d134b5cc7e928852d689504d3b233062d3f425c2f76ed62c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-bio_api_v1200-93008",
+      "decision": "排除",
+      "note": "壁画承载佛教故事与图像传统，视网膜到大脑的视觉形成过程无法解释图像为何出现在敦煌。",
+      "origin": "变更复核",
+      "fingerprint": "931c1bd72837f0fec7ab7ba6af676e78af97edd01c0e35d61e35a7210dab5586"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-mor_rj_63_7a-75298",
+      "decision": "排除",
+      "note": "组织名称与传播年代无法代替对个人服务行为、受益对象和实际效果的记录。",
+      "origin": "变更复核",
+      "fingerprint": "337369f44d8e8e0f80a80a32e5b7ff442f1558edbe00dc3c44809969dee8f39c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128156",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "敦煌与印度都能见到佛教文化影响，文化传播本身不能衡量两地发展水平。",
+      "origin": "变更复核",
+      "fingerprint": "483e55a630c7a6fc0a366f7ab83d7a9ec3fb281db48ed461b54482870a7f0af2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "复用",
+      "note": "正式条目新增了从前人那里学习知识和技艺的叙述。要追问儒学如何进入官办学校，K887 已对照孔子私学和汉代太学。",
+      "edge": "K887",
+      "origin": "变更复核",
+      "fingerprint": "ea3a3a37bfd365bb34dcaff411bb474ef5f6ebd3b14f615d1c70d356f5e8e19a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "经济恢复是文化繁荣的历史条件之一。要比较地区发展水平，还缺相同年份和口径的社会经济指标。",
+      "origin": "变更复核",
+      "fingerprint": "39725c0d2a9f57b1456edd2f3216a58c530df2cfc09ef5c30b7079d3aed260a9"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "K915 提醒经济恢复的作用需要另找证据。材料没有列降水与径流变化，不能据此把繁荣归因于旱涝缓解。",
+      "origin": "变更复核",
+      "fingerprint": "bb4bc9f1613ab7bd6e54a746e2cfb262b821f109b6c1862f13e1d0138497f090"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "正式材料有经济恢复与文化发展两项，未给出保护生态环境的举措和同期效果。",
+      "origin": "变更复核",
+      "fingerprint": "f9b3ecab1de7a3f6c908d8361cfce7c752b1a319e77f61326f459c61f66a4b63"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-pe_api_v1759-197642",
+      "decision": "排除",
+      "note": "东汉社会经济恢复看的是长期生产条件，间歇跑的恢复则要看两次跑动之间的时间和身体反应。",
+      "origin": "变更复核",
+      "fingerprint": "22c5ef8c38aaa75b9c970288065ccd50105b55a249c2c285374faaadfce13eb2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-labor_api_v1784-192992",
+      "decision": "排除",
+      "note": "K915 可用于整理文化繁荣的不同原因，不能从比较汤量和盐量的方法中获得秦汉生产及交流的史实。",
+      "origin": "变更复核",
+      "fingerprint": "5ba7642ed4e0724afaa8432a6f9a2105c90904662f53e26a9675d2b390574a87"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-mor_rj_63_7a-75241",
+      "decision": "排除",
+      "note": "向前人学习技艺的途径有多种，无法据此判定家庭成员怎样表达关心或分担事务。",
+      "origin": "变更复核",
+      "fingerprint": "912e0754ef83b0deb78b53491c0ca1bacc46ccc8db1d7a42809edf6f3d29f86f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128157",
+      "target": "C-chn_api_v1617-169654",
+      "decision": "复用",
+      "note": "以儒家著作为例追问汉代怎样继承先秦文化时，K886 已让读者逐一核对五经书名，避免误把《论语》列入。",
+      "edge": "K886",
+      "origin": "变更复核",
+      "fingerprint": "f1cb2bc3bda824326e0a5415a71ba60f964380b92e92d731753f2562b53adeb1"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128155",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "《史记》和《汉书》的记载跨度不同，正式条目未列同一地区经济发展与环境保护的具体史料。",
+      "origin": "变更复核",
+      "fingerprint": "5c36e99ffb8f638dce75c3433c6d68cabfcdd2a8052503a74bfc6a4fe204dc2e"
+    }
+  ],
+  "checks": [],
+  "recheck": true,
+  "evidence": {
+    "K929": "128135 记垓下决战。169563 借李白诗中的明月等意象体会寄托的感情。《史记·项羽本纪》垓下段兼有悲歌和战局记载，德州学院与南开大学资料核过歌辞。借读诗方法识别人物感情，不把歌辞当成完整的战败原因。",
+    "K930": "128136 定位西汉都城。140071 要求分列地域和图像特征。中国社会科学网核宫名，辽宁文旅资料核吉语，上海和青海两地公开资料分别核出土地点。K228 处理缺失记录，本题用两条已知记录辨析宫名和吉语，不推断年代相同、制作地相同或宫殿归属。",
+    "K931": "128138 支持文景时期的国家积累。172374 说明来水存在季节和年际差异，影响旱涝风险。《兴平县志》自然灾害志第一章“旱灾”PDF第139页和《宝鸡县志》均载景帝后元二年关中秋旱。只说明时间和地区的差异，不据此还原降水量、旱灾成因或当地收成。",
+    "K932": "据《史记·项羽本纪》乌江亭长与项羽的对话，169783 可比较同一场面的言行，补足原审核缺少具体篇目的问题。限于分析叙事，不断定人物全部心理。",
+    "K933": "据《后汉书》卷八十四和天津纪检监察网对八表、天文志续修的介绍，75295 从实际工作解释贡献。避免限定班昭或马续一人独立完成某一篇。"
+  }
+}

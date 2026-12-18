@@ -1,0 +1,498 @@
+{
+  "version": {
+    "原包": "cab27dd4e3b55394fe8748b5f1e6ff791c8e91f1530d53ab5d8f889f991cb14c",
+    "正式数据": "d028f545176264cc9c51c6368ec5d3cc5f15ee985797eec2565df267658c8f81"
+  },
+  "codes": [
+    "C-hist_tb_63_7a-128139",
+    "C-hist_tb_63_7a-128140",
+    "C-hist_tb_63_7a-128141",
+    "C-hist_tb_63_7a-128142",
+    "C-hist_tb_63_7a-128143",
+    "C-hist_tb_63_7a-128144"
+  ],
+  "limit": 8,
+  "decisions": [
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-chn_api_v1562-168867",
+      "decision": "采纳",
+      "edge": "K882",
+      "note": "语文 168867 按问题筛选地点，本题改筛铸币主体。128139 说铸币权分散，联系国博《五铢铜钱》核对郡国五铢。",
+      "origin": "检索",
+      "fingerprint": "d1fc4d43ba5912eecc49405761542a3eb3d4f6531ddc1ac3e3970f7e9fdd1564"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-math_api_v1539-216538",
+      "decision": "采纳",
+      "edge": "K883",
+      "note": "128140 说明王国土地逐次分出，数学 216538 要求先定标准量。等面积方格是假设，不推算史实。",
+      "origin": "独立补查",
+      "fingerprint": "fab3d4f3e6a93be7d87d28c2d2ca280389ad5c580f8e4891a8fdca06362a39f2"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1577-172461",
+      "decision": "采纳",
+      "edge": "K884",
+      "note": "128141 列白渠，《泾惠渠志》引《汉书·沟洫志》核对引泾灌田和歌谣，地理 172461 解释补水。引文只用四字，未据此推断降雨改变。",
+      "origin": "检索",
+      "fingerprint": "f4521310d54b53a95acd36260e862aec6be5c634867fb6a5b890917ba412d47a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-labor_api_v1793-199554",
+      "decision": "采纳",
+      "edge": "K885",
+      "note": "劳动 199554 要求分清可见特征和待证信息。核对 128141 和国博《五铢铜钱》，用铸造主体检验展签，不由钱文认定币种细分。",
+      "origin": "独立补查",
+      "fingerprint": "14853f92c6d388de3dc8e7f409280021038a2ba70786d47e511f016644f5b40a"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-chn_api_v1617-169654",
+      "decision": "采纳",
+      "edge": "K886",
+      "note": "169654 说明《论语》性质，128142 列五经。仅辨书目范围，区别于 K651 讨论谁记录言行。",
+      "origin": "检索",
+      "fingerprint": "c62d42b4a0a9e07166bba40123c98605785c67cffe8b0c693924aeffd72470df"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "采纳",
+      "edge": "K887",
+      "note": "道法 75243 要把孔子的教育实践放回当时，接 128142 的官学传承。K484 已讲私学教育方法，新增的是不同年代和办学主体对照。",
+      "origin": "检索",
+      "fingerprint": "7ea47b36f6e3f40a6ec505d42f0307f82e3b5337dcdafcfd36777d95ddfc0a50"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-GEO7A-018",
+      "decision": "采纳",
+      "edge": "K888",
+      "note": "128143 和两路出击史料给出人物、事件，地理 018 限定符号含义。粗细为设问的假想画法，K698 仅辨别地点符号。",
+      "origin": "独立补查",
+      "fingerprint": "69b3ec6348a7ff6bfec49014c2a3108210eef15056b2c6d9095d2492362d0118"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-MATH7A-40139",
+      "decision": "采纳",
+      "edge": "K889",
+      "note": "128143 以漠北之战为主，另据甘肃文旅核河西战事。数学 40139 用相对刻度定位，仅在公元前比较，不设公元零年。",
+      "origin": "独立补查",
+      "fingerprint": "47ccb3645b93710c27b027a06dd69988e660f3d588cb9a5b2d9c1809bcdccd3e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chn_api_v1623-169236",
+      "decision": "采纳",
+      "edge": "K890",
+      "note": "128144 概括多项结果，169236 要解释证据和主张的联系。限定论点范围，不由钱币推断封地变化。",
+      "origin": "独立补查",
+      "fingerprint": "43b7cf8a45377ec88ff5089041344a878f699ae6ecf092275c82490ce439dda7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chn_api_v1562-168882",
+      "decision": "采纳",
+      "edge": "K891",
+      "note": "人教社教研文章明确按四方面组织本课，非逐年排列。国博核上林三官始铸时间，参见 128143。用语文 168882 区分逻辑顺序与时间顺序。",
+      "origin": "独立补查",
+      "fingerprint": "d4d861509ecd9b445f30918313cb4df7181475f7bbf02d00eea2f12e2a985031"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "道法讨论保护环境和发展经济的关系，西汉的“统一”说的是政权，未涉及环境取舍。",
+      "origin": "检索",
+      "fingerprint": "082297826e17f4e6609ff4ad08e45a89bc4d8c35a034451882cc55327a3cd39c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "起跑信号有明确的声响和动作要求，边境受侵扰没有起跑反应任务。",
+      "origin": "检索",
+      "fingerprint": "5f17088631de16d0668d6936e3cab84da59c76214707339caf3530bb6c36f2e0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-labor_api_v1793-199546",
+      "decision": "排除",
+      "note": "地方豪强中的“地方”指地方势力，未涉及展场问路或标牌选址。",
+      "origin": "检索",
+      "fingerprint": "c96e126a611a482c2fe2daf554b2e2bef08fddbd093417630b7f3c2f3718914c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "朝廷面临的问题按类别列举，没有同一时期可比的地区发展指标。",
+      "origin": "检索",
+      "fingerprint": "6ce4834ab9e16be8fd6fb49c260954707975ee23072196ee2329610272f9bdee"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40160",
+      "decision": "排除",
+      "note": "地方铸钱与边境压力没有统一的正负参照和可比较的数量。",
+      "origin": "检索",
+      "fingerprint": "182626d853fc32665c8d133397e9423d4c9b5726bc1f0a63e12bf2802474e3ee"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40265",
+      "decision": "排除",
+      "note": "没有地块形状和尺寸，无法用复合图形面积解释诸侯王势力大小。",
+      "origin": "检索",
+      "fingerprint": "161bd593d68e5cd838cb589557543f864038423ea54cff967b527ee398533b1e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128139",
+      "target": "C-MATH7A-40433",
+      "decision": "排除",
+      "note": "“威胁中央”说政治权力，未给出可求和差的角或角平分条件。",
+      "origin": "检索",
+      "fingerprint": "29527cd8f7c284b02759728cbdd1e6a201fdcd75cf5cb1ea9c9a5623605de105"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-MATH7A-40160",
+      "decision": "排除",
+      "note": "推恩分地只需比较部分和整体，不涉及正负误差；另查百分数的标准量。",
+      "origin": "检索",
+      "fingerprint": "f0aa2216b629243815dd8c285235f9fb5d3c4f5856aff08b72fbd4e067ff0717"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75220",
+      "decision": "排除",
+      "note": "刺史监察的是地方官吏行为，不能套用同学如何面对别人评价的做法。",
+      "origin": "检索",
+      "fingerprint": "696749f1e5dd7807d74cfa9b8907bc36a02e1f85b402eb73330a0c85ebbfdc07"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-chn_api_v1562-168883",
+      "decision": "排除",
+      "note": "底库已按三项措施分列。只给它们加小标题，不能解释王国怎样变小。",
+      "origin": "检索",
+      "fingerprint": "90896643f98ffce12362a47486a28e5515a2378e32c7feb39a85fcd34051d5c8"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75269",
+      "decision": "排除",
+      "note": "限制豪强权势是政治措施，本段没有生命关怀或救助的情境。",
+      "origin": "检索",
+      "fingerprint": "94fdb9cdda7db1eebae4accb552ae61130f261b877fdd6acd7136d9a80484cda"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-geo_api_v1577-172371",
+      "decision": "排除",
+      "note": "王国分封改变封地范围，不能推出北方耕地和水资源的分布状况。",
+      "origin": "检索",
+      "fingerprint": "254879bb469998cb67b90d53486019fedc57d3f61ad69e8d2f1912aa62d78fcd"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "主父偃献策与按劳动创造人生价值判断人物，论题不同。",
+      "origin": "检索",
+      "fingerprint": "91b5164a3ee078de4803fc0d2926c8848f2183194f2b28e3cb30fce9a2be1826"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "本点只讲分封、监察等政策，古代教育的传承另对照本课太学。",
+      "origin": "检索",
+      "fingerprint": "fa5925d1b1f586987c548937a908eda60484473ff84f5c414a6f692efff021fd"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128140",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "监察地方官员与同学共同制定班规的对象和权限都不同。",
+      "origin": "检索",
+      "fingerprint": "b0186c1333cac493309b82a7f7d81377560992f4870eb5298bb92561fd143a54"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172660",
+      "decision": "排除",
+      "note": "白渠有引水记录，未见据何节气安排耕种的材料。",
+      "origin": "检索",
+      "fingerprint": "3448f5c94ec5684ba8c3e4e81efe777292508563ffcf8f291abd8a9b7bc64512"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1577-172374",
+      "decision": "排除",
+      "note": "白渠灌溉不等于发生旱灾。本课缺当时泾河逐季来水和灾情记录。",
+      "origin": "检索",
+      "fingerprint": "040025bf662c7b510001465be22d280d0987ea7122e570963e70a9b0bdfebe52"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172812",
+      "decision": "排除",
+      "note": "都江堰与白渠都能引水，但本点不能支持它们具有相同的分洪作用。一般灌溉原理已由 172461 说明。",
+      "origin": "检索",
+      "fingerprint": "bc50dd540c54ef0192b1527e99f3c50cf6b12fed928c724e585c48a393d3b427"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "兴修水利并未同时给出生态损益，无法据此判断当时如何协调经济与环境。",
+      "origin": "检索",
+      "fingerprint": "7f4bfd3cdf8bb4a9d031070579782c42f02124c11dffcc42fdda583eba598f05"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-labor_api_v1793-199601",
+      "decision": "排除",
+      "note": "材料能交代水源，不能确定关中某种作物适宜的播种期。",
+      "origin": "检索",
+      "fingerprint": "6a41b9c4448f80c06ba06c64e2ae6e71083ee898546781e05d7f3b7ba2674812"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172655",
+      "decision": "排除",
+      "note": "提到农业和水利，未使用节气说明历法或农时。",
+      "origin": "检索",
+      "fingerprint": "e2e62abd42ee64d38b450c7c4b5729e2a646714edacfaff32b3999bed89daa1f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128141",
+      "target": "C-geo_api_v1578-172661",
+      "decision": "排除",
+      "note": "“决渠为雨”说引水灌田，没有按节气比较两地习俗。",
+      "origin": "检索",
+      "fingerprint": "5c9339aee51f15ed90cdd4d82c62827448165d5da3f98a141c5802a8b1fa2333"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "儒学地位上升不涉及环境保护政策，“统一”近词不能说明两科任务相同。",
+      "origin": "检索",
+      "fingerprint": "3b14f141b87d15ef2958aa748d43194e378f3b6d82d7710d60fb04cfbb267acf"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "尊崇儒术是教育政策，未见体育课听令起跑的反应环节。",
+      "origin": "检索",
+      "fingerprint": "2f33d14efe84824afaf246935adb0ee9d0a09867402f69db3c9edd6933131c3d"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-art_api_v1503-140068",
+      "decision": "排除",
+      "note": "本点有经典书目，无彩陶器物或纹饰可读。“文化”范围过宽。",
+      "origin": "检索",
+      "fingerprint": "4496bc9e2b57d59d0c64b8d9e1a8a125e86f662ef1c5faf660fdf1410b98b198"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-chem_api_v1243-97470",
+      "decision": "排除",
+      "note": "思想领域的“统一”无法推导燃烧和灭火的条件。",
+      "origin": "检索",
+      "fingerprint": "7e65be8b13008213f1ba21d6086651a3bb5f8d688784b07358d0ade971a2399f"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_rj_63_7a-75264",
+      "decision": "排除",
+      "note": "官学培养人才与防治污染的措施和成效无共同观察对象。",
+      "origin": "检索",
+      "fingerprint": "5eb4f32bee229c6b91ff592c422c256a7e88b0c7cdee60bcae0cab0898089dd7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128142",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "排除",
+      "note": "太学是官办学校，现有材料没有学生怎样共同建设集体的实例。",
+      "origin": "检索",
+      "fingerprint": "4c3921b28fbf3a44788befddfd9cede5f8dfd3309cffce248c0a15d1ff91ba19"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_api_v1818-204077",
+      "decision": "排除",
+      "note": "漠北之战的经过不能提供污染来源、治理措施或成效数据。",
+      "origin": "检索",
+      "fingerprint": "2388766d3fa57ccc6344ded7723d0e5a4763dbdc8b5f8fb91b10eb4fa379fc50"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-chem_api_v1243-97470",
+      "decision": "排除",
+      "note": "两军交战没有给出火攻材料或燃烧条件，不能从军事行动推想具体实验。",
+      "origin": "检索",
+      "fingerprint": "9b6b7afdca9053ec7bc135c1a0d3d59368220590231c7dd60370464b7c45e1da"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "行军出发和运动员起跑只共享动作词，史料没有信号到动作的计时信息。",
+      "origin": "检索",
+      "fingerprint": "022f4096c92c8d106e3dcb50e0cd76709155eabbee54f989d73af8b2b14bbdd0"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_api_v1818-204078",
+      "decision": "排除",
+      "note": "本课没有古今能源与排放的可比资料，不拿行军运输推断减碳。",
+      "origin": "检索",
+      "fingerprint": "0eb4fde2a4379f365382b929e7a507a62b27bc64b1741ab19af942bf0e97cc81"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_rj_63_7a-75295",
+      "decision": "排除",
+      "note": "将领出征的叙述不足以展开劳动如何创造人生价值的讨论。",
+      "origin": "检索",
+      "fingerprint": "4882953ccda42d98cd65b6875944e71321417454fbb72e00a92fa09d4f5d9062"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-chn_api_v1621-177469",
+      "decision": "排除",
+      "note": "要读出两路军队往哪里走，需要图例。只找战役独有特征不能说明箭头的意义。",
+      "origin": "检索",
+      "fingerprint": "240042c073939576985b2e709b92ba148772dd6799d02fc403ada9a92568f923"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-music_api_v1157-86272",
+      "decision": "排除",
+      "note": "两路出击不提供乐曲节拍或舞步，不能据此比较圆舞曲节奏。",
+      "origin": "检索",
+      "fingerprint": "55f4670b721e0a5c80bb030e970fc8a618608000747de06f90763b26441adb2c"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128143",
+      "target": "C-mor_rj_63_7a-75255",
+      "decision": "排除",
+      "note": "汉匈军事冲突有具体历史背景，朋友间处理分歧的策略不能直接套用。",
+      "origin": "检索",
+      "fingerprint": "414b9c8aa0ae5e4b080219c7a3c6c273d9953015ea09a794a551dc1294ec5398"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-mor_api_v1818-204075",
+      "decision": "排除",
+      "note": "国家大一统与经济环保的协调不是同一含义，结论中没有环保材料。",
+      "origin": "检索",
+      "fingerprint": "e85871035cc9bada0851fb3ea13dd118bf86ada50100636a107cd813685cd16e"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-mor_rj_63_7a-75243",
+      "decision": "排除",
+      "note": "本点是四方面的总体结论，古代教育的变化已接在太学所在的文化措施上。",
+      "origin": "检索",
+      "fingerprint": "9bc5ead40e443a75b5ebb7519d3cf4a629b0a8e1b80ee30402b5c07370e63dd4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-GEO7A-048",
+      "decision": "排除",
+      "note": "王朝进入鼎盛是历史判断，现有材料不足以按现代发展指标比较两个地区。",
+      "origin": "检索",
+      "fingerprint": "978d3f61307cc6f9c14440a12cc8b6ed6c284face0f64b4ae1245e2163f10df3"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-pe_api_v1759-197630",
+      "decision": "排除",
+      "note": "大一统形成的长期影响没有反应时、发令或动作这类测量任务。",
+      "origin": "检索",
+      "fingerprint": "75da5f622ca2f48d6b2618cd2dc14bfb977b28aec9af2e010cee6e14a1603546"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chem_api_v1243-97154",
+      "decision": "排除",
+      "note": "判断政策影响需要史实和解释，实验现象记录不能替代历史论证。",
+      "origin": "检索",
+      "fingerprint": "322a0b1aef0520d0621d3163e7b5fa17babebdd0067b0768562e04d8874aa9cb"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chem_api_v1243-97476",
+      "decision": "排除",
+      "note": "国力增强不等于能耗减少，也没有节能或排放数据。",
+      "origin": "检索",
+      "fingerprint": "1347ec83c2f5ea8a4b178e05ad77f427943a3856df2599384450c81a685b1bb4"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-chn_api_v1617-169554",
+      "decision": "排除",
+      "note": "语文点比较两篇写景散文的取景次序，本课要分清按领域讲和按时间讲，另查说明顺序。",
+      "origin": "检索",
+      "fingerprint": "510050c4a293dcc14e25ec6421f26bb5941763da06a9faf88ba9402775159ff7"
+    },
+    {
+      "source": "C-hist_tb_63_7a-128144",
+      "target": "C-geo_api_v1578-172659",
+      "decision": "排除",
+      "note": "四方面措施不是季节划分，缺乏节气所反映的自然变化记录。",
+      "origin": "检索",
+      "fingerprint": "541b9b19fc1790da5b653a8e86feca4f129c6b721d4f28b04d8dc78e5fb9d5ce"
+    }
+  ],
+  "checks": [
+    {
+      "id": "C-hist_tb_63_7a-128139",
+      "note": "128136 讲郡国并行。本点把封国势力与钱币、边境等难题分开，不把各种学说的存在直接判成坏事。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128140",
+      "note": "接 128136。核对主父偃建议与分封对象。区分削弱王国和监察地方，推恩令没有规定本题演示的分地比例。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128141",
+      "note": "接 128138。中国国家博物馆列出多种五铢钱，不能把始铸五铢和收回铸币权当作同一件事。白渠据《泾惠渠志》第二章核对。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128142",
+      "note": "接 128124。对照太学与孔子私学、五经与《论语》，只说明五经的范围，不断言太学生只读五本书。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128143",
+      "note": "底库无直接先修。核对公元前 119 年、两位将领及分路行军。舍去底库把此战与西迁直接相连的说法，不把一次大胜写成此后没有战事。"
+    },
+    {
+      "id": "C-hist_tb_63_7a-128144",
+      "note": "按底库只保留政治、经济两条直接先修。内容概括政治、经济、思想文化、军事四方面，按人教社材料核对课题和子目，分清分类和时间先后。"
+    }
+  ],
+  "recheck": false,
+  "evidence": {
+    "K882": "语文 168867 按问题筛选地点，本题改筛铸币主体。128139 说铸币权分散，联系国博《五铢铜钱》核对郡国五铢。",
+    "K883": "128140 说明王国土地逐次分出，数学 216538 要求先定标准量。等面积方格是假设，不推算史实。",
+    "K884": "128141 列白渠，《泾惠渠志》引《汉书·沟洫志》核对引泾灌田和歌谣，地理 172461 解释补水。引文只用四字，未据此推断降雨改变。",
+    "K885": "劳动 199554 要求分清可见特征和待证信息。核对 128141 和国博《五铢铜钱》，用铸造主体检验展签，不由钱文认定币种细分。",
+    "K886": "169654 说明《论语》性质，128142 列五经。仅辨书目范围，区别于 K651 讨论谁记录言行。",
+    "K887": "道法 75243 要把孔子的教育实践放回当时，接 128142 的官学传承。K484 已讲私学教育方法，新增的是不同年代和办学主体对照。",
+    "K888": "128143 和两路出击史料给出人物、事件，地理 018 限定符号含义。粗细为设问的假想画法，K698 仅辨别地点符号。",
+    "K889": "128143 以漠北之战为主，另据甘肃文旅核河西战事。数学 40139 用相对刻度定位，仅在公元前比较，不设公元零年。",
+    "K890": "128144 概括多项结果，169236 要解释证据和主张的联系。限定论点范围，不由钱币推断封地变化。",
+    "K891": "人教社教研文章明确按四方面组织本课，非逐年排列。国博核上林三官始铸时间，参见 128143。用语文 168882 区分逻辑顺序与时间顺序。"
+  }
+}

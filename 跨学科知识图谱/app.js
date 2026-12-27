@@ -3,6 +3,7 @@ import { buildNetwork, pointExplorer, renderSky } from "./point-map.js";
 import { setupFilters } from "./filters.js";
 import { setupSound } from "./sound.js";
 import { setupSalt } from "./salt.js";
+import { setupStages, gradePicker, addMathLinks, mathTopics, renderMath } from "./study.js";
 
 const $ = selector => document.querySelector(selector);
 function cell(tag, className, text) {
@@ -21,34 +22,49 @@ function setupUpdates() {
   const dialog = $("#updates");
   const status = dialog.querySelector('[role="status"]');
   const list = dialog.querySelector("ol");
+  const kinds = [...dialog.querySelectorAll(".history-kinds button")];
+  const labels = new Map(kinds.map(b => [b.value, b.textContent]));
+  let records;
+  let kind = "";
   let loading = false;
+  function showHistory() {
+    dialog.scrollTop = 0;
+    for (const button of kinds) button.setAttribute("aria-pressed", String(kind === button.value));
+    if (!records) return;
+    const visible = records.filter(entry => !kind || entry.kind === kind);
+    list.replaceChildren(...visible.map(entry => {
+      const item = el("li", undefined, entry.kind);
+      const date = el("time", entry.time);
+      date.dateTime = entry.time.replace(" ", "T") + ":00+08:00";
+      item.append(date, el("span", labels.get(entry.kind)), el("h3", entry.title), el("p", entry.content));
+      if (entry.relation) {
+        const a = link(entry.example + " →", exploreHref(entry.relation));
+        a.addEventListener("click", () => dialog.close());
+        item.append(a);
+      }
+      return item;
+    }));
+    status.hidden = visible.length > 0;
+    status.textContent = visible.length ? "" : "暂无更新记录。";
+  }
+  for (const button of kinds) button.addEventListener("click", () => {
+    kind = button.value;
+    showHistory();
+  });
   trigger.hidden = false;
   trigger.addEventListener("click", async () => {
     dialog.showModal();
-    dialog.scrollTop = 0;
-    if (list.childElementCount || loading) return;
+    kind = "";
+    showHistory();
+    if (records || loading) return;
     loading = true;
     status.textContent = "正在读取更新记录…";
     try {
-      const entries = await load("updates");
-      const items = entries.map(({ time, title, content, relation, example }, index) => {
-        const item = el("li");
-        const date = el("time", time);
-        date.dateTime = time.replace(" ", "T") + ":00+08:00";
-        item.append(date);
-        if (index === 0) item.append(el("span", "最新"));
-        item.append(el("h3", title), el("p", content));
-        if (relation) {
-          const a = link(example + " →", "#explore/" + relation);
-          a.addEventListener("click", () => dialog.close());
-          item.append(a);
-        }
-        return item;
-      });
-      list.replaceChildren(...items);
-      status.hidden = items.length > 0;
-      status.textContent = items.length ? "" : "暂无更新记录。";
+      records = await load("updates");
+      if (!Array.isArray(records)) throw new Error("更新记录格式有误");
+      showHistory();
     } catch (error) {
+      records = undefined;
       console.error(error);
       status.textContent = "暂时无法读取更新记录，请关闭后重新打开。";
     } finally {
@@ -68,6 +84,7 @@ function endpointDetails(endpoint, points, names, relationId) {
   return {
     subject: names.get(endpoint.subject), subjectId: endpoint.subject, color: "subject-tag s-" + endpoint.subject,
     name: record?.point.mapName ?? record?.point.name ?? endpoint.point,
+    stage: record ? record.book.stage : endpoint.stage,
     source: record ? [record.book.name, record.lesson.name].filter(Boolean).join(" · ") : endpoint.source,
     href: record && relationId ? record.href + "/" + relationId : record?.href
   };
@@ -77,29 +94,28 @@ function orderedEnds(relation) {
   return relation.toolFrom === "b" ? [relation.b, relation.a] : [relation.a, relation.b];
 }
 
-function renderGraph({ subjects, groups, relations }, paths, points, names) {
+function overviewCounts(relations) {
   const counts = new Map();
   const pairs = new Map();
   for (const r of relations) {
+    for (const end of [r.a, r.b]) counts.set(end.subject, (counts.get(end.subject) || 0) + 1);
     const pair = [r.a.subject, r.b.subject].sort().join(" ");
     pairs.set(pair, (pairs.get(pair) || 0) + 1);
   }
-  for (const [amount, label] of [[subjects.length, "个学科"], [relations.length, "条关系"]]) {
-    const item = el("span");
-    item.append(el("strong", amount), label);
-    $(".summary").append(item);
-  }
+  return { counts, pairs };
+}
+
+function renderGraph({ subjects, groups, relations }, paths, points, names) {
+  const all = overviewCounts(relations);
+  const updateSky = renderSky(subjects, all.pairs, all.counts);
+  const chips = new Map();
   for (const { id, name } of subjects) {
-    const count = relations.filter(r => r.a.subject === id || r.b.subject === id).length;
-    counts.set(id, count);
     const a = link("", "#view-" + id, "s-" + id);
-    a.setAttribute("aria-label", name + "，" + count + " 条关系");
-    a.append(icon(id), el("span", name), el("span", count, "count"));
+    a.append(icon(id), el("span", name), el("span", "", "count"));
     $(".filters").append(a);
+    chips.set(id, a);
   }
-  renderSky(subjects, pairs, counts);
   const picker = $(".type-picker select");
-  for (const type of new Set(relations.map(r => r.type))) picker.add(new Option(type, type));
 
   function endpoint(point, relationId, role) {
     const td = cell("td", "end");
@@ -107,7 +123,7 @@ function renderGraph({ subjects, groups, relations }, paths, points, names) {
     td.append(subjectBadge(info));
     if (role) td.append(el("small", role, "tool-role"));
     td.append(info.href ? link(info.name, info.href, "kp") : el("span", info.name, "kp"),
-      el("span", info.source, "src"));
+      el("span", info.stage + " · " + info.source, "src"));
     return td;
   }
   for (const group of groups) {
@@ -148,6 +164,27 @@ function renderGraph({ subjects, groups, relations }, paths, points, names) {
       $("tbody").append(row);
     }
   }
+  let current;
+  return scope => {
+    if (current === scope) return;
+    const { counts, pairs } = scope.stage ? overviewCounts(scope.relations) : all;
+    if (current || scope.stage) updateSky(pairs, counts);
+    current = scope;
+    picker.length = 1;
+    for (const type of new Set(scope.relations.map(r => r.type))) picker.add(new Option(type, type));
+    $(".summary").replaceChildren();
+    for (const [amount, label] of [[counts.size, "个学科"], [scope.relations.length, "条关系"]]) {
+      const item = el("span");
+      item.append(el("strong", amount), label);
+      $(".summary").append(item);
+    }
+    for (const [id, chip] of chips) {
+      const count = counts.get(id) || 0;
+      chip.hidden = !count;
+      chip.setAttribute("aria-label", names.get(id) + "，" + count + " 条关系");
+      chip.querySelector(".count").textContent = count;
+    }
+  };
 }
 
 function indexPoints(books) {
@@ -176,7 +213,7 @@ function bookRelation(relation, currentPoint, points, names, paths) {
     node.append(subjectBadge(info));
     if (relation.toolFrom) node.append(el("small", i === 0 ? "提供方法" : "使用方法", "tool-role"));
     node.append(info.href && end.pointId !== currentPoint ? link(info.name, info.href, "kp") : el("strong", info.name, "kp"),
-      el("small", info.source, "src"));
+      el("small", info.stage + " · " + info.source, "src"));
     ends.append(node);
   }
   box.append(ends);
@@ -203,21 +240,23 @@ function bookRelation(relation, currentPoint, points, names, paths) {
   return box;
 }
 
-function renderBooks(data, args, points, byPoint, names, explore) {
+function renderBooks(data, args, points, byPoint, names, explore, { scope, grade, pickGrade }) {
   const section = $("#curriculum");
   section.replaceChildren(el("h2", "按教材找"));
-  const book = data.books.find(b => b.id === args[0]);
+  if (scope.stage && scope.editions.some(b => b.grade)) section.append(gradePicker(scope.editions, grade, pickGrade));
+  const available = scope.editions.filter(b => !grade || !b.grade || b.grade === grade);
+  const book = available.find(b => b.id === args[0]);
   const subjects = el("nav", "", "book-picker subject-picker");
   subjects.setAttribute("aria-label", "选择学科");
   for (const [id, name] of names) {
-    const editions = data.books.filter(b => b.subject === id);
+    const editions = available.filter(b => b.subject === id);
     const first = editions[0];
     if (!first) continue;
     const a = link(name, "#books/" + first.id, "s-" + id);
     a.prepend(icon(id));
     if (!book) {
       const lessons = editions.flatMap(b => b.chapters.flatMap(c => c.lessons));
-      a.append(el("small", editions.length + " 册教材，" + lessons.length + " 个课时或主题"), icon("right"));
+      a.append(el("small", editions.length + " 册 · " + lessons.length + " 个课时或主题"), icon("right"));
     }
     if (id === book?.subject) a.setAttribute("aria-current", "true");
     subjects.append(a);
@@ -225,13 +264,14 @@ function renderBooks(data, args, points, byPoint, names, explore) {
   if (!book) {
     subjects.classList.add("bookshelf");
     section.append(el("p", "选一门学科，沿着课本的目录，看看这一课还和哪些学科有关。", "section-intro"), subjects);
+    section.append(mathTopics(data.progressions, points, scope.stage, grade));
     return;
   }
   const chapter = book.chapters.find(c => c.number === args[1]) || book.chapters[0];
   const lesson = chapter.lessons.find(l => l.id === args[2]);
   const books = el("nav", "", "book-picker");
   books.setAttribute("aria-label", "选择教材");
-  for (const b of data.books) {
+  for (const b of available) {
     if (b.subject !== book.subject) continue;
     const a = link(b.name, "#books/" + b.id);
     if (b === book) a.setAttribute("aria-current", "true");
@@ -249,7 +289,7 @@ function renderBooks(data, args, points, byPoint, names, explore) {
   }
   section.append(subjects, books, compact);
   const salt = book.id === "chem9b" && chapter.number === "09";
-  if (book.subject === "math" || salt) {
+  if ((book.subject === "math" && book.stage === "初中") || salt) {
     const topic = salt ? link("盐水", "#topic/salt", "book-topic") : link("几何与坐标", "#topic/geometry", "book-topic");
     topic.prepend(icon(book.subject));
     topic.append(el("span", "看它和其他学科的联系"), icon("right"));
@@ -278,7 +318,9 @@ function renderBooks(data, args, points, byPoint, names, explore) {
   if (!lesson) {
     article.append(el("h3", chapterLabel(chapter) + " · 已收录 " + chapter.lessons.length + " 个课时"),
       el("p", chapter.coverage));
-    const entry = chapter.lessons.flatMap(l => l.points).find(p => byPoint.has(p.id));
+    const chapterPoints = chapter.lessons.flatMap(l => l.points);
+    addMathLinks(article, chapterPoints, data.progressions);
+    const entry = chapterPoints.find(p => byPoint.has(p.id));
     if (entry) article.append(el("h4", "从「" + entry.name + "」出发"), explore(entry.id, undefined, false));
   } else {
     article.append(el("h3", lesson.name));
@@ -293,6 +335,7 @@ function renderBooks(data, args, points, byPoint, names, explore) {
       }
       entry.append(el("h4", p.name));
       if (p.content) entry.append(el("p", p.content));
+      addMathLinks(entry, [p], data.progressions);
       if (p.source && p.source !== "按课时整理") entry.append(el("small", p.source, "note"));
       const prerequisites = p.prerequisites ?? (p.prerequisite ? [p.prerequisite] : []);
       for (const id of prerequisites) {
@@ -309,7 +352,7 @@ function renderBooks(data, args, points, byPoint, names, explore) {
         const path = data.paths.find(item => item.id === id);
         article.append(link(path.title, "#questions/" + id, "resource-link"));
       }
-    } else if (lesson.points.length && !lesson.points.some(p => byPoint.has(p.id))) {
+    } else if (lesson.points.length && !article.querySelector(".to-math") && !lesson.points.some(p => byPoint.has(p.id))) {
       article.append(el("p", "这节课的跨学科关系待整理。", "note"));
     }
     if (lesson.pendingRecords?.length) {
@@ -358,28 +401,45 @@ function featuredTopics() {
   ];
 }
 
-function renderLearning(paths, id, points, starters, network) {
+function questionsFor(scope, starters) {
+  if (!scope.stage) return starters;
+  const picks = [];
+  const seen = new Set();
+  for (const { a, b, relation } of scope.edges) {
+    const pair = [a.subjectId, b.subjectId].sort().join("-");
+    if (seen.has(pair)) continue;
+    picks.push({ title: relation.question, relation: relation.id, start: a.stage === scope.stage ? "a" : "b" });
+    seen.add(pair);
+  }
+  return picks;
+}
+
+function renderLearning({ paths, progressions }, id, points, starters, network, scope) {
   const section = $("#learning");
   section.replaceChildren(el("h2", "从问题学"));
   const path = paths.find(p => p.id === id);
   if (!path) {
     section.append(el("p", "挑一个好奇的问题，点任意一门学科出发。", "section-intro"));
-    for (const { title, href, symbol } of featuredTopics()) {
+    for (const { title, href, symbol } of !scope.stage || scope.stage === "初中" ? featuredTopics() : []) {
       const topic = link(title, href, "book-topic");
       topic.prepend(icon(symbol));
       topic.append(icon("right"));
       section.append(topic);
     }
     const list = el("div", undefined, "question-list");
-    for (const { title, relation, start } of starters) {
+    for (const { title, relation, start } of questionsFor(scope, starters)) {
       const edge = network.edges.get(relation);
       const item = el("section", undefined, "question-pair s-" + edge[start].subjectId);
       item.append(el("h3", title));
       item.append(questionChoices(edge, title, start));
       list.append(item);
     }
-    section.append(list, el("h3", "温度专题"));
-    for (const p of paths) {
+    if (scope.stage) section.append(mathTopics(progressions, points, scope.stage));
+    section.append(list);
+    if (!scope.stage) section.append(mathTopics(progressions, points, scope.stage));
+    const visible = paths.filter(p => scope.ids.has(p.relation));
+    if (visible.length) section.append(el("h3", "温度专题"));
+    for (const p of visible) {
       const item = el("div", undefined, "question-entry");
       item.append(link(p.title, "#questions/" + p.id), el("p", p.connection));
       section.append(item);
@@ -406,7 +466,7 @@ function renderLearning(paths, id, points, starters, network) {
 function exploreHref(id, side) {
   return "#explore/" + id + (side === "b" ? "/b" : "");
 }
-function setupSuggestion({ starters, relations }) {
+function setupSuggestion({ starters }) {
   const box = $("#suggested");
   const button = $("#next-question");
   const featured = [...featuredTopics(), ...starters];
@@ -423,8 +483,8 @@ function setupSuggestion({ starters, relations }) {
     current = (current + 1) % choices.length;
     show();
   });
-  return subjects => {
-    const matching = subjects.length ? relations.filter(r =>
+  return (subjects, scope) => {
+    const matching = subjects.length ? scope.relations.filter(r =>
       subjects.every(id => r.a.subject === id || r.b.subject === id)) : [];
     if (subjects.length && !matching.length) {
       button.hidden = true;
@@ -433,7 +493,7 @@ function setupSuggestion({ starters, relations }) {
     }
     choices = matching.length ? matching.map(r => ({
       title: r.question, relation: r.id, start: subjects[0] === r.a.subject ? "a" : "b"
-    })) : featured;
+    })) : scope.stage ? questionsFor(scope, starters) : featured;
     current = 0;
     button.hidden = choices.length < 2;
     show();
@@ -471,7 +531,7 @@ async function start() {
       byPoint.get(id).push(relation);
     }
   }
-  renderGraph(graph, curriculum.paths, points, names);
+  const updateOverview = renderGraph(graph, curriculum.paths, points, names);
   setupField(network);
   setupSalt(network, questionChoices);
   setupUpdates();
@@ -485,23 +545,30 @@ async function start() {
   const setSoundVisible = setupSound(network, questionChoices);
   const updateFilters = setupFilters(exploreHref, setupSuggestion(graph), setSoundVisible);
   const nav = $(".sections");
+  const readScope = setupStages(curriculum, points, network, route);
+  let lastURL;
   function route() {
+    if (location.href === lastURL) return;
     const [view, ...args] = location.hash.slice(1).split("/");
-    const books = view === "books", learning = view === "questions";
+    const selection = readScope(view, args[0], args[1]);
+    lastURL = location.href;
+    const { scope } = selection;
+    const books = view === "books", learning = view === "questions", math = view === "math" && curriculum.progressions.length > 0;
     const graphWasHidden = $("#graph").hidden;
     if (view && !["compare", "view"].includes(view.split("-")[0])) $(".sky-view").close();
     const edge = view === "explore" && network.edges.get(args[0]);
-    $("#graph").hidden = Boolean(books || learning || edge);
+    $("#graph").hidden = Boolean(books || learning || edge || math);
     if ($("#graph").hidden) setSoundVisible(false);
     $("#exploration").hidden = !edge;
-    $("#curriculum").hidden = !books;
+    $("#curriculum").hidden = !books && !math;
     $("#learning").hidden = !learning;
     for (const a of nav.querySelectorAll("a")) {
-      if (a.hash === (books ? "#books" : learning ? "#questions" : edge ? "" : "#graph")) a.setAttribute("aria-current", "page");
+      if (a.hash === (books ? "#books" : learning ? "#questions" : edge || math ? "" : "#graph")) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     }
-    if (books) renderBooks(curriculum, args, points, byPoint, names, explore);
-    else if (learning) renderLearning(curriculum.paths, args[0], points, graph.starters, network);
+    if (books) renderBooks(curriculum, args, points, byPoint, names, explore, selection);
+    else if (learning) renderLearning(curriculum, args[0], points, graph.starters, network, scope);
+    else if (math) renderMath($("#curriculum"), curriculum.progressions, points, args, scope.stage);
     else if (edge) {
       const side = args[1] === "b" ? "b" : "a";
       const other = side === "a" ? "b" : "a";
@@ -510,25 +577,31 @@ async function start() {
       heading.append(el("h2", prompt?.title || "从「" + edge[side].name + "」出发"),
         link("改从" + edge[other].subject + "出发", exploreHref(edge.relation.id, other), "resource-link"));
       $("#exploration").replaceChildren(heading, explore(edge[side].id, edge.relation.id, false));
-    } else updateFilters(graphWasHidden);
+    } else {
+      updateOverview(scope);
+      updateFilters(graphWasHidden, scope);
+    }
     const point = books && $('#curriculum .point[aria-current="location"]');
     const target = books ? point || $("#curriculum article") : learning ? $("#learning") : edge ? $("#exploration") : document.getElementById(location.hash.slice(1));
     if (point) point.focus({ preventScroll: true });
 
-    if (view === "topic") {
+    if (math) {
+      window.scrollTo(0, 0);
+    } else if (view === "topic") {
       $(".detail-heading").scrollIntoView({ block: "start" });
     } else if (target && (books ? args.length >= 3 : view === "relation" || (learning && args.length))) {
       target.scrollIntoView({ block: "start" });
     } else if (books || learning || edge || view === "graph" || !view) {
       window.scrollTo(0, 0);
     }
-    $("#notes").textContent = books || learning ? "课名和章节请以学校教材为准。跨学科例子由图谱编写。" :
+    $("#notes").textContent = books || learning || math ? "课名和章节请以学校教材为准。进阶问题和跨学科例子由图谱编写。" :
       "点知识点名称可查看教材。标有「教学推断」的联系由图谱根据两科内容整理，部分例子涉及小学或高中知识。";
   }
   $("main").hidden = false;
   nav.hidden = false;
   $("#loading").hidden = true;
   window.addEventListener("hashchange", route);
+  window.addEventListener("popstate", route);
   route();
 }
 start().catch(error => {

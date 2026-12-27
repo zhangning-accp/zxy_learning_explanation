@@ -5874,7 +5874,8 @@
         "subject": "phy",
         "point": "能量与能源",
         "source": "教科版高中必修三",
-        "nodeId": "phy-energy-resources"
+        "nodeId": "phy-energy-resources",
+        "stage": "高中"
       },
       "type": "共同概念",
       "explanation": "密闭容器里的化学反应使周围的水变暖了。把所有反应物和生成物都算上，反应前后总质量相同。追踪能量的去向时，还得把容器和周围的水吸收的热量算进去。",
@@ -5888,7 +5889,8 @@
         "subject": "phy",
         "point": "能量与能源",
         "source": "教科版高中必修三：能源开发伴随能量转化，电能是二次能源",
-        "nodeId": "phy-energy-resources"
+        "nodeId": "phy-energy-resources",
+        "stage": "高中"
       },
       "b": {
         "subject": "mor",
@@ -6153,7 +6155,8 @@
       "a": {
         "subject": "it",
         "point": "编码",
-        "source": "教科版高中必修一：用二进制表示样本值"
+        "source": "教科版高中必修一：用二进制表示样本值",
+        "stage": "高中"
       },
       "b": {
         "subject": "math",

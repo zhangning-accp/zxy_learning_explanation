@@ -34,10 +34,15 @@
 <dialog id="updates" aria-labelledby="updates-heading" closedby="any">
   <header>
     <h2 id="updates-heading">更新历史</h2>
-    <small>北京时间</small>
+    <small>记录时间 · 北京时间</small>
     <form method="dialog">
       <button type="submit" aria-label="关闭更新历史" autofocus>×</button>
     </form>
+    <div role="group" aria-label="筛选更新记录" class="segments history-kinds">
+      <button type="button" value="" aria-pressed="true">全部</button>
+      <button type="button" value="release" aria-pressed="false">图谱更新</button>
+      <button type="button" value="progress" aria-pressed="false">知识库建设</button>
+    </div>
   </header>
   <p role="status">正在读取更新记录…</p>
   <ol></ol>
@@ -50,6 +55,16 @@
 </script>
 <noscript>请启用 JavaScript 以浏览图谱。</noscript>
 <main hidden>
+<div class="stage-bar">
+  <div class="segments stages" role="group" aria-label="选择学段">
+    <button type="button" value="">全部学段</button>
+    <button type="button" value="小学">小学</button>
+    <button type="button" value="初中">初中</button>
+    <button type="button" value="高中">高中</button>
+  </div>
+  <span class="stage-note"></span>
+  <a class="math-entry" href="#math" data-icon="math">数学进阶 <span aria-hidden="true">↗</span></a>
+</div>
 <div id="graph">
   <section class="overview" aria-label="学科关系总览">
     <details class="map-frame" open>

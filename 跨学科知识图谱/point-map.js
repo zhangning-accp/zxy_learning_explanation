@@ -249,9 +249,7 @@ export function renderSky(subjects, pairs, counts) {
   }
 
   const planets = subjects.map(({ id, name }) => {
-    const count = counts.get(id);
-    const label = name + "，" + count + " 条关系";
-    const node = svg("a", { class: "node s-" + id, href: "#view-" + id, "aria-label": label });
+    const node = svg("a", { class: "node s-" + id, href: "#view-" + id });
     const light = svg("linearGradient", { id: "light-" + id, x2: ".35", y2: "1", class: "s-" + id });
     light.append(svg("stop", { offset: "0" }), svg("stop", { offset: "1" }));
     defs.append(light);
@@ -261,25 +259,59 @@ export function renderSky(subjects, pairs, counts) {
     disc.append(svg("circle", { class: "aura", r: 28 }), svg("circle", { class: "node-ring", r: 24 }),
       svg("circle", { r: 22, fill: "url(#light-" + id + ")" }), mark);
     const text = svg("text", { class: "node-name" }, name);
-    node.append(svg("title", {}, label), svg("circle", { class: "hit", r: 23, fill: "transparent" }), disc, text);
+    const title = svg("title");
+    node.append(title, svg("circle", { class: "hit", r: 23, fill: "transparent" }), disc, text);
     sky.append(node);
-    return { id, node, disc, text, count };
+    return { id, name, node, disc, text, title };
   });
-  const edges = [...pairs].map(([pair, count]) => {
+  const byId = new Map(planets.map(p => [p.id, p]));
+  const edges = [...pairs.keys()].map(pair => {
     const [a, b] = pair.split(" ");
-    const line = svg("path", { "data-subjects": pair, "stroke-width": .55 + .54 * Math.sqrt(count) });
+    const line = svg("path", { "data-subjects": pair });
     sky.querySelector(".edges").append(line);
-    return { a, b, line };
+    return { pair, a: byId.get(a), b: byId.get(b), line };
   });
 
-  const resize = new ResizeObserver(([{ contentRect: { width, height } }]) => {
+  // 保留节点和连线，切换学段时筛选器绑定的鼠标、键盘事件仍然有效。
+  let visible, center;
+  function updateSky(nextPairs, nextCounts) {
+    for (const p of planets) {
+      p.count = nextCounts.get(p.id) || 0;
+      p.links = [];
+      p.node.style.display = p.count ? "" : "none";
+      p.title.textContent = p.name + "，" + p.count + " 条关系";
+      p.node.setAttribute("aria-label", p.title.textContent);
+    }
+    for (const { pair, a, b, line } of edges) {
+      const count = nextPairs.get(pair);
+      line.style.display = count ? "" : "none";
+      if (!count) continue;
+      line.setAttribute("stroke-width", .55 + .54 * Math.sqrt(count));
+      a.links.push({ to: b });
+      b.links.push({ to: a });
+    }
+    visible = planets.filter(p => p.count);
+    center = null;
+    // 学科较少时让相连的节点相邻，连接过半学科的节点放到中间。
+    if (visible.length < planets.length) {
+      center = visible.find(p => p.links.length > visible.length / 2);
+      visible = arrangePeers(visible.filter(p => p !== center));
+      if (center) visible.push(center);
+    }
+    layout(canvas.getBoundingClientRect());
+  }
+
+  function layout({ width, height }) {
     if (!width || !height) return;
     const narrow = width < 530, positions = new Map();
     const unit = Math.min(1.34, Math.max(.72, Math.min(width / 790, height / 410)));
-    planets.forEach(({ id, node, disc, text, count }, i) => {
-      const coords = constellation[id];
-      const angle = i / planets.length * 2 * Math.PI;
-      const [u, v] = coords ? coords.slice(narrow ? 2 : 0) : [50 + 40 * Math.cos(angle), 50 + 38 * Math.sin(angle)];
+    const full = visible.length === planets.length;
+    const ringSize = visible.length - (center ? 1 : 0);
+    visible.forEach(({ id, node, disc, text, count }, i) => {
+      const coords = full ? constellation[id] : null;
+      const angle = (i - 1) / ringSize * 2 * Math.PI - Math.PI / 2;
+      const [u, v] = coords ? coords.slice(narrow ? 2 : 0) : id === center?.id
+        ? [50, 50] : [50 + 34 * Math.cos(angle), 50 + 33 * Math.sin(angle)];
       const x = width * u / 100, y = (height - 12) * v / 100;
       const scale = (narrow ? .79 : unit) * (.89 + Math.sqrt(count) * .049);
       positions.set(id, { x, y, radius: 24 * scale });
@@ -288,13 +320,14 @@ export function renderSky(subjects, pairs, counts) {
       text.setAttribute("y", 24 * scale + (narrow ? 16 : 20));
     });
     for (const { a, b, line } of edges) {
-      const from = positions.get(a), to = positions.get(b);
+      if (line.style.display === "none") continue;
+      const from = positions.get(a.id), to = positions.get(b.id);
       const dx = to.x - from.x, dy = to.y - from.y;
       const length = Math.hypot(dx, dy);
       // 直线经过第三个学科时绕开它，避免看起来像是多了一条关系。
       let bend = 0;
       for (const [key, p] of positions) {
-        if (key === a || key === b) continue;
+        if (key === a.id || key === b.id) continue;
         const t = ((p.x - from.x) * dx + (p.y - from.y) * dy) / (length * length);
         if (t <= .08 || t >= .92) continue;
         const d = ((p.x - from.x) * dy - (p.y - from.y) * dx) / length;
@@ -305,7 +338,9 @@ export function renderSky(subjects, pairs, counts) {
       const my = from.y + dy / 2 + 2.6 * bend * dx / length;
       line.setAttribute("d", "M" + from.x + " " + from.y + " Q" + mx + " " + my + " " + to.x + " " + to.y);
     }
-  });
+  }
+  updateSky(pairs, counts);
+  const resize = new ResizeObserver(([entry]) => layout(entry.contentRect));
   resize.observe(canvas);
 
   const frame = document.querySelector(".map-frame");
@@ -341,4 +376,5 @@ export function renderSky(subjects, pairs, counts) {
       details.scrollIntoView({ block: "start" });
     });
   });
+  return updateSky;
 }

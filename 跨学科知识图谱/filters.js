@@ -14,7 +14,7 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
   const mapHint = document.querySelector("#map-hint span");
   const lineKey = document.querySelector(".line-key");
   const topics = [...document.querySelectorAll(".topics a")];
-  const searchable = rows.map(row => [row, (row.dataset.topics + " " + row.textContent).toLowerCase()]);
+  const searchable = rows.map(row => [row, row.id.split("/")[1], (row.dataset.topics + " " + row.textContent).toLowerCase()]);
   const status = document.querySelector("#filter-status");
   const clearFilter = document.querySelector(".clear-filter");
   const compareControls = document.querySelector(".compare-controls");
@@ -24,22 +24,28 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
   const chooser = document.querySelector(".chooser");
   const list = document.querySelector(".list");
   const noRelations = document.querySelector(".no-relations");
+  let scope;
 
   function readSelection() {
     const hash = location.hash;
+    const available = key => names.has(key) && !filters.find(a => subjectKey(a) === key).hidden;
     const match = hash.match(/^#compare(?:-([a-z]+))?(?:-([a-z]+))?$/);
     if (match) {
-      const subjects = [...new Set(match.slice(1).filter(key => names.has(key)))];
+      const subjects = [...new Set(match.slice(1).filter(available))];
       return { comparing: true, subjects };
     }
 
     const subject = hash.slice("#view-".length);
-    return { comparing: false, subjects: hash.startsWith("#view-") && names.has(subject) ? [subject] : [] };
+    return { comparing: false, subjects: hash.startsWith("#view-") && available(subject) ? [subject] : [] };
   }
 
   function lightSky(subjects, preview = false) {
     const relatedSubjects = new Set(subjects);
     for (const edge of edges) {
+      if (edge.style.display === "none") {
+        edge.classList.remove("is-related", "is-muted");
+        continue;
+      }
       const endpoints = edge.dataset.subjects.split(" ");
       const related = subjects.length > 0 && subjects.every(key => endpoints.includes(key));
       edge.classList.toggle("is-related", related);
@@ -63,20 +69,25 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
       if (a.textContent === query) a.setAttribute("aria-current", "true");
       else a.removeAttribute("aria-current");
     }
-    document.querySelector(".geometry-intro").hidden = query !== "几何" || !!types.value ||
+    const topicsAvailable = !scope.stage || scope.stage === "初中";
+    document.querySelector(".geometry-intro").hidden = !topicsAvailable || query !== "几何" || !!types.value ||
       !!second || (first && first !== "math");
-    document.querySelector(".field").hidden = query !== "运动场" || !!types.value || !!first;
-    document.querySelector(".salt").hidden = query !== "盐水" || !!types.value || !!first;
-    setSoundVisible(query === "声音" && !types.value && !first);
+    document.querySelector(".field").hidden = !topicsAvailable || query !== "运动场" || !!types.value || !!first;
+    document.querySelector(".salt").hidden = !topicsAvailable || query !== "盐水" || !!types.value || !!first;
+    setSoundVisible(topicsAvailable && query === "声音" && !types.value && !first);
     let count = 0;
-    for (const [row, text] of searchable) {
-      const matches = (!types.value || row.dataset.type === types.value)
+    for (const [row, id, text] of searchable) {
+      const matches = scope.ids.has(id) && (!types.value || row.dataset.type === types.value)
         && subjects.every(key => row.classList.contains("s-" + key))
         && terms.every(word => text.includes(word));
       row.hidden = !matches;
       if (matches) count++;
     }
-    for (const heading of headings) heading.hidden = filtered;
+    for (const heading of headings) {
+      let next = heading.nextElementSibling;
+      while (!filtered && next?.hidden && !next.classList.contains("ghead")) next = next.nextElementSibling;
+      heading.hidden = filtered || !next || next.classList.contains("ghead");
+    }
     noRelations.hidden = count !== 0;
     noRelations.textContent = second && !query && !types.value
       ? label + "暂时没有直接关系，试试换一门学科。"
@@ -90,7 +101,15 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
     lineKey.hidden = filtered;
   }
 
-  function updateSelection(fromOtherPage = false) {
+  function updateSelection(fromOtherPage = false, selectedScope = scope) {
+    if (selectedScope !== scope) {
+      scope = selectedScope;
+      for (const link of topics) {
+        const keyword = link.textContent;
+        link.hidden = !searchable.some(([, id, text]) => scope.ids.has(id) && text.includes(keyword));
+      }
+      document.querySelector(".topics").hidden = topics.every(link => link.hidden);
+    }
     const topic = topics.find(a => a.hash === location.hash);
     if (topic) {
       search.value = topic.textContent;
@@ -115,7 +134,7 @@ export function setupFilters(exploreHref, suggest, setSoundVisible) {
       explore.textContent = first ? "从" + names.get(first) + "出发" : "在图上探索";
     }
     document.querySelector(comparing ? "#compare-toggle" : "#single-toggle").checked = true;
-    suggest(subjects);
+    suggest(subjects, scope);
     compareShortcut.textContent = comparing ? "更换学科" : "两科对照";
     compareHint.textContent = second ? "已选" + names.get(first) + "和" + names.get(second) + "，再点可取消"
       : comparing ? (first ? "已选" + names.get(first) + "，再选一科" : "依次选择想对照的两门学科")

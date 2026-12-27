@@ -10,6 +10,8 @@
       "id": "math7a",
       "subject": "math",
       "name": "人教版数学，六三制七年级上册，2022课标",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -1704,6 +1706,8 @@
       "id": "phy8a",
       "subject": "phy",
       "name": "人教版物理八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "01",
@@ -2186,6 +2190,8 @@
       "id": "geo7a",
       "subject": "geo",
       "name": "人教版地理七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -2710,6 +2716,8 @@
       "id": "geo8a",
       "subject": "geo",
       "name": "人教版地理八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "02",
@@ -2853,6 +2861,8 @@
       "id": "hist7a",
       "subject": "hist",
       "name": "统编版历史七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -3455,6 +3465,8 @@
       "id": "math3a",
       "subject": "math",
       "name": "人教版数学三年级上册（小学回顾）",
+      "stage": "小学",
+      "grade": 3,
       "chapters": [
         {
           "number": "03",
@@ -3483,6 +3495,8 @@
       "id": "chn7a",
       "subject": "chn",
       "name": "统编版语文七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -4648,6 +4662,8 @@
       "id": "hist8a",
       "subject": "hist",
       "name": "统编版历史八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "01",
@@ -4682,6 +4698,8 @@
       "id": "mor9a",
       "subject": "mor",
       "name": "统编版道德与法治九年级上册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "02",
@@ -4734,6 +4752,8 @@
       "id": "eng7a",
       "subject": "eng",
       "name": "人教版英语七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "s1",
@@ -5518,6 +5538,8 @@
       "id": "chem9b",
       "subject": "chem",
       "name": "人教版化学九年级下册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "09",
@@ -6012,6 +6034,8 @@
       "id": "chn9a",
       "subject": "chn",
       "name": "统编版语文九年级上册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "03",
@@ -6047,6 +6071,8 @@
       "id": "bio7a",
       "subject": "bio",
       "name": "人教版生物学七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -6549,6 +6575,8 @@
       "id": "bio7b",
       "subject": "bio",
       "name": "人教版生物学七年级下册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -6880,6 +6908,8 @@
       "id": "sci6a",
       "subject": "sci",
       "name": "教科版科学六年级上册（小学回顾）",
+      "stage": "小学",
+      "grade": 6,
       "chapters": [
         {
           "number": "unplaced",
@@ -6921,6 +6951,8 @@
       "id": "labor7",
       "subject": "labor",
       "name": "人教版劳动七年级教师用书（推荐课程）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "unplaced",
@@ -7006,6 +7038,8 @@
       "id": "music7a",
       "subject": "music",
       "name": "人音版音乐七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "unplaced",
@@ -7216,12 +7250,47 @@
       "id": "math6b",
       "subject": "math",
       "name": "人教版数学六年级下册（小学回顾）",
+      "stage": "小学",
+      "grade": 6,
       "chapters": [
+        {
+          "number": "01",
+          "name": "负数",
+          "coverage": "选好起点和正方向，比较向东走和向西走后的位置。",
+          "lessons": [
+            {
+              "id": "math6b-sign",
+              "name": "负数的认识",
+              "points": [
+                {
+                  "id": "C-math_api_v35-42258",
+                  "name": "用数轴表示正数和负数",
+                  "platformCode": "C-math_api_v35-42258",
+                  "content": "在直线上把树的位置定为 0，向东记作正。从树向东走 2 米记作 +2 米，向西走 2 米记作 −2 米。两个位置离树一样远。",
+                  "source": "智启 · C-math_api_v35-42258 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        },
         {
           "number": "04",
           "name": "比例",
-          "coverage": "比例尺及比和比例的整理。比的概念首次出现在哪一册，仍需核对学校用书。",
+          "coverage": "正比例、比例尺及比和比例的整理。比的概念首次出现在哪一册，仍需核对学校用书。",
           "lessons": [
+            {
+              "id": "math6b-direct",
+              "name": "4.4 正比例",
+              "points": [
+                {
+                  "id": "C-math_api_v35-42312",
+                  "name": "正比例中不变的比值",
+                  "platformCode": "C-math_api_v35-42312",
+                  "content": "如果彩带每米 3 元，买多少米就付几个 3 元。只要购买量不为 0，总价除以米数总是 3。",
+                  "source": "智启 · C-math_api_v35-42312 · 活动定位，具体课次待核"
+                }
+              ]
+            },
             {
               "id": "math6b-scale",
               "name": "比例尺",
@@ -7264,7 +7333,29 @@
       "id": "math7b",
       "subject": "math",
       "name": "人教版数学七年级下册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
+        {
+          "number": "08",
+          "name": "实数",
+          "coverage": "正方形的面积是 2，能用一个分数准确表示它的边长吗？",
+          "lessons": [
+            {
+              "id": "math7b-irrational",
+              "name": "实数的概念与分类",
+              "points": [
+                {
+                  "id": "C-MATH7B-40561",
+                  "name": "无理数的定义",
+                  "platformCode": "C-MATH7B-40561",
+                  "content": "不能写成两个整数之比的实数叫无理数。面积为 2 的正方形边长是 √2，1.41 只是它的近似值。",
+                  "source": "智启 · C-MATH7B-40561 · 课时字段"
+                }
+              ]
+            }
+          ]
+        },
         {
           "number": "09",
           "name": "平面直角坐标系",
@@ -7334,6 +7425,46 @@
                   "content": "先选参照点，再说明方向和距离。例如，从校门向北偏东 30° 的方向走 200 米。",
                   "source": "智启 · C-MATH7B-40596",
                   "prerequisite": "C-MATH7B-40590"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "10",
+          "name": "二元一次方程组",
+          "coverage": "同一笼鸡兔，头数和腿数要同时对得上。",
+          "lessons": [
+            {
+              "id": "math7b-eliminate",
+              "name": "加减消元法（一）",
+              "points": [
+                {
+                  "id": "C-MATH7B-40632",
+                  "name": "加减消元的基本思想",
+                  "platformCode": "C-MATH7B-40632",
+                  "content": "把两个方程相加或相减，使一个未知量的系数变为 0。求出另一个未知量后，要回到原方程求出前一个，最后检验两个条件。",
+                  "source": "智启 · C-MATH7B-40632 · 课时字段"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "11",
+          "name": "不等式与不等式组",
+          "coverage": "做彩带和装贴纸都要取整数，怎样看出取大还是取小？",
+          "lessons": [
+            {
+              "id": "math7b-limits",
+              "name": "一元一次不等式的应用（一）",
+              "points": [
+                {
+                  "id": "C-MATH7B-40701",
+                  "name": "根据实际条件选出整数解",
+                  "platformCode": "C-MATH7B-40701",
+                  "content": "8x ≤ 245 给出上限，若 x 是每段整厘米数，就得选不超过上限的整数。装袋时若需要 8x ≥ 245，袋数就不能低于下限。",
+                  "source": "智启 · C-MATH7B-40701 · 课时字段"
                 }
               ]
             }
@@ -7434,6 +7565,8 @@
       "id": "chem9a",
       "subject": "chem",
       "name": "人教版化学九年级上册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "01",
@@ -7682,6 +7815,8 @@
       "id": "chn8a",
       "subject": "chn",
       "name": "统编版语文八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "05",
@@ -7736,6 +7871,8 @@
       "id": "chn8b",
       "subject": "chn",
       "name": "统编版语文八年级下册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "02",
@@ -7839,6 +7976,8 @@
       "id": "art7a",
       "subject": "art",
       "name": "人美版美术七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "02",
@@ -7956,6 +8095,8 @@
       "id": "hist7b",
       "subject": "hist",
       "name": "统编版历史七年级下册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "02",
@@ -8005,6 +8146,8 @@
       "id": "pe8",
       "subject": "pe",
       "name": "华东师大版体育八年级全一册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "unplaced",
@@ -8033,7 +8176,30 @@
       "id": "math6a",
       "subject": "math",
       "name": "人教版数学六年级上册（小学回顾）",
+      "stage": "小学",
+      "grade": 6,
       "chapters": [
+        {
+          "number": "01",
+          "name": "确定位置",
+          "coverage": "先说列，再说行。交换两个数，试试还能不能找到同一个点。",
+          "lessons": [
+            {
+              "id": "math6a-grid",
+              "name": "用有序数对确定位置",
+              "points": [
+                {
+                  "id": "C-math_api_v1539-235034",
+                  "name": "用有序数对表述位置",
+                  "platformCode": "C-math_api_v1539-235034",
+                  "content": "约定从左向右数列、从下向上数行，先写列再写行。第 4 列第 5 行写作 (4, 5)，与 (5, 4) 是两个位置。",
+                  "source": "智启 · C-math_api_v1539-235034 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ],
+          "label": "第 1 单元"
+        },
         {
           "number": "unplaced",
           "name": null,
@@ -8061,6 +8227,8 @@
       "id": "math8b",
       "subject": "math",
       "name": "人教版数学八年级下册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "22",
@@ -8106,6 +8274,19 @@
                   "source": "智启 · C-math_api_v1319-227462"
                 }
               ]
+            },
+            {
+              "id": "math8b-cross",
+              "name": "23.3 一次函数与方程（组）、不等式",
+              "points": [
+                {
+                  "id": "C-math_api_v1319-227470",
+                  "name": "一次函数图象与二元一次方程组",
+                  "platformCode": "C-math_api_v1319-227470",
+                  "content": "两条直线的公共点同时满足两个方程。画图找到大致位置后，还可以把坐标代回两个方程核实。",
+                  "source": "智启 · C-math_api_v1319-227470 · 活动定位，具体课次待核"
+                }
+              ]
             }
           ]
         },
@@ -8124,6 +8305,13 @@
                   "platformCode": "C-math_api_v1319-227485",
                   "content": "把一组数据的总和平均分配到每一项，得到算术平均数。它能代表这组数的一种整体水平，但不一定等于其中某个数。",
                   "source": "智启 · C-math_api_v1319-227485 · 活动定位"
+                },
+                {
+                  "id": "C-math_api_v1319-227486",
+                  "name": "加权平均数",
+                  "platformCode": "C-math_api_v1319-227486",
+                  "content": "两组人数不同时，合并平均数要考虑组内人数。先把每组平均数乘以人数还原总数，合起来再除以总人数。",
+                  "source": "智启 · C-math_api_v1319-227486 · 活动定位，具体课次待核"
                 }
               ]
             }
@@ -8135,6 +8323,8 @@
       "id": "math9a",
       "subject": "math",
       "name": "人教版数学九年级上册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "27",
@@ -8155,6 +8345,27 @@
               ]
             }
           ]
+        },
+        {
+          "number": "train",
+          "name": "高铁列车运行中的数量关系",
+          "coverage": "对照发车和到达时间，看看停站的几分钟要不要算进去。",
+          "lessons": [
+            {
+              "id": "math9a-train",
+              "name": "高铁列车运行中的数量关系",
+              "points": [
+                {
+                  "id": "C-math_api_v1320-227079",
+                  "name": "区间平均速度与全程平均速度",
+                  "platformCode": "C-math_api_v1320-227079",
+                  "content": "把各段路程相加，除以题目所说的总时间。若问从出发到到达的平均速度，中途停车虽然不增加里程，也要计入时间。",
+                  "source": "智启 · C-math_api_v1320-227079 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ],
+          "label": "综合与实践"
         }
       ]
     },
@@ -8162,6 +8373,8 @@
       "id": "phy9",
       "subject": "phy",
       "name": "人教版物理九年级全一册",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "13",
@@ -8352,6 +8565,8 @@
       "id": "math4a-bsd",
       "subject": "math",
       "name": "北师大版数学四年级上册（小学回顾）",
+      "stage": "小学",
+      "grade": 4,
       "chapters": [
         {
           "number": "07",
@@ -8382,6 +8597,8 @@
       "id": "phy8a-jk",
       "subject": "phy",
       "name": "教科版物理八年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "02",
@@ -8543,6 +8760,8 @@
       "id": "sci7a-zj",
       "subject": "sci",
       "name": "浙教版科学七年级上册（拓展对照）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "04",
@@ -8570,6 +8789,8 @@
       "id": "bio8b",
       "subject": "bio",
       "name": "人教版生物学八年级下册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "03",
@@ -8652,6 +8873,8 @@
       "id": "eng7b",
       "subject": "eng",
       "name": "人教版英语七年级下册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "05",
@@ -8867,6 +9090,8 @@
       "id": "sci7b-zj",
       "subject": "sci",
       "name": "浙教版科学七年级下册（拓展对照）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "03",
@@ -8901,6 +9126,8 @@
       "id": "sci8a-zj",
       "subject": "sci",
       "name": "浙教版科学八年级上册（拓展对照）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "04",
@@ -8976,6 +9203,8 @@
       "id": "art7a-ss",
       "subject": "art",
       "name": "苏少版美术七年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "04",
@@ -9004,6 +9233,8 @@
       "id": "art8b",
       "subject": "art",
       "name": "人美版美术八年级下册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "01",
@@ -9049,6 +9280,8 @@
       "id": "music9a-hj",
       "subject": "music",
       "name": "沪教版音乐九年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 9,
       "chapters": [
         {
           "number": "03",
@@ -9100,6 +9333,8 @@
       "id": "geo8b",
       "subject": "geo",
       "name": "人教版地理八年级下册（2025 标记）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "08",
@@ -9225,6 +9460,8 @@
       "id": "labor7-sk",
       "subject": "labor",
       "name": "苏科版劳动七年级教师用书（推荐课程）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "unplaced",
@@ -9334,6 +9571,8 @@
     {
       "id": "pe7-track",
       "name": "田径类运动七年级全一册（推荐课程）",
+      "stage": "初中",
+      "grade": 7,
       "subject": "pe",
       "chapters": [
         {
@@ -9455,6 +9694,8 @@
     {
       "id": "pe8-rj",
       "name": "人教版体育与健康八年级全一册（版本对照）",
+      "stage": "初中",
+      "grade": 8,
       "subject": "pe",
       "chapters": [
         {
@@ -9499,6 +9740,8 @@
       "id": "labor8-sk",
       "subject": "labor",
       "name": "苏科版劳动八年级教师用书（推荐课程）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "unplaced",
@@ -9542,6 +9785,8 @@
       "id": "art7a-ln",
       "subject": "art",
       "name": "岭南版美术七年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "02",
@@ -9650,6 +9895,8 @@
       "id": "art8a-ln",
       "subject": "art",
       "name": "岭南版美术八年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "01",
@@ -9729,6 +9976,8 @@
     {
       "id": "music7a-rj",
       "name": "人教版音乐七年级上册（版本对照）",
+      "stage": "初中",
+      "grade": 7,
       "subject": "music",
       "unit": "单元",
       "chapters": [
@@ -9766,6 +10015,8 @@
     {
       "id": "music7b-rj",
       "name": "人教版音乐七年级下册（版本对照）",
+      "stage": "初中",
+      "grade": 7,
       "subject": "music",
       "unit": "单元",
       "chapters": [
@@ -9838,6 +10089,8 @@
       "id": "bio8a",
       "subject": "bio",
       "name": "人教版生物学八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "06",
@@ -9947,6 +10200,8 @@
       "id": "labor8-rj",
       "subject": "labor",
       "name": "人教版劳动八年级教师用书（推荐课程）",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "unplaced",
@@ -9976,6 +10231,8 @@
       "id": "mor7a",
       "subject": "mor",
       "name": "人教版道德与法治七年级上册",
+      "stage": "初中",
+      "grade": 7,
       "chapters": [
         {
           "number": "01",
@@ -10324,6 +10581,7 @@
       "id": "it-standard",
       "subject": "it",
       "name": "信息科技 · 义务教育课标（七至九年级）",
+      "stage": "初中",
       "chapters": [
         {
           "number": "01",
@@ -10390,6 +10648,8 @@
       "id": "art8a",
       "subject": "art",
       "name": "人美版美术八年级上册",
+      "stage": "初中",
+      "grade": 8,
       "chapters": [
         {
           "number": "05",
@@ -10430,6 +10690,391 @@
         }
       ],
       "unit": "单元"
+    },
+    {
+      "id": "math1a",
+      "subject": "math",
+      "name": "人教版数学一年级上册",
+      "stage": "小学",
+      "grade": 1,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "5以内数的认识和加、减法",
+          "coverage": "从尺子上的 0 开始，看看一个数怎样记下位置。",
+          "lessons": [
+            {
+              "id": "math1a-zero",
+              "name": "0的认识和加、减法",
+              "points": [
+                {
+                  "id": "C-math_api_v1535-227784",
+                  "name": "尺上的 0 表示起点",
+                  "platformCode": "C-math_api_v1535-227784",
+                  "content": "把铅笔的一头对准 0，另一头到 5 厘米，笔就长 5 厘米。若从 1 厘米开始量，另一头会到哪儿？",
+                  "source": "智启 · C-math_api_v1535-227784 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math2b",
+      "subject": "math",
+      "name": "人教版数学二年级下册",
+      "stage": "小学",
+      "grade": 2,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "01",
+          "name": "有余数的除法",
+          "coverage": "分完后还剩几个？先看每人要分得一样多，还是每袋装得一样多。",
+          "lessons": [
+            {
+              "id": "math2b-rem",
+              "name": "有余数除法的含义",
+              "points": [
+                {
+                  "id": "C-math_api_v1284-104511",
+                  "name": "商和余数各表示什么",
+                  "platformCode": "C-math_api_v1284-104511",
+                  "content": "29 枚贴纸平均分给 8 人，每人 3 枚，余 5 枚。如果改成每袋装 8 枚，商 3 就表示装满了 3 袋，剩下的仍是 5 枚。",
+                  "source": "智启 · C-math_api_v1284-104511 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math3b",
+      "subject": "math",
+      "name": "人教版数学三年级下册",
+      "stage": "小学",
+      "grade": 3,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "除数是一位数的除法",
+          "coverage": "用乘法和加法还原总数，再检查余下的够不够继续分。",
+          "lessons": [
+            {
+              "id": "math3b-rem",
+              "name": "整理和复习",
+              "points": [
+                {
+                  "id": "C-math_api_v1537-234961",
+                  "name": "有余数的除法怎样验算",
+                  "platformCode": "C-math_api_v1537-234961",
+                  "content": "验算时，把商乘除数再加上余数，应该得到原数。还要检查余数比除数小，否则还能再分。",
+                  "source": "智启 · C-math_api_v1537-234961 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math4a",
+      "subject": "math",
+      "name": "人教版数学四年级上册",
+      "stage": "小学",
+      "grade": 4,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "04",
+          "name": "加法模型和乘法模型",
+          "coverage": "同样走一小时，谁走得更远？用每小时走的路程比较快慢。",
+          "lessons": [
+            {
+              "id": "math4a-speed",
+              "name": "乘法模型",
+              "points": [
+                {
+                  "id": "C-math_api_v1276-102887",
+                  "name": "速度和它的单位",
+                  "platformCode": "C-math_api_v1276-102887",
+                  "content": "两辆车行驶的时间不同，比较快慢时可以看每小时平均走了多少千米。用千米作路程单位、小时作时间单位，速度就用千米/时。",
+                  "source": "智启 · C-math_api_v1276-102887 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math4b",
+      "subject": "math",
+      "name": "人教版数学四年级下册",
+      "stage": "小学",
+      "grade": 4,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "04",
+          "name": "小数的意义和性质",
+          "coverage": "试着把同一条彩带的长度分别写成厘米和米。",
+          "lessons": [
+            {
+              "id": "math4b-length",
+              "name": "4.6 小数与单位换算",
+              "points": [
+                {
+                  "id": "C-math_api_v41-44338",
+                  "name": "把厘米改写成米",
+                  "platformCode": "C-math_api_v41-44338",
+                  "content": "1 米是 100 厘米。长度从厘米改用米作单位，数值就要除以 100。换一种写法，彩带并没有变短。",
+                  "source": "智启 · C-math_api_v41-44338 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "08",
+          "name": "平均数与条形统计图",
+          "coverage": "三天借的书有多有少，怎样用一个数描述每天大约借几本？",
+          "lessons": [
+            {
+              "id": "math4b-mean",
+              "name": "8.1 平均数",
+              "points": [
+                {
+                  "id": "C-math_api_v41-44378",
+                  "name": "平均数的含义",
+                  "platformCode": "C-math_api_v41-44378",
+                  "content": "三天借书 6、8、10 本，合计 24 本，平均每天 8 本。若每天都借 8 本，总数相同，三天的起伏却不同。",
+                  "source": "智启 · C-math_api_v41-44378 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "09",
+          "name": "数学广角——鸡兔同笼",
+          "coverage": "先假设笼里全是鸡，再追问少算的腿从哪里来。",
+          "lessons": [
+            {
+              "id": "math4b-rabbits",
+              "name": "新知学习",
+              "points": [
+                {
+                  "id": "C-math_api_v41-44389",
+                  "name": "用假设法解决鸡兔同笼问题",
+                  "platformCode": "C-math_api_v41-44389",
+                  "content": "先把每只动物都当作鸡。把一只鸡换成一只兔，头数不变，腿多 2 条。实际比假设多的腿数除以 2，就是兔的只数。",
+                  "source": "智启 · C-math_api_v41-44389 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math5a",
+      "subject": "math",
+      "name": "人教版数学五年级上册",
+      "stage": "小学",
+      "grade": 5,
+      "unit": "单元",
+      "chapters": [
+        {
+          "number": "03",
+          "name": "小数除法",
+          "coverage": "把剩下的长度换成更小的单位，看看怎样接着分。",
+          "lessons": [
+            {
+              "id": "math5a-decimal",
+              "name": "除数是整数的小数除法",
+              "points": [
+                {
+                  "id": "C-math_api_v1538-165141",
+                  "name": "小数除以整数",
+                  "platformCode": "C-math_api_v1538-165141",
+                  "content": "把 2.45 米分成 8 段，2 米不够每段分到 1 米，就从十分位接着分。把剩下的量换成更小的单位继续分，商的小数点要与被除数的小数点对齐。",
+                  "source": "智启 · C-math_api_v1538-165141 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-hs-a1",
+      "subject": "math",
+      "name": "人教A版数学必修第一册",
+      "stage": "高中",
+      "chapters": [
+        {
+          "number": "03",
+          "name": "函数的概念与性质",
+          "coverage": "看看输入范围如何影响图象，再用途中数据检验速度模型。",
+          "lessons": [
+            {
+              "id": "math-hs-a1-domain",
+              "name": "3.1 函数的概念及其表示",
+              "points": [
+                {
+                  "id": "C-math_api_v1513-162035",
+                  "name": "函数的定义域",
+                  "platformCode": "C-math_api_v1513-162035",
+                  "content": "能输入的全部数构成函数的定义域。相同的计算公式，若允许输入的数不同，表示的函数也不同。",
+                  "source": "智启 · C-math_api_v1513-162035 · 活动定位，具体课次待核"
+                }
+              ]
+            },
+            {
+              "id": "math-hs-a1-model",
+              "name": "3.4 函数的应用（一）",
+              "points": [
+                {
+                  "id": "C-math_api_v1513-162065",
+                  "name": "函数模型的选择",
+                  "platformCode": "C-math_api_v1513-162065",
+                  "content": "用时间估计里程，先明确模型假设的速度是否恒定。多个模型都能解释终点数据时，可以增加途中观测来检验。",
+                  "source": "智启 · C-math_api_v1513-162065 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-hs-a2",
+      "subject": "math",
+      "name": "人教A版数学必修第二册",
+      "stage": "高中",
+      "chapters": [
+        {
+          "number": "07",
+          "name": "复数",
+          "coverage": "一个数的平方能否为负？先说明在哪个数集里找。",
+          "lessons": [
+            {
+              "id": "math-hs-a2-complex",
+              "name": "7.1 复数的概念",
+              "points": [
+                {
+                  "id": "C-math_api_v1514-162239",
+                  "name": "虚数单位",
+                  "platformCode": "C-math_api_v1514-162239",
+                  "content": "每个实数的平方都大于或等于 0。在复数中引入虚数单位 i，规定 i² = −1。试算 (−i)²，就会找到另一个平方也等于 −1 的数。",
+                  "source": "智启 · C-math_api_v1514-162239 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "09",
+          "name": "统计",
+          "coverage": "分层抽样时，先看各层有多少人，再确定各层抽多少人。",
+          "lessons": [
+            {
+              "id": "math-hs-a2-sampling",
+              "name": "9.1 随机抽样",
+              "points": [
+                {
+                  "id": "C-math_api_v1514-162311",
+                  "name": "分层随机抽样",
+                  "platformCode": "C-math_api_v1514-162311",
+                  "content": "先把总体划分为互不重叠的层，再在各层内随机抽取。按人数比例分配时，算出的份额可能有小数，取整后还要核对总人数。",
+                  "source": "智启 · C-math_api_v1514-162311 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-hs-as1",
+      "subject": "math",
+      "name": "人教A版数学选择性必修第一册",
+      "stage": "高中",
+      "chapters": [
+        {
+          "number": "02",
+          "name": "直线和圆的方程",
+          "coverage": "把同时满足两个方程的解，在图上找出来。",
+          "lessons": [
+            {
+              "id": "math-hs-as1-lines",
+              "name": "2.3 直线的交点坐标与距离公式",
+              "points": [
+                {
+                  "id": "C-math_api_v1515-162400",
+                  "name": "直线方程组与位置关系",
+                  "platformCode": "C-math_api_v1515-162400",
+                  "content": "两条直线相交，联立方程有唯一解。两条不同的直线平行时没有解，重合时则有无穷多组解。",
+                  "source": "智启 · C-math_api_v1515-162400 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-hs-b2",
+      "subject": "math",
+      "name": "人教B版数学必修第二册",
+      "stage": "高中",
+      "chapters": [
+        {
+          "number": "05",
+          "name": "统计与概率",
+          "coverage": "各班抽到的人数不一样，估计全年级的平均数时该用谁的人数？",
+          "lessons": [
+            {
+              "id": "math-hs-b2-estimate",
+              "name": "5.1 统计",
+              "points": [
+                {
+                  "id": "C-math_api_v1820-228337",
+                  "name": "用分层样本估计总体均值",
+                  "platformCode": "C-math_api_v1820-228337",
+                  "content": "每层先用样本平均数估计该层的平均水平，再用这一层占总体的人数比例作权重，合并估计总体均值。",
+                  "source": "智启 · C-math_api_v1820-228337 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "06",
+          "name": "平面向量初步",
+          "coverage": "把起点和终点都平移相同的距离和方向，检查位移的坐标。",
+          "lessons": [
+            {
+              "id": "math-hs-b2-vector",
+              "name": "6.2 向量基本定理与向量的坐标",
+              "points": [
+                {
+                  "id": "C-math_api_v1820-228381",
+                  "name": "平面向量的坐标",
+                  "platformCode": "C-math_api_v1820-228381",
+                  "content": "用终点坐标分别减去起点坐标，就能得到位移向量的两个分量。让起点和终点沿同一方向平移相同距离，这两个差都不变。",
+                  "source": "智启 · C-math_api_v1820-228381 · 活动定位，具体课次待核"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "paths": [
@@ -10538,6 +11183,177 @@
         }
       ],
       "outcome": "孩子能把“我觉得暖”与“周三比周一高了 4 ℃”分开。周二没有读数，不能当作 0 ℃。如果周二是 18 ℃，周三反而降温了，所以现在还不能说每天都在升温。"
+    }
+  ],
+  "progressions": [
+    {
+      "id": "division",
+      "topic": "运算与运算律",
+      "title": "245 ÷ 8，剩下的 5 还能再分吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v1284-104511",
+          "text": "先分 29 枚贴纸。平均分给 8 人，每人 3 枚，余下的 5 枚不够再分一轮。这里的 5 指贴纸的枚数。"
+        },
+        {
+          "point": "C-math_api_v1537-234961",
+          "text": "245 枚贴纸平均分给 8 人，每人 30 枚，余 5 枚。写成每人 29 枚余 13 枚，也能凑回 245。可是 13 枚还够再分一轮。"
+        },
+        {
+          "point": "C-math_api_v41-44338",
+          "text": "把贴纸换成 245 厘米彩带。每段若取 30 厘米，剪 8 段还剩 5 厘米。改用米记，整条长 2.45 米，余下 0.05 米。"
+        },
+        {
+          "point": "C-math_api_v1538-165141",
+          "text": "把 2.45 米彩带均分成 8 段，不计损耗，每段恰好 0.30625 米。四舍五入到百分位约为 0.31 米，真按这个长度剪 8 段却差 3 厘米。"
+        },
+        {
+          "point": "C-MATH7B-40701",
+          "text": "245 厘米彩带剪 8 段，等长且每段取整厘米。段长 x 满足 8x ≤ 245，最长 30 厘米。245 枚贴纸每袋最多装 8 枚，袋数 y 满足 8y ≥ 245，至少要 31 袋。"
+        },
+        {
+          "point": "C-math_api_v1514-162311",
+          "text": "8 个班各有 40 人，共抽 245 人。每班先分 30 个名额，再等概率抽出 5 个班各加 1 个，最后在各班内随机抽人，不重复抽。这样正好抽满，每个人机会相同。"
+        }
+      ]
+    },
+    {
+      "id": "number-line",
+      "topic": "数的认识与扩充",
+      "title": "数轴上能找到所有的数吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v1535-227784",
+          "text": "把尺子的 0 刻度对准铅笔的一端。从这里向右量 2 厘米，就到了标着 2 的刻度。0 在这里表示测量的起点。"
+        },
+        {
+          "point": "C-math_api_v35-42258",
+          "text": "把树当作 0，向东为正。小禾向东走 2 米，小林向西走 2 米。两人离树同样远，却要用 +2 和 −2 区分位置。"
+        },
+        {
+          "point": "C-MATH7A-40136",
+          "text": "选好原点、正方向和单位长度，就有了一条数轴。0 和 1 之间还放得下分数，比如中点对应 1/2。"
+        },
+        {
+          "point": "C-MATH7B-40561",
+          "text": "面积为 2 的正方形，边长是 √2。把这段长度从原点向右量，就能找到它的位置，虽然它不能写成两个整数的比。"
+        },
+        {
+          "point": "C-math_api_v1514-162239",
+          "text": "数轴上每一点对应一个实数，实数的平方都不小于 0。引入 i 后，i² = −1，i 无法放在这条实数轴上。"
+        }
+      ]
+    },
+    {
+      "id": "equations",
+      "topic": "式与方程",
+      "title": "数完鸡兔的头，再数眼睛有用吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v41-44389",
+          "text": "鸡兔共 10 只，有 28 条腿。假设全是鸡，就只有 20 条腿。每换成一只兔多 2 条腿，所以有 4 只兔、6 只鸡。"
+        },
+        {
+          "point": "C-MATH7B-40632",
+          "text": "鸡兔共 10 只、28 条腿。设鸡 x 只、兔 y 只，由 x + y = 10 得 2x + 2y = 20。腿数方程 2x + 4y = 28 两边分别减去对应的式子，得到 2y = 8，兔有 4 只。"
+        },
+        {
+          "point": "C-math_api_v1319-227470",
+          "text": "设鸡有 x 只、兔有 y 只。把头数 x + y = 10 和腿数 2x + 4y = 28 分别画成直线。交点 (6, 4) 同时满足两个条件。"
+        },
+        {
+          "point": "C-math_api_v1515-162400",
+          "text": "设鸡有 x 只、兔有 y 只。10 个头给出 x + y = 10，20 只眼睛给出 2x + 2y = 20。两条直线重合，数了眼睛仍分不出鸡和兔各有几只。"
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "topic": "函数与变化",
+      "title": "同样是 y = 3x，图上的点都能连吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v35-42312",
+          "text": "彩带每米 3 元。买 1 米花 3 元，买 2 米花 6 元。买的米数大于 0 时，总价与米数的比值不变。"
+        },
+        {
+          "point": "C-math_api_v1319-227462",
+          "text": "每米 3 元的彩带，买 x 米花 y 元，有 y = 3x。练习本每本 3 元，把本数记作 x，总价也能这样算。"
+        },
+        {
+          "point": "C-math_api_v1319-227456",
+          "text": "彩带每米 3 元，练习本每本 3 元。买 2.5 米彩带要 7.5 元，练习本却不能买 2.5 本。相同的式子允许输入的数不同。"
+        },
+        {
+          "point": "C-math_api_v1513-162035",
+          "text": "总价 y = 3x。5 米彩带可按任意长度截取，米数的取值范围是 [0, 5]，图象是一条线段。5 本练习本只按整本卖，计入不买的情形，定义域是 {0, 1, 2, 3, 4, 5}，图象只有六个点。"
+        }
+      ]
+    },
+    {
+      "id": "coordinates",
+      "topic": "图形与几何",
+      "title": "坐标变了，旗杆就移动了吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v1539-235034",
+          "text": "在校园方格图上，列从左往右数，行从下往上数。校门在 (1, 1)，旗杆在 (4, 5)。从校门向右 3 格、向上 4 格就到了。"
+        },
+        {
+          "point": "C-MATH7B-40595",
+          "text": "原图校门在 (1, 1)，旗杆在 (4, 5)。若校门改作原点，仍向右、向上为正，每格一个单位，旗杆就标成 (3, 4)。地点没动，换的是参照。"
+        },
+        {
+          "point": "C-math_api_v1820-228381",
+          "text": "从校门到旗杆，用终点坐标减起点坐标。换原点前是 (4 − 1, 5 − 1)，换后是 (3 − 0, 4 − 0)。保持方向和单位不变，位移向量始终是 (3, 4)。"
+        }
+      ]
+    },
+    {
+      "id": "averages",
+      "topic": "统计与概率",
+      "title": "两个班的平均数，能直接相加除以 2 吗？",
+      "steps": [
+        {
+          "point": "C-math_api_v41-44378",
+          "text": "三天借了 6、8、10 本书，总数 24 本，平均每天 8 本。这里每一天都只算一份。"
+        },
+        {
+          "point": "C-MATH7B-40742",
+          "text": "想知道两个班的同学每人一周平均借几本书，可以在两班各随机抽 5 人。样本只能帮我们估计，结果未必和调查全部同学一样。"
+        },
+        {
+          "point": "C-math_api_v1319-227486",
+          "text": "假如甲班 20 人、乙班 40 人，全班人均分别是 2 本、5 本。合起来人均 (20 × 2 + 40 × 5) ÷ 60 = 4 本。乙班人数多，要算两份。"
+        },
+        {
+          "point": "C-math_api_v1820-228337",
+          "text": "甲班 20 人，乙班 40 人。每班随机抽 5 人，一周人均借书分别为 2 本、5 本。按班级人数加权，估计两班合起来人均 4 本。直接算 10 人的平均数是 3.5 本，却让两班各占一半。"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "topic": "推理与数学建模",
+      "title": "同一趟高铁，怎么有两个平均速度？",
+      "steps": [
+        {
+          "point": "C-math_api_v1276-102887",
+          "text": "列车先用 20 分钟走了 60 千米，再用 40 分钟走了 150 千米。换算成每小时的路程，两段的平均速度分别是 180、225 千米/时。"
+        },
+        {
+          "point": "C-math_api_v1319-227486",
+          "text": "列车先以每小时 180 千米行驶 20 分钟，再以每小时 225 千米行驶 40 分钟。按每 20 分钟一份来算，平均速度是 (180 + 225 + 225) ÷ 3 = 210 千米/时。"
+        },
+        {
+          "point": "C-math_api_v1320-227079",
+          "text": "列车走了 210 千米。只算行驶时间，用 1 小时，平均速度为 210 千米/时。若中途还停了 5 分钟，从发车到到站就用了 65 分钟，平均速度约为 193.85 千米/时。"
+        },
+        {
+          "point": "C-math_api_v1513-162065",
+          "text": "列车用 20 分钟行驶 60 千米。假设匀速，前 5 分钟会走 15 千米。如果从静止慢慢加速，可能走得更少。只看两端的时刻表分不出来，还得查途中里程。"
+        }
+      ]
     }
   ]
 }
